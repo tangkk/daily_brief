@@ -2,10 +2,10 @@
   "date": "2026-11-29",
   "edition": "weekly_review",
   "run_type": "weekly_review",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-11-29T07:01:38+08:00",
-  "updated_at": "2026-11-29T07:01:38+08:00",
+  "updated_at": "2026-11-29T07:03:53+08:00",
   "artifact_state": {
     "written_draft": false,
     "spoken_canonical": false,
@@ -14,5 +14,55 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-11-29T07:03:53+08:00",
+  "research_cutoff": "2026-11-29T07:00:00+08:00",
+  "history_window_checked": "2026-10-30 through 2026-11-28; strong event/thesis window 2026-11-22 through 2026-11-28",
+  "prior_edition_checked": "2026-11-28",
+  "prior_weekly_review_checked": "2026-11-22",
+  "stress_market_date": "2026-11-27",
+  "market_stress_index": 82.6,
+  "candidate_pool": [
+    "US Nov 23-27 S&P +5.6%, Nasdaq +6.7%, Dow +5.5% following Nov 16-20 selloff",
+    "Dell AI optimized server revenue $22.0B, backlog $132.3B, ISG operating income $7.1B",
+    "GDS utilization 81.2% from 74.4%, adjusted EBITDA margin 43.4% from 46.5%",
+    "Nvidia AA on S&P CreditWatch Negative, no actual downgrade",
+    "US Q3 GDP revised to 4.3% annualized, Oct PCE inflation 3.8% YoY, real PCE <0.1% MoM",
+    "China Jan-Oct industrial profits +16%, electronics manufacturing profits doubled, no AI-only breakout",
+    "Tokyo Nov core CPI 2.9%, Korea base rate increased to 3.25%",
+    "EU Oct enterprise lending +4.5%; Nov sentiment 95.8; France Q3 GDP revised to -0.2%",
+    "AI mathematical proof claims and OpenAI/India model releases, lacking independent application cash ROI",
+    "Australia proposed digital duty care amendments; EU AI Act panel activities; US remote-compute rule already effective"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Riemann hypothesis Lean verification already led Nov 23 and prior Sunday context; shorter formalization and broader speculative math claims do not independently alter this week’s commercial state",
+      "Nov 27 US rebound already led Nov 28 daily; Sunday treats the full weekly reversal and compares prior week rather than republishing Friday session",
+      "China industrial-profit report led Nov 28; used as sector-level weekly context, not as a fresh AI revenue claim",
+      "Nvidia credit watch covered Nov 27; retained only as risk-state context in weekly synthesis",
+      "Anthropic IPO and Nvidia revenue were prior Sunday lead; no new operating-data phase change this week"
+    ],
+    "admitted": [
+      "Dell realized AI server sales, operating profit and backlog materially expand supplier cash/fulfillment evidence since prior Sunday",
+      "GDS higher actual facility use alongside lower adjusted margin separates demand from economics",
+      "Full completed US market week reverses part of prior week selloff, with distinct week-over-week price evidence",
+      "New US GDP revision and October PCE jointly change growth/inflation assessment"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery checked AP market reporting; Dell, GDS, BEA, NBS, Japan Statistics Bureau, Bank of Korea, ECB, European Commission and EU statistics; regional/sector coverage and research/AI policy sources. No single reporting lineage gatekeeper.",
+    "ai_policy_sweep": "US advanced remote-compute interim final rule effective Nov 19 remains in force; US data-center grid-cost bill previously passed Senate Nov 19, no verified House enactment. Australian digital duty care amendment agreement Nov 24 remains proposed. EU AI Act scientific panel met Nov 23 and Commission reported its prior information requests Nov 25; no verified new binding rule or material operational change by cutoff. No qualifying new policy headline.",
+    "major_news_omission_audit": "Checked latest completed US session and full weekly S&P/Nasdaq/Dow; Dell, Nvidia credit watch, GDS, China industrial profits, US GDP/PCE, Europe, Japan and Korea; no verified later material event before 07:00 Shanghai cutoff.",
+    "access_limitations": "Primary company, statistical, central bank and Commission releases and readable AP/full-text reporting used; no paywalled-only material fact.",
+    "stress_index": "Nov 27 recomputed 82.6 (Nov 20 86.6), weekly -4.0; prior Nov 28 post recorded 81.8 due later market-data recomputation; use current deterministic handoff."
+  },
+  "sources": [
+    "https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+    "https://investors.gds-services.com/static-files/7f824836-1753-44db-9825-0d2f1d3e29e2",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2",
+    "https://www.bea.gov/index.php/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+    "https://bea.gov/news/2026/personal-income-and-outlays-october-2026",
+    "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261127_1965949.html",
+    "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
+  ]
 }
