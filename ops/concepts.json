@@ -34,6 +34,13 @@
       "date": "2026-11-15",
       "edition": "_drafts/2026-11-15-daily-brief.md",
       "tied_to": "Anthropic prospectus USD 70.7 billion obligations due within twelve months of September 30, 2026"
+    },
+    {
+      "concept": "机房使用率与预签约率",
+      "concept_en": "data-center utilization versus pre-commitment rate",
+      "date": "2026-11-29",
+      "edition": "_drafts/2026-11-29-daily-brief.md",
+      "tied_to": "GDS 81.2% in-service utilization and 91.3% under-construction pre-commitment"
     }
   ]
 }

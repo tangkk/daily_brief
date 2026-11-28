@@ -2,13 +2,13 @@
   "date": "2026-11-29",
   "edition": "weekly_review",
   "run_type": "weekly_review",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-11-29T07:01:38+08:00",
-  "updated_at": "2026-11-29T07:03:53+08:00",
+  "updated_at": "2026-11-29T07:06:20+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -54,7 +54,15 @@
     "ai_policy_sweep": "US advanced remote-compute interim final rule effective Nov 19 remains in force; US data-center grid-cost bill previously passed Senate Nov 19, no verified House enactment. Australian digital duty care amendment agreement Nov 24 remains proposed. EU AI Act scientific panel met Nov 23 and Commission reported its prior information requests Nov 25; no verified new binding rule or material operational change by cutoff. No qualifying new policy headline.",
     "major_news_omission_audit": "Checked latest completed US session and full weekly S&P/Nasdaq/Dow; Dell, Nvidia credit watch, GDS, China industrial profits, US GDP/PCE, Europe, Japan and Korea; no verified later material event before 07:00 Shanghai cutoff.",
     "access_limitations": "Primary company, statistical, central bank and Commission releases and readable AP/full-text reporting used; no paywalled-only material fact.",
-    "stress_index": "Nov 27 recomputed 82.6 (Nov 20 86.6), weekly -4.0; prior Nov 28 post recorded 81.8 due later market-data recomputation; use current deterministic handoff."
+    "stress_index": "Nov 27 recomputed 82.6 (Nov 20 86.6), weekly -4.0; prior Nov 28 post recorded 81.8 due later market-data recomputation; use current deterministic handoff.",
+    "title_story_order": "Passed: US weekly market rebound leads title, summary and market synthesis; Dell AI backlog and PCE follow in title and summary; draft headline equals title handoff.",
+    "weekly_structure": "Passed: overview, weekly number, integrated AI Credit Cycle, market, regional, policy, persistent state, concept and outlook.",
+    "sensitive_terms": "Written draft and title passed written checker; spoken passed Podcast checker.",
+    "spoken_length": "2579 Han characters; Sunday 1800 hard floor passed.",
+    "date_naturalness": "Fixed Nov 29 opening and Sunday sentence; market week ending Nov 27, company reporting periods, Oct PCE and Q3 GDP distinguished.",
+    "compute_ledger": "Dell AI server sales/backlog; GDS in-service utilization and under-construction pre-commitment; no verified comparable GPU rental price.",
+    "call_ledger": "No well-grounded new threshold call; ledger unchanged.",
+    "concept_ledger": "Added machine-room utilization versus pre-commitment, distinct from prior concept entries."
   },
   "sources": [
     "https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
@@ -64,5 +72,11 @@
     "https://bea.gov/news/2026/personal-income-and-outlays-october-2026",
     "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261127_1965949.html",
     "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting"
-  ]
+  ],
+  "written_staged_at": "2026-11-29T07:06:20+08:00",
+  "spoken_committed_at": "2026-11-29T07:06:20+08:00",
+  "spoken_han_count": 2579,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Dell AI server backlog $132.3B"
 }
