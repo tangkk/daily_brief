@@ -140,9 +140,9 @@
       "indicator": "China retail sales of consumer goods, October 2026, YoY (NBS)",
       "threshold_direction": "< 2.0%",
       "window_end": "2026-11-20",
-      "status": "open",
-      "resolved_on": null,
-      "evidence_source": null
+      "status": "成立",
+      "resolved_on": "2026-11-30",
+      "evidence_source": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html"
     },
     {
       "id": "2026-10-21-01",

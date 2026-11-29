@@ -2,17 +2,80 @@
   "date": "2026-11-30",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-11-30T07:01:43+08:00",
-  "updated_at": "2026-11-30T07:01:43+08:00",
+  "updated_at": "2026-11-30T07:07:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_cutoff": "2026-11-30T07:00:00+08:00",
+  "research_completed_at": "2026-11-30T07:06:30+08:00",
+  "history_window_checked": "2026-10-31 through 2026-11-29; strong event/thesis window 2026-11-23 through 2026-11-29",
+  "prior_edition_checked": "2026-11-29",
+  "stress_market_date": "2026-11-27",
+  "market_stress_index": 80.8,
+  "candidate_pool": [
+    "Nvidia partner server shipment pause in Malaysia, Singapore, Thailand, Indonesia, FT report Nov 26 and BIS rule effective Nov 19",
+    "OPEC+ Nov 29 capacity-baseline endorsement and deferment of 2027 required production levels",
+    "Adobe Nov 27 Black Friday online sales $13.1B +11.1%; Mastercard broader sales +5.8%",
+    "China Telecom Xing4.1-Preview open weights, 285B/17B, research revision Nov 23",
+    "Spain Nov 29 provisional election count: PP and Vox combined majority, government formation pending",
+    "SAP reported consideration of at least 10,000 job reductions, Nov 26/27, company says no decision",
+    "OpenAI-Apple counterclaim Nov 27: legal dispute, limited present commercial effect",
+    "SpaceX $44B GPU financing: Nov 20 pricing with later recap, not a new transaction",
+    "Latest completed US equity session Nov 27: S&P +1.6%, Nasdaq +2.3%, Dow +1.2%, already covered Nov 28/29"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Nov 27 US market rebound already led Nov 28 and Nov 29; no later US cash-equity close before cutoff",
+      "Dell AI backlog and GDS utilization already synthesized in Nov 29 Weekly Review",
+      "Nvidia existing credit watch already covered; new shipment pause is distinct operational event",
+      "SpaceX financing was priced Nov 20; Nov 27 recap adds no verified new financing terms"
+    ],
+    "admitted": [
+      "Nvidia shipment pause is a new realized order-delivery constraint beyond previously effective rule",
+      "OPEC+ Nov 29 formal endorsement of baseline assessment and explicit deferment of actual target decision",
+      "Adobe Nov 28 published realized Black Friday spending versus prior forecast",
+      "China Telecom published open weights and technical training evidence absent from prior seven editions",
+      "Spain Nov 29 election result changes parliamentary arithmetic; no market reaction claimed",
+      "SAP Nov 26/27 reported contemplated workforce plan is new, explicitly unapproved"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across OPEC primary notices, US Federal Register, Adobe, China Telecom model/paper, Spain election reporting, AP, FT/Reuters full text, Euronews/Bloomberg, SCMP and Chinese regional technology reporting. No single lineage gatekeeper.",
+    "ai_policy_sweep": "US BIS Nov 19 interim final rule is effective; Nov 26 FT report of Nvidia partner delivery pause is the new operational consequence. OPEC unrelated. EU AI Act Nov 23 panel activity remains non-binding; Australia Nov 24 duty-care amendment remains proposed; no new independently verified binding AI rule by cutoff.",
+    "major_news_omission_audit": "Checked latest completed Nov 27 S&P/Nasdaq/Dow and AI stocks, Nvidia shipment/credit status, AI finance and model releases, OPEC+ Nov 29 meeting, Spain election, Black Friday retail, SAP jobs, US/EU/China AI policy; prior market rebound, Dell/GDS and old SpaceX financing excluded as recurrent.",
+    "access_limitations": "FT original inaccessible; Reuters full text republished at Investing.com used for FT-attributed shipment report. Bloomberg original inaccessible; Euronews full text including SAP response used. Primary OPEC, Federal Register, Adobe and China Telecom sources directly checked.",
+    "title_story_order": "Passed: Nvidia shipment pause leads title, opening summary and lead Top Headline; OPEC follows. Draft headline matches handoff.",
+    "headline_numbering": "Passed: six distinct substantive entries numbered 1 through 6 without gaps.",
+    "sensitive_terms": "Written draft, title and spoken handoff checked against configured list; no matches.",
+    "spoken_length": "1489 Han characters; weekday 1200 minimum passed, within 1250-1450 target vicinity and below 1500 soft guide.",
+    "date_naturalness": "Fixed Nov 30 spoken opening; Nov 29 OPEC and election, Nov 27 sales and market session, Nov 26 shipment reporting, Nov 23 model paper are distinguished.",
+    "compute_ledger": "No regularly tracked comparable price/capacity value to add; new project-level 8192-chip training claim described with attribution.",
+    "call_ledger": "Resolved expired Oct 20 China retail call against Nov 16 NBS 0.4%; no new well-grounded threshold call."
+  },
+  "sources": [
+    "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-southeast-asia-ft-reports-5052112",
+    "https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+    "https://www.opec.org/pr-detail/628-29-november-2026.html",
+    "https://www.opec.org/pr-detail/623-29-november-2026.html",
+    "https://business.adobe.com/resources/holiday-shopping-report.html",
+    "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+    "https://arxiv.org/abs/2611.22115",
+    "https://apnews.com/article/d441ffe5114eb065d18a2a90a4b3a19c",
+    "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say"
+  ],
+  "written_staged_at": "2026-11-30T07:07:00+08:00",
+  "spoken_committed_at": "2026-11-30T07:07:00+08:00",
+  "spoken_han_count": 1489,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "US Black Friday online sales $13.1B"
 }
