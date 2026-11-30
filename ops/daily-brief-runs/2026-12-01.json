@@ -5,7 +5,7 @@
   "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-01T07:01:44+08:00",
-  "updated_at": "2026-12-01T07:06:21+08:00",
+  "updated_at": "2026-12-01T07:08:00+08:00",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
@@ -65,7 +65,7 @@
     "headline_numbering": "Passed: seven distinct substantive entries numbered 1 through 7 consecutively.",
     "sensitive_terms": "Written draft, title and spoken handoff each passed scripts/check_sensitive_terms.py.",
     "spoken_length": "1417 Han characters; 1200 weekday hard floor and 1250-1450 target passed.",
-    "date_naturalness": "Fixed Dec 1 spoken opening; November pretraining versus January plan, Nov 30 completed US session, China November PMI, Canada Q3 versus September monthly GDP and 2030-31 project plans kept distinct.",
+    "date_naturalness": "Fixed Dec 1 spoken opening now occupies first line exactly; November pretraining versus January plan, Nov 30 completed US session, China November PMI, Canada Q3 versus September monthly GDP and 2030-31 project plans kept distinct.",
     "compute_ledger": "New Israel project GPU/electric-capacity plan is company forecast, no comparable last-known operating value in recurring indicator ledger; dashboard explicitly distinguishes signed/planned from online.",
     "call_ledger": "No well-grounded new threshold call; ledger retained."
   },
@@ -81,5 +81,13 @@
     "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
     "https://apnews.com/article/argentina-milei-lng-strait-of-hormuz-iran-war-vaca-muerta-ypf-eni-adnoc-4ee1058f7df747622a50ecc05a2fd8e9",
     "https://argentina-lng.ypf.com/assets/pdf/Firma-JDA-XRG.pdf"
+  ],
+  "recovery_history": [
+    {
+      "stage": "podcast_ingest",
+      "run_id": 46533680762,
+      "failure": "Fixed opening shared first line with summary; rejected before episode creation.",
+      "action": "Corrected canonical handoff first line and pushed through normal dispatch."
+    }
   ]
 }
