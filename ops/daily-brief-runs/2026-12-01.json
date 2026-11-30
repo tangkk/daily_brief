@@ -2,18 +2,84 @@
   "date": "2026-12-01",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-01T07:01:44+08:00",
-  "updated_at": "2026-12-01T07:01:44+08:00",
+  "updated_at": "2026-12-01T07:06:21+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
   "failure_detail": null,
-  "research_cutoff": "2026-12-01T07:00:00+08:00"
+  "research_cutoff": "2026-12-01T07:00:00+08:00",
+  "research_completed_at": "2026-12-01T07:04:30+08:00",
+  "written_staged_at": "2026-12-01T07:06:21+08:00",
+  "spoken_committed_at": "2026-12-01T07:06:21+08:00",
+  "history_window_checked": "2026-11-01 through 2026-11-30; strong event/thesis window 2026-11-24 through 2026-11-30",
+  "prior_edition_checked": "2026-11-30",
+  "stress_market_date": "2026-11-30",
+  "market_stress_index": 79.0,
+  "spoken_han_count": 1417,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Anthropic next-model pretraining delayed by at least six weeks",
+  "candidate_pool": [
+    "Anthropic Nov 30 decision to postpone next frontier-model pretraining from November to at least January; executive legislative principles are advocacy, not enacted law",
+    "Nvidia and partners Nov 30 Israel buildout plan >200,000 GPUs through 2030, Nebius >200 MW contracted, not delivered equipment",
+    "China NBS Nov manufacturing PMI 49.4, production 50.5, new orders 49.4, high-tech 50.9",
+    "Statistics Canada Q3 real GDP +0.5% QoQ, September monthly GDP by industry -0.3%",
+    "Destatis Nov preliminary CPI +2.6% YoY, energy +9.6%, core +2.2%",
+    "Nov 30 US completed equity session Nasdaq +1.4%, S&P +0.6%, Dow +0.1%, storage and memory sector gains",
+    "YPF/Eni/XRG Nov 30 advancement of $24B Argentine LNG development with 12Mtpa planned from 2030",
+    "Nvidia Nov 30 expansion of export/remote-compute compliance program under Nov 19 effective BIS rule",
+    "Nov 30 Spain post-election political reactions: no distinct material market or legal phase change beyond Nov 29 count",
+    "Cyber Monday realized sales: final Adobe number unavailable before 07:00 Shanghai cutoff"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Nov 27 US market rebound already led Nov 28 and Nov 29; Nov 30 close is a distinct completed session with new sector-level price dislocation",
+      "Nvidia Southeast Asia shipment pause led Nov 30; Nov 30 compliance program follows already-effective Nov 19 rule and remains operational context rather than second headline",
+      "Spain election count led Nov 30; reactions add no verified new legal or economic stage",
+      "Black Friday $13.1B online sales led Nov 30; Cyber Monday full-day actual not available at cutoff"
+    ],
+    "admitted": [
+      "Anthropic actual pretraining delay changes previously expected R&D timing; legislative ideas separated as proposal",
+      "Nvidia Israel plan adds specified >200k GPU geographic deployment and phase timeline; not treated as realized utilization or return",
+      "China November PMI newly released monthly demand/production reading",
+      "Canada Q3 GDP and September monthly GDP newly released; different economy from recent US GDP coverage",
+      "Germany November preliminary CPI newly released; prior France GDP and Tokyo CPI are distinct events",
+      "Nov 30 US close and storage-sector gains are new verified market prices following prior session rebound",
+      "Argentina LNG project Nov 30 advancement provides new investment/capacity schedule beyond earlier partnership agreement"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery from AP, Reuters full-text syndication, Axios and specialist technology reporting; primary Nvidia, Anthropic CEO essay, China NBS, Statistics Canada, Destatis, YPF partnership documents, US Federal Register and EU AI Act materials. No single lineage gatekeeper.",
+    "ai_policy_sweep": "US BIS remote-compute rule effective Nov 19; Nvidia Nov 30 announced worldwide compliance measures and new officers. Operational response checked; underlying rule and shipment interruption already covered Nov 30, so no second policy headline. Anthropic Nov 30 CEO legislative principles are advocacy, no introduced or enacted bill; actual company training delay is the headline. EU AI Act enforcement framework predates cutoff; no verified new binding EU or China AI rule by cutoff. Congress.gov search access blocked; corroborated via Federal Register, company primary statements and accessible reporting.",
+    "major_news_omission_audit": "Checked Nov 30 completed S&P/Nasdaq/Dow, semiconductor/storage leaders, Anthropic, Nvidia new infrastructure and compliance, China PMI, Canada GDP, Germany CPI, Argentine LNG, Spain election follow-up, Cyber Monday and US/EU/China AI policy. No later verified actual Cyber Monday total before cutoff.",
+    "access_limitations": "Primary sources used for company plans, macro data and Anthropic decision. Reuters full text on StreetInsider corroborated Nvidia plan; AP full text used for markets and LNG. Congress.gov blocked by robots; no headline rests on search snippet or unverified procedure.",
+    "title_story_order": "Passed: Anthropic training delay leads headline handoff, draft headline, summary and Top Headline 1.",
+    "headline_numbering": "Passed: seven distinct substantive entries numbered 1 through 7 consecutively.",
+    "sensitive_terms": "Written draft, title and spoken handoff each passed scripts/check_sensitive_terms.py.",
+    "spoken_length": "1417 Han characters; 1200 weekday hard floor and 1250-1450 target passed.",
+    "date_naturalness": "Fixed Dec 1 spoken opening; November pretraining versus January plan, Nov 30 completed US session, China November PMI, Canada Q3 versus September monthly GDP and 2030-31 project plans kept distinct.",
+    "compute_ledger": "New Israel project GPU/electric-capacity plan is company forecast, no comparable last-known operating value in recurring indicator ledger; dashboard explicitly distinguishes signed/planned from online.",
+    "call_ledger": "No well-grounded new threshold call; ledger retained."
+  },
+  "sources": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
+    "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html",
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.htm",
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130b-eng.htm",
+    "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html",
+    "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+    "https://apnews.com/article/argentina-milei-lng-strait-of-hormuz-iran-war-vaca-muerta-ypf-eni-adnoc-4ee1058f7df747622a50ecc05a2fd8e9",
+    "https://argentina-lng.ypf.com/assets/pdf/Firma-JDA-XRG.pdf"
+  ]
 }
