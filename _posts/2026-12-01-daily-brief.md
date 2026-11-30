@@ -1,6 +1,6 @@
 ---
 layout: daily_brief
-title: "2026-12-01"
+title: "12.01｜Anthropic 延后新模型训练；英伟达规划 20 万 GPU；中国 PMI 49.4｜压力指数 79"
 date: 2026-12-01 07:00:00 +0800
 headline: "Anthropic 延后新模型训练；英伟达规划 20 万 GPU；中国 PMI 49.4"
 ---
