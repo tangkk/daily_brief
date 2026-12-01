@@ -1,16 +1,16 @@
 {
   "date": "2026-12-02",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-02T07:02:06+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-02T07:03:42+08:00",
+  "updated_at": "2026-12-02T07:07:08+08:00",
   "research_completed_at": "2026-12-02T07:03:42+08:00",
   "research_cutoff": "2026-12-02T07:00:00+08:00",
   "history_window_checked": "2026-11-02 through 2026-12-01; strong window 2026-11-25 through 2026-12-01",
@@ -49,7 +49,14 @@
     "source_diversity": "Discovery across AP, Axios, Eurostat, BLS, Adobe, AWS/OpenAI, Nvidia/Cerebras, Cheniere SEC filing, European Commission and Council, plus Chinese-language PMI search. Primary evidence used for selected facts; AP used for market close. No single publisher gatekeeper.",
     "ai_policy_sweep": "European Commission AI Act Service Desk confirms Article 50(2) old-system marking/detection grace period ends Dec 2; existing transparency obligations started Aug 2. Council confirms May provisional and June final legislative stages. China outbound-investment measure effective Dec 1 was issued Oct 22 and is broader than AI; no separately verified AI-specific phase change. US new Nvidia remote-compute measures already covered Nov 30/Dec 1; congressional hearing is not a new binding rule. Congress.gov robots block; no headline based on its snippets.",
     "major_news_omission_audit": "Checked latest completed US equity session and chip moves, Amazon re:Invent chips, Nvidia-Cerebras, European inflation, US JOLTS, Adobe final Cyber Monday spend, Cheniere LNG investment, China PMI, EU transparency deadline and US/China AI regulatory reports. US index rise remained incremental continuation, while chip architecture developments carried novel technical detail.",
-    "access_limitations": "Primary full-text sources read for all selected headlines; Congress.gov blocked by robots. No exclusive paywalled snippet used."
+    "access_limitations": "Primary full-text sources read for all selected headlines; Congress.gov blocked by robots. No exclusive paywalled snippet used.",
+    "title_story_order": "Passed: Amazon Trainium3SR leads title, summary and Top Headline 1; draft headline matches handoff exactly.",
+    "headline_numbering": "Passed: seven distinct entries numbered 1 through 7 consecutively.",
+    "sensitive_terms": "Written draft, spoken source and title handoff passed scripts/check_sensitive_terms.py.",
+    "spoken_length": "1459 Han characters; 1200 weekday floor passed and near 1250-1450 editorial target. Seven substantiated stories justify slight excess.",
+    "date_naturalness": "Fixed Dec 2 opening only once; November data periods and Nov 30 Cyber Monday/Sabine Pass decisions distinguished.",
+    "compute_ledger": "New inference architecture and deployment phases have no comparable recurring tracked price or utilization series; no ledger value added.",
+    "call_ledger": "No well-grounded public threshold call; existing ledger retained."
   },
   "sources": [
     "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
@@ -60,5 +67,11 @@
     "https://www.sec.gov/Archives/edgar/data/1499200/000119312526482018/d173138dex991.htm",
     "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
     "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
-  ]
+  ],
+  "written_staged_at": "2026-12-02T07:07:08+08:00",
+  "spoken_committed_at": "2026-12-02T07:07:08+08:00",
+  "spoken_han_count": 1459,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Adobe Cyber Monday online spend $15.6 billion, +9.5% year over year"
 }
