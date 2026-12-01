@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-02T07:02:06+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,55 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-02T07:02:06+08:00"
+  "updated_at": "2026-12-02T07:03:42+08:00",
+  "research_completed_at": "2026-12-02T07:03:42+08:00",
+  "research_cutoff": "2026-12-02T07:00:00+08:00",
+  "history_window_checked": "2026-11-02 through 2026-12-01; strong window 2026-11-25 through 2026-12-01",
+  "prior_edition_checked": "2026-12-01",
+  "stress_market_date": "2026-12-01",
+  "market_stress_index": 79.2,
+  "candidate_pool": [
+    "Amazon Dec 1 Trainium3SR limited preview and Trainium4 2027 performance roadmap",
+    "Nvidia-Cerebras Dec 1 disaggregated inference integration and existing customer-site deployments",
+    "Eurostat Dec 1 November flash HICP 3.7% versus October 4.0%",
+    "US BLS Dec 1 October JOLTS job openings 7.7 million and hires 5.4 million",
+    "Adobe Dec 1 final Cyber Monday 2026 online spend $15.6B, +9.5% year over year",
+    "Cheniere Nov 30 final investment decision and full construction notice for Sabine Pass 6.5-7.0mtpa Phase 1",
+    "EU AI Act Dec 2 preexisting-system Article 50(2) transparency grace-period expiry",
+    "OpenAI-AWS Dec 1 joint forward-deployed engineering and $25M credits",
+    "Dec 1 US S&P 500 +0.8%, Nasdaq +1.3%, Dow +0.2% third consecutive rebound",
+    "China November private manufacturing PMI inconsistent secondary figures; excluded pending reliable primary read"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Dec 1 US equity rebound continues Nov 28 and Dec 1 coverage; 0.8% index gain and third consecutive rise lack material thesis change",
+      "OpenAI-AWS broader strategic partnership dates to February and Bedrock launch to June; new joint engineering and credits assessed as secondary application update, not separate headline",
+      "China private PMI survey would revisit Dec 1 official PMI thesis, and conflicting secondary values lacked primary verification"
+    ],
+    "admitted": [
+      "Amazon Trainium3SR available in limited preview, a new architecture/product phase with 2027 Trainium4 quantified roadmap",
+      "Nvidia-Cerebras announced new heterogeneous prefill/decode system; customer deployments begun, distinct from prior Israel GPU buildout",
+      "Euro area November flash HICP newly released, separate from Dec 1 Germany preliminary CPI",
+      "October US JOLTS newly released labor-market observation",
+      "Cyber Monday realized $15.6B replaces unavailable pre-cutoff forecast; distinct from previously published Black Friday actual",
+      "Sabine Pass final investment decision and construction notice are binding phase change beyond prior permits and contracts",
+      "EU existing-system transparency compliance deadline now effective, distinct from earlier rule adoption"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across AP, Axios, Eurostat, BLS, Adobe, AWS/OpenAI, Nvidia/Cerebras, Cheniere SEC filing, European Commission and Council, plus Chinese-language PMI search. Primary evidence used for selected facts; AP used for market close. No single publisher gatekeeper.",
+    "ai_policy_sweep": "European Commission AI Act Service Desk confirms Article 50(2) old-system marking/detection grace period ends Dec 2; existing transparency obligations started Aug 2. Council confirms May provisional and June final legislative stages. China outbound-investment measure effective Dec 1 was issued Oct 22 and is broader than AI; no separately verified AI-specific phase change. US new Nvidia remote-compute measures already covered Nov 30/Dec 1; congressional hearing is not a new binding rule. Congress.gov robots block; no headline based on its snippets.",
+    "major_news_omission_audit": "Checked latest completed US equity session and chip moves, Amazon re:Invent chips, Nvidia-Cerebras, European inflation, US JOLTS, Adobe final Cyber Monday spend, Cheniere LNG investment, China PMI, EU transparency deadline and US/China AI regulatory reports. US index rise remained incremental continuation, while chip architecture developments carried novel technical detail.",
+    "access_limitations": "Primary full-text sources read for all selected headlines; Congress.gov blocked by robots. No exclusive paywalled snippet used."
+  },
+  "sources": [
+    "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+    "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+    "https://www.bls.gov/news.release/jolts.htm",
+    "https://news.adobe.com/news/downloads/pdfs/2026/12/adobe-cyber-week-recap.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1499200/000119312526482018/d173138dex991.htm",
+    "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3"
+  ]
 }
