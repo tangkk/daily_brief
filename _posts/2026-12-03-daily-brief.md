@@ -1,6 +1,6 @@
 ---
 layout: daily_brief
-title: "2026-12-03"
+title: "12.03｜Snowflake 产品收入增 45%；Salesforce 营收 116 亿；美企新增岗位 7.6 万｜压力指数 78"
 date: 2026-12-03 07:00:00 +0800
 headline: "Snowflake 产品收入增 45%；Salesforce 营收 116 亿；美企新增岗位 7.6 万"
 ---
