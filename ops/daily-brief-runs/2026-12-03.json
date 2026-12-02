@@ -1,12 +1,12 @@
 {
   "date": "2026-12-03",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-03T07:01:50+08:00",
-  "updated_at": "2026-12-03T07:04:44+08:00",
+  "updated_at": "2026-12-03T07:08:28+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -45,7 +45,14 @@
     "source_diversity": "Discovery included AP, Axios, ADP, Salesforce and Snowflake filings/presentations, Marvell filing, Berkshire statement, Z.ai and Chinese-language specialist reports, European Commission/Council and US policy reporting. No single outlet gatekeeper.",
     "ai_policy_sweep": "Dec 2 Nvidia congressional hearing was scrutiny of existing export-control issue, not a new law, rule or enforcement order; no headline absent a new binding decision. EU AI Act December 2 preexisting-system transparency deadline already covered in prior edition; no new stage. Other US/China AI policy searches found no separately verified qualifying formal action before cutoff.",
     "major_news_omission_audit": "Latest completed US S&P 500 essentially flat, Nasdaq -0.4%, Dow +0.6%, Nvidia -3%; considered but excluded as no material thesis-changing market dislocation. Checked chip earnings, software earnings, US labor, Berkshire transition, China AI access and AI policy.",
-    "access_limitations": "Salesforce current 8-K accessible as signed document; stable investor quarterly page used for reader link. Snowflake stable investor presentation used. No paywalled snippet used."
+    "access_limitations": "Salesforce current 8-K accessible as signed document; stable investor quarterly page used for reader link. Snowflake stable investor presentation used. No paywalled snippet used.",
+    "title_story_order": "Passed: Snowflake lead in title, summary, Top Headline 1 and spoken treatment; written headline equals title handoff.",
+    "headline_numbering": "Passed: six distinct Top Headlines numbered 1 through 6.",
+    "sensitive_terms": "Written draft, spoken handoff and title passed deterministic check.",
+    "spoken_length": "1483 Han characters; above 1200 weekday hard minimum and within 1500 soft guide.",
+    "date_naturalness": "Fixed Dec 3 opening only once; earnings reporting periods and ADP November period distinguished.",
+    "compute_ledger": "No comparable tracked price/utilization series established from new Marvell revenue; no ledger value added.",
+    "call_ledger": "No well-grounded threshold call; existing ledger retained."
   },
   "sources": [
     "https://investor.salesforce.com/financials/quarterly-results/default.aspx",
@@ -56,5 +63,12 @@
     "https://m.ithome.com/html/1035646.htm",
     "https://z.ai/blog/glm-5.4",
     "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
-  ]
+  ],
+  "research_completed_at": "2026-12-03T07:05:00+08:00",
+  "written_staged_at": "2026-12-03T07:08:28+08:00",
+  "spoken_committed_at": "2026-12-03T07:08:28+08:00",
+  "spoken_han_count": 1483,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Snowflake FY27 Q3 product revenue $1.682B, +45% Y/Y"
 }
