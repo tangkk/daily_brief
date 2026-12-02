@@ -1,14 +1,60 @@
 {
   "date": "2026-12-03",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-03T07:01:50+08:00",
-  "updated_at": "2026-12-03T07:01:50+08:00",
+  "updated_at": "2026-12-03T07:04:44+08:00",
   "artifact_state": {
     "written_draft": false,
     "spoken_canonical": false,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_cutoff": "2026-12-03T07:00:00+08:00",
+  "history_window_checked": "2026-11-03 through 2026-12-02; strong window 2026-11-26 through 2026-12-02",
+  "prior_edition_checked": "2026-12-02",
+  "stress_market_date": "2026-12-02",
+  "market_stress_index": 78.5,
+  "candidate_pool": [
+    "Salesforce Dec 2 FY27 Q3 revenue $11.6B and 2M Slackbot MAU",
+    "Snowflake Dec 2 FY27 Q3 product revenue $1.682B, +45% Y/Y, NRR 129%",
+    "Marvell Dec 1 FY27 Q3 revenue $3.155B, data center +75% Y/Y",
+    "ADP Dec 2 November private payrolls +76K, October revised +67K",
+    "Berkshire Dec 1 Buffett death after prearranged CEO and chair handovers",
+    "Z.ai Dec 2 GLM-5.4 public API availability, model originally launched Nov 23",
+    "Dec 2 US S&P 500 near-flat, Nasdaq -0.4%, Nvidia -3%",
+    "Dec 2 Nvidia congressional hearing and EU AI Act enforcement follow-up"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "US index and Nvidia share moves alone do not materially change existing AI-valuation thesis; investigation remains unresolved",
+      "EU AI Act existing-system deadline covered Dec 2; no verified new implementation stage",
+      "GLM-5.4 architecture/model release occurred Nov 23; only API access is new"
+    ],
+    "admitted": [
+      "Salesforce new quarterly cash/usage results",
+      "Snowflake new quarterly recognized product revenue and retention",
+      "Marvell new recognized data-center revenue, separate from November merger announcement",
+      "ADP new November payroll measurement",
+      "Berkshire founder death after prior leadership handovers; new governance state",
+      "GLM-5.4 newly available through metered API, separate commercial delivery stage"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery included AP, Axios, ADP, Salesforce and Snowflake filings/presentations, Marvell filing, Berkshire statement, Z.ai and Chinese-language specialist reports, European Commission/Council and US policy reporting. No single outlet gatekeeper.",
+    "ai_policy_sweep": "Dec 2 Nvidia congressional hearing was scrutiny of existing export-control issue, not a new law, rule or enforcement order; no headline absent a new binding decision. EU AI Act December 2 preexisting-system transparency deadline already covered in prior edition; no new stage. Other US/China AI policy searches found no separately verified qualifying formal action before cutoff.",
+    "major_news_omission_audit": "Latest completed US S&P 500 essentially flat, Nasdaq -0.4%, Dow +0.6%, Nvidia -3%; considered but excluded as no material thesis-changing market dislocation. Checked chip earnings, software earnings, US labor, Berkshire transition, China AI access and AI policy.",
+    "access_limitations": "Salesforce current 8-K accessible as signed document; stable investor quarterly page used for reader link. Snowflake stable investor presentation used. No paywalled snippet used."
+  },
+  "sources": [
+    "https://investor.salesforce.com/financials/quarterly-results/default.aspx",
+    "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf",
+    "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+    "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November",
+    "https://www.berkshirehathaway.com/news/dec0126.pdf",
+    "https://m.ithome.com/html/1035646.htm",
+    "https://z.ai/blog/glm-5.4",
+    "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c"
+  ]
 }
