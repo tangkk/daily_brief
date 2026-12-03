@@ -1,16 +1,16 @@
 {
   "date": "2026-12-04",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-04T07:02:14+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-04T07:05:21+08:00",
+  "updated_at": "2026-12-04T07:09:30+08:00",
   "research_cutoff": "2026-12-04T07:00:00+08:00",
   "history_window_checked": "2026-11-04 through 2026-12-03; strong window 2026-11-27 through 2026-12-03",
   "prior_edition_checked": "2026-12-03",
@@ -50,7 +50,14 @@
     "source_diversity": "Discovery across AP, Axios, Time, Chinese-language technology/business reporting, US agency/legislative primary documents, Amazon and C3 filings/releases, US Labor Department, ESA. No one outlet controlled candidate pool.",
     "ai_policy_sweep": "US H.R. 2347 passed Dec 1 and signed Dec 3: enacted energy/data-center permitting and electricity-cost planning, included. Dec 2 NSA advisory is agency guidance, not a new legal ban; included as technical-risk story. EU AI Act Dec 2 stage already covered; Nvidia hearing had no new binding decision. China and EU search found no additional verified new formal AI restriction before cutoff.",
     "major_news_omission_audit": "Dec 3 S&P +0.1%, Nasdaq +0.3%, Dow -0.2%; Nvidia hearing and share fluctuations reviewed, no new policy/major index move. Bitcoin fell below $52K and cybersecurity stocks moved sharply, included in Markets with encryption story. After-close Docusign/Veeva/Samsara results not yet available in readable primary sources by cutoff.",
-    "access_limitations": "Relied on full-text Amazon, NSA, C3, US Labor Department, ESA, GPO and accessible AP reporting; no paywalled snippet used."
+    "access_limitations": "Relied on full-text Amazon, NSA, C3, US Labor Department, ESA, GPO and accessible AP reporting; no paywalled snippet used.",
+    "title_story_order": "Passed: enacted energy law leads title, opening summary, written Top Headline 1 and spoken detail; draft headline equals title handoff.",
+    "headline_numbering": "Passed: six distinct Top Headlines numbered 1 through 6.",
+    "sensitive_terms": "Written draft, spoken handoff and title passed deterministic check.",
+    "spoken_length": "1482 Han characters; above 1200 hard minimum and within 1500 soft guide.",
+    "date_naturalness": "Fixed Dec 4 opening once; Dec 1 bond price reference, Dec 2 cybersecurity advice and distinct benefit-claim weeks retained only for chronology.",
+    "compute_ledger": "No new comparable tracked price/utilization indicator; ledger unchanged.",
+    "call_ledger": "No well-grounded threshold call; ledger unchanged."
   },
   "sources": [
     "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
@@ -63,5 +70,11 @@
     "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
     "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
   ],
-  "research_completed_at": "2026-12-04T07:05:21+08:00"
+  "research_completed_at": "2026-12-04T07:05:21+08:00",
+  "spoken_han_count": 1482,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Amazon $13B convertible note pricing, 0.75% coupon",
+  "written_staged_at": "2026-12-04T07:09:30+08:00",
+  "spoken_committed_at": "2026-12-04T07:09:30+08:00"
 }
