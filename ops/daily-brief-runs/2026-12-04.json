@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-04T07:02:14+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,58 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-04T07:02:14+08:00"
+  "updated_at": "2026-12-04T07:05:21+08:00",
+  "research_cutoff": "2026-12-04T07:00:00+08:00",
+  "history_window_checked": "2026-11-04 through 2026-12-03; strong window 2026-11-27 through 2026-12-03",
+  "prior_edition_checked": "2026-12-03",
+  "stress_market_date": "2026-12-03",
+  "market_stress_index": 77.6,
+  "candidate_pool": [
+    "Dec 3 US energy permitting law signed, with data-center power cost plans",
+    "Dec 1 Amazon priced $13B 0.75% convertible notes; not covered in preceding editions",
+    "Dec 2 NSA post-quantum advisory and joint assessment with CISA/ONCD",
+    "Dec 2 C3 AI quarterly revenue $53.2M, withdrew annual guidance",
+    "Dec 3 US initial claims 181K for Nov 28 week",
+    "Dec 2 ESA Gaia DR4, 1.5 trillion observations",
+    "Dec 3 Bitcoin below $52K and cybersecurity share dislocation",
+    "Dec 3 US stocks S&P +0.1%, Nasdaq +0.3%, Dow -0.2%",
+    "Dec 2 Nvidia hearing on existing chip export issues",
+    "Dec 3 China machinery output reporting",
+    "Dec 2 EU AI Act transparency deadline already covered"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "EU AI Act old-system transparency deadline was Top Headline Dec 2; no new implementation event",
+      "Dec 3 Nvidia hearing did not establish a new chip rule, license decision, or verified change in supply",
+      "Dec 3 US broad indexes moved less than 0.3%; no thesis-changing broad repricing",
+      "Bitcoin drop and cybersecurity stocks treated as market consequence of the encryption event, not independent headline",
+      "China machinery data lacks new globally material AI-specific information"
+    ],
+    "admitted": [
+      "US energy law crossed from passed bill to signed law Dec 3; direct data-center power procurement implications",
+      "Amazon new convertible debt pricing has concrete financing terms separate from Dec 2 chip product story",
+      "NSA/CISA/ONCD newly disclosed cryptography risk assessment and transition guidance",
+      "C3 AI new actual quarterly revenue, cash use, and withdrawal of full-year guidance",
+      "Weekly US initial claims new 181K observation",
+      "Gaia DR4 newly released dataset and discoveries"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across AP, Axios, Time, Chinese-language technology/business reporting, US agency/legislative primary documents, Amazon and C3 filings/releases, US Labor Department, ESA. No one outlet controlled candidate pool.",
+    "ai_policy_sweep": "US H.R. 2347 passed Dec 1 and signed Dec 3: enacted energy/data-center permitting and electricity-cost planning, included. Dec 2 NSA advisory is agency guidance, not a new legal ban; included as technical-risk story. EU AI Act Dec 2 stage already covered; Nvidia hearing had no new binding decision. China and EU search found no additional verified new formal AI restriction before cutoff.",
+    "major_news_omission_audit": "Dec 3 S&P +0.1%, Nasdaq +0.3%, Dow -0.2%; Nvidia hearing and share fluctuations reviewed, no new policy/major index move. Bitcoin fell below $52K and cybersecurity stocks moved sharply, included in Markets with encryption story. After-close Docusign/Veeva/Samsara results not yet available in readable primary sources by cutoff.",
+    "access_limitations": "Relied on full-text Amazon, NSA, C3, US Labor Department, ESA, GPO and accessible AP reporting; no paywalled snippet used."
+  },
+  "sources": [
+    "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+    "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/xhtml/BILLS-119hr2347eas.html",
+    "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+    "https://www.c3.ai/news/c3-ai-announces-fiscal-second-quarter-2027-results",
+    "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf",
+    "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "https://apnews.com/article/stocks-markets-nvidia-ai-oil-rates-17c2269d42045d58402e51f85057f3de"
+  ],
+  "research_completed_at": "2026-12-04T07:05:21+08:00"
 }
