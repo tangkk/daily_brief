@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-05T07:01:53+08:00",
-  "updated_at": "2026-12-05T07:04:26+08:00",
+  "updated_at": "2026-12-05T07:08:12+08:00",
   "research_cutoff": "2026-12-05T07:00:00+08:00",
   "history_window_checked": "2026-11-05 through 2026-12-04; strong window 2026-11-28 through 2026-12-04",
   "prior_edition_checked": "2026-12-04",
@@ -40,7 +40,14 @@
     "source_diversity": "Discovery across AP, Axios, BLS, Statistics Canada, SEC filings, three company IR releases, China MIIT and regional Chinese reporting; no single publisher controlled candidates.",
     "ai_policy_sweep": "US prior energy law was signed Dec 3 and already covered Dec 4; no new implementation decision. EU Dec 2 AI Act stage already covered. China MIIT notice dated Dec 2 opens Dec 3-9 comment on nine proposed mandatory humanoid standards; proposal, no binding standard. No additional verified new formal frontier-model or chip restriction by cutoff.",
     "major_news_omission_audit": "Checked Dec 4 S&P, Nasdaq, Dow and major semiconductor/neocloud moves; material tech-led selloff included. US payrolls included. OpenAI internal-revenue shortfall attributed to WSJ via readable AP only without unverified exclusive numbers. UK voluntary AI principles lacked binding change.",
-    "access_limitations": "WSJ original internal OpenAI target figures not read; AP full text used only for the attributed shortfall. All other numeric claims use readable primary releases or AP closing-market copy."
+    "access_limitations": "WSJ original internal OpenAI target figures not read; AP full text used only for the attributed shortfall. All other numeric claims use readable primary releases or AP closing-market copy.",
+    "title_story_order": "Passed: market selloff leads title, opening summary and Top Headline 1; draft headline equals title handoff.",
+    "headline_numbering": "Passed: seven distinct Top Headlines numbered 1 through 7.",
+    "sensitive_terms": "Written draft, spoken handoff and title passed deterministic check.",
+    "spoken_length": "1439 Han characters; above 1200 hard minimum and within 1250-1450 editorial target.",
+    "date_naturalness": "Fixed Dec 5 opening once; Dec 4 market close described by session; company fiscal-quarter dates retained for context.",
+    "compute_ledger": "No new comparable tracked price, utilization or shipment indicator; ledger unchanged.",
+    "call_ledger": "No well-grounded threshold call; ledger unchanged."
   },
   "sources": [
     "https://www.bls.gov/news.release/empsit.nr0.htm",
@@ -54,12 +61,18 @@
   ],
   "research_completed_at": "2026-12-05T07:04:26+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "spoken_han_count": 1439,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "number_of_day": "Nasdaq Composite -2.4% on Dec 4 US session",
+  "written_staged_at": "2026-12-05T07:08:12+08:00",
+  "spoken_committed_at": "2026-12-05T07:08:12+08:00"
 }
