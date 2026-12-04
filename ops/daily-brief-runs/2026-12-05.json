@@ -1,9 +1,58 @@
 {
   "date": "2026-12-05",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-05T07:01:53+08:00",
-  "updated_at": "2026-12-05T07:01:53+08:00",
+  "updated_at": "2026-12-05T07:04:26+08:00",
+  "research_cutoff": "2026-12-05T07:00:00+08:00",
+  "history_window_checked": "2026-11-05 through 2026-12-04; strong window 2026-11-28 through 2026-12-04",
+  "prior_edition_checked": "2026-12-04",
+  "stress_market_date": "2026-12-04",
+  "market_stress_index": 80.7,
+  "candidate_pool": [
+    "Dec 4 US payrolls -6K, unemployment 4.0%, September/October revised down 78K",
+    "Dec 4 US S&P -1.5%, Nasdaq -2.4%, Nvidia -7.8%, CoreWeave -12.2%",
+    "Dec 3 Docusign quarterly revenue $896.9M and IAM share of ARR 17.4%",
+    "Dec 3 Veeva quarterly revenue $953.4M and 28 new Vault CRM customers",
+    "Dec 3 Samsara quarterly revenue $541.2M and ARR $2.263B",
+    "Dec 4 Canada November employment +24K and unemployment 6.4%",
+    "Dec 2 China MIIT posted nine proposed mandatory humanoid robot standards for Dec 3-9 comment",
+    "Dec 4 WSJ reported OpenAI short of internal revenue target, cited by AP; exact internal figures not independently verified",
+    "Dec 4 AP reported UK AI principles initiative, voluntary not binding",
+    "Dec 3 US energy permitting enacted, Dec 2 EU AI Act stage already covered"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Dec 3 US energy permitting signing was Dec 4 lead; no new implementation event",
+      "Dec 2 EU AI Act transparency deadline was Dec 2 headline; no new enforcement event",
+      "OpenAI reported target shortfall retained as attributed market context, not separate headline because exact figures lack readable independent confirmation",
+      "UK voluntary principles did not change binding AI obligations"
+    ],
+    "admitted": [
+      "Nov US payroll release is a new official monthly observation with large downward revisions",
+      "Dec 4 US equity close is a material new repricing after Dec 3's small index moves",
+      "Docusign, Veeva and Samsara each reported new quarterly customer, revenue or ARR evidence in distinct agreement, life-sciences and physical-operations software markets",
+      "Canada Nov labour survey is a new independent national reading",
+      "China humanoid standards moved to formal proposed-project comment stage with no binding standard yet"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across AP, Axios, BLS, Statistics Canada, SEC filings, three company IR releases, China MIIT and regional Chinese reporting; no single publisher controlled candidates.",
+    "ai_policy_sweep": "US prior energy law was signed Dec 3 and already covered Dec 4; no new implementation decision. EU Dec 2 AI Act stage already covered. China MIIT notice dated Dec 2 opens Dec 3-9 comment on nine proposed mandatory humanoid standards; proposal, no binding standard. No additional verified new formal frontier-model or chip restriction by cutoff.",
+    "major_news_omission_audit": "Checked Dec 4 S&P, Nasdaq, Dow and major semiconductor/neocloud moves; material tech-led selloff included. US payrolls included. OpenAI internal-revenue shortfall attributed to WSJ via readable AP only without unverified exclusive numbers. UK voluntary AI principles lacked binding change.",
+    "access_limitations": "WSJ original internal OpenAI target figures not read; AP full text used only for the attributed shortfall. All other numeric claims use readable primary releases or AP closing-market copy."
+  },
+  "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
+    "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+    "https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx",
+    "https://ir.veeva.com/news/news-details/2026/Veeva-Announces-Fiscal-2027-Third-Quarter-Results/default.aspx",
+    "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+    "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html"
+  ],
+  "research_completed_at": "2026-12-05T07:04:26+08:00",
   "artifact_state": {
     "written_draft": false,
     "spoken_canonical": false,
