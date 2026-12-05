@@ -2,10 +2,10 @@
   "date": "2026-12-06",
   "edition": "weekly_review",
   "run_type": "weekly_review",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-06T07:02:07+08:00",
-  "updated_at": "2026-12-06T07:02:07+08:00",
+  "updated_at": "2026-12-06T07:04:11+08:00",
   "research_cutoff": "2026-12-06T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,61 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-06T07:04:11+08:00",
+  "history_window_checked": "2026-11-06 through 2026-12-05; strong window 2026-11-29 through 2026-12-05",
+  "prior_edition_checked": "2026-12-05",
+  "prior_weekly_review_checked": "2026-11-29",
+  "stress_market_date": "2026-12-04",
+  "market_stress_index": 81.2,
+  "number_of_week": "US November nonfarm payrolls -6,000",
+  "candidate_pool": [
+    "US November payrolls -6K and September/October combined downward revision -78K",
+    "Dec 4 tech-led US selloff; completed week S&P -0.01%, Nasdaq +0.24%, Dow -0.03%",
+    "Snowflake product revenue $1.682B +45%; Marvell data-center revenue +75%",
+    "Salesforce revenue $11.6B including $470M Informatica; C3 AI revenue $53.2M -29%",
+    "Docusign IAM 17.4% of ARR; Veeva 28 new Vault CRM customers; Samsara ARR $2.2631B",
+    "Amazon $13B convertible note priced at 0.75%; Trainium3SR limited preview",
+    "China MIIT Dec 4 published IDC/cloud/compute billing notice, dated Sep 24",
+    "EU Nov flash CPI 3.7% from 4.0%; China Nov manufacturing PMI 49.4",
+    "US Dec 3 energy permitting law signed; EU Dec 2 AI Act transparency transition",
+    "China Dec 2 proposed humanoid robot standards; no binding standard yet"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Nov 29 AI supplier backlog and GDS utilization retained as prior Sunday baseline, not republished as new",
+      "US Nov 30 and Dec 1 index rebound, and Dec 4 selloff, synthesized as completed week rather than repeated session headlines",
+      "Anthropic training delay, Israel GPU plan, EU transparency transition, US energy law and China robot standards were covered in Daily editions; included only where they change the weekly thesis",
+      "China agent-terminal network notice search result showed original Oct 24 document and Nov 6 publication, not a new Dec 2 policy; excluded"
+    ],
+    "admitted": [
+      "US Nov payroll release and revisions materially weaken hiring assessment",
+      "Completed weekly market path shows early recovery erased by tech-led Friday repricing",
+      "Supplier and enterprise software actual sales diverge from C3 AI revenue contraction and unsegmented AI feature usage",
+      "China Dec 4 IDC billing notice was newly published and has concrete cloud/compute invoice and usage transparency requirements"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across BLS, Eurostat, Chinese NBS and MIIT, SEC and company IR, AP and accessible regional/specialist reporting; no single reporting lineage controlled candidate pool.",
+    "ai_policy_sweep": "US Dec 3 enacted energy-permitting law affects data-center power cost planning; EU Dec 2 Article 50 grace period expired; China MIIT Dec 2 humanoid standard proposal remains proposed; China MIIT Dec 4 published IDC billing notice dated Sep 24 with cloud/compute billing and Token usage requirements. No later verified binding frontier-model or chip-control change by Dec 6 07:00 CST cutoff.",
+    "major_news_omission_audit": "Checked latest completed Dec 4 S&P/Nasdaq/Dow session and weekly performance, semiconductor/neocloud selloff, jobs report, company results, major AI policy, China and Europe. US market rebound and selloff synthesized at week level.",
+    "access_limitations": "WSJ exclusive OpenAI internal target figures remain unverified; excluded numerical claims. Primary sources and readable AP used for included figures.",
+    "stress_index": "Dec 4 recomputed 81.2; Nov 27 recomputed 82.6, weekly change -1.4; top Dec 4 pressure components USD, HYG and CSI 300.",
+    "compute_ledger": "No new comparable GPU rental price or utilization rate; Marvell realized data-center chip revenue, Trainium3SR limited preview, and Israel planned capacity distinguished.",
+    "call_ledger": "No new well-grounded threshold call; ledger unchanged.",
+    "concept_ledger": "Candidate: usage-based cloud/Token billing, tied to Dec 4 MIIT notice and AI inference economics; not previously explained."
+  },
+  "sources": [
+    "https://www.bls.gov/news.release/empsit.nr0.htm",
+    "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+    "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+    "https://s26.q4cdn.com/463892824/files/doc_financials/2027/q3/Q3-FY2027-Investor-Presentation_vFF.pdf",
+    "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/",
+    "https://www.c3.ai/news/c3-ai-announces-fiscal-second-quarter-2027-results",
+    "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+    "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_251a00b61a8e40b89aca16012e059fed.html",
+    "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
+  ]
 }
