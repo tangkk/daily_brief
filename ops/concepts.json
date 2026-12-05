@@ -41,6 +41,13 @@
       "date": "2026-11-29",
       "edition": "_drafts/2026-11-29-daily-brief.md",
       "tied_to": "GDS 81.2% in-service utilization and 91.3% under-construction pre-commitment"
+    },
+    {
+      "concept": "按用量计费",
+      "concept_en": "usage-based cloud and token billing",
+      "date": "2026-12-06",
+      "edition": "_drafts/2026-12-06-daily-brief.md",
+      "tied_to": "China MIIT Dec 4 IDC/cloud/compute billing notice and AI inference economics"
     }
   ]
 }
