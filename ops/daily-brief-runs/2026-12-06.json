@@ -5,7 +5,7 @@
   "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-06T07:02:07+08:00",
-  "updated_at": "2026-12-06T07:06:34+08:00",
+  "updated_at": "2026-12-06T07:08:03+08:00",
   "research_cutoff": "2026-12-06T07:00:00+08:00",
   "artifact_state": {
     "written_draft": true,
@@ -62,7 +62,7 @@
     "weekly_structure": "Passed: overview, weekly number, markets/employment, integrated AI Credit Cycle, regions, policy, persistent state, concept and outlook.",
     "sensitive_terms": "Written draft and title passed written checker; spoken passed Podcast checker.",
     "spoken_length": "2069 Han characters; Sunday 1800 hard floor passed.",
-    "date_naturalness": "Fixed Dec 6 opening and Sunday sentence; US Friday close, November employment period, Dec 4 Chinese notice publication and Sep 24 document date separated."
+    "date_naturalness": "Fixed Dec 6 opening on its own line and Sunday sentence at start of next paragraph; event dates and reporting periods distinguished."
   },
   "sources": [
     "https://www.bls.gov/news.release/empsit.nr0.htm",
@@ -81,5 +81,13 @@
   "spoken_committed_at": "2026-12-06T07:06:34+08:00",
   "spoken_han_count": 2069,
   "title_handoff_ready": true,
-  "stress_handoff_ready": true
+  "stress_handoff_ready": true,
+  "recovery_history": [
+    {
+      "stage": "ingest_daily_handoff",
+      "run_id": 47580667003,
+      "failure": "fixed spoken opening was followed by summary on first line; ingestion requires first line to equal opening exactly",
+      "repair": "same-date handoff formatting corrected before canonical Podcast episode creation"
+    }
+  ]
 }
