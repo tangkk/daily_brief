@@ -2,14 +2,14 @@
   "date": "2026-12-07",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-07T07:01:54+08:00",
-  "updated_at": "2026-12-07T07:07:17+08:00",
+  "updated_at": "2026-12-07T07:08:20+08:00",
   "research_cutoff": "2026-12-07T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -61,7 +61,7 @@
     "call_ledger": "No new sufficiently grounded threshold call; no ledger addition.",
     "title_story_order": "Moore delivery leads title, summary and Top Headline 1; headline front matter equals title handoff.",
     "headline_structure": "Six distinct consecutive headings 1-6.",
-    "sensitive_terms": "Written draft and title deterministic checks passed; spoken check pending final path.",
+    "sensitive_terms": "Written draft and title passed Daily Brief checker; spoken passed Podcast checker.",
     "spoken_length": "1385 Han characters, within 1250-1450 target.",
     "date_naturalness": "Fixed opening on own line, prior Friday market close separated from Monday edition; upcoming US overnight trading starts after cutoff."
   },
@@ -74,5 +74,10 @@
     "https://www.cnsa.gov.cn/n6758823/n6758839/c10819396/content.html",
     "https://www.xinhuanet.com/politics/20261205/be4a6acad57a4f879ea7f9f7d31547f7/c.html",
     "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
-  ]
+  ],
+  "written_staged_at": "2026-12-07T07:08:20+08:00",
+  "spoken_committed_at": "2026-12-07T07:08:20+08:00",
+  "spoken_han_count": 1385,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true
 }
