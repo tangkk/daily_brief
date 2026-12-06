@@ -2,10 +2,10 @@
   "date": "2026-12-07",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-07T07:01:54+08:00",
-  "updated_at": "2026-12-07T07:01:54+08:00",
+  "updated_at": "2026-12-07T07:07:17+08:00",
   "research_cutoff": "2026-12-07T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,64 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-07T07:07:17+08:00",
+  "history_window_checked": "2026-11-07 through 2026-12-06; strong window 2026-11-30 through 2026-12-06",
+  "prior_edition_checked": "2026-12-06",
+  "stress_market_date": "2026-12-04",
+  "market_stress_index": 81.2,
+  "number_of_day": "20,000 MTT S5000 GPUs delivered for one customer-led cluster",
+  "candidate_pool": [
+    "Moore Threads 20,000 MTT S5000 GPUs delivered and cluster powered on, disclosed Dec 6 evening / Dec 7 filing",
+    "Mabwell 9MW2821 interim analyses met primary endpoints in two Phase III trials, Dec 6",
+    "TSMC fifth Arizona fab broke ground Dec 4; actual construction phase change not covered in preceding editions",
+    "OpenAI posted six exotic four-sphere manuscripts Dec 4; claim awaits independent review",
+    "CNSA reusable launch-vehicle standards framework 1.0 issued Dec 6",
+    "CR450 design finalization announced Dec 5 after 70 tests and 600,000 km",
+    "Nasdaq and NYSE Arca 23/5 overnight session scheduled for Dec 6 21:00 ET, after 07:00 CST cutoff",
+    "ECB Moulin Dec 6 rate-hike comment, individual member statement without council decision",
+    "First Ascent pediatric cancer device breakthrough designation granted Nov 19 and disclosed Dec 3"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Dec 4 US equity selloff and Nov payrolls already covered Dec 5 and Dec 6; retained only as dated market baseline",
+      "Dec 5 OpenAI/Anthropic cryptography statement continues Dec 4 cyber-risk story without verified new technical disclosure",
+      "US energy law and EU AI Act transition already covered during Dec 2-6",
+      "Nasdaq/NYSE Arca overnight trading announced earlier; actual start after editorial cutoff, kept in watchlist",
+      "FDA device designation granted Nov 19 and disclosed Dec 3; lower significance and weaker recency than selected developments",
+      "ECB council-member comment is no formal decision and gives no binding policy change"
+    ],
+    "admitted": [
+      "Moore Threads: new completed hardware delivery and powered-on state, distinct from prior planned capacity",
+      "Mabwell: two Phase III interim endpoint results are new binding clinical evidence; full effect sizes pending",
+      "TSMC: fifth fab actual groundbreaking is a phase change from earlier investment plan",
+      "OpenAI: six new public manuscripts create a reviewable technical claim, not an accepted proof",
+      "CNSA: new published framework details recovery and reuse chain",
+      "CR450: finished design review following 70 tests and 600,000 km; permits and operations pending"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery checked AP, Reuters syndicated copy, Axios, Chinese financial and regional reporting, company and exchange filings, CNSA, Xinhua, TSMC, OpenAI research repository, ECB and EU/US/China policy materials. No one outlet was a discovery gatekeeper.",
+    "ai_policy_sweep": "At Dec 7 07:00 CST cutoff, no new eligible binding AI policy action verified on Dec 6. China NDA data-rules consultation ended Dec 6 but remains a proposal; Dec 2 EU transition and Dec 3 US energy law were previously covered. Congress site robot blocked; checked other official and independent sources.",
+    "major_news_omission_audit": "Latest completed US session was Dec 4, already covered Dec 5/6 (Nasdaq -2.4%, S&P -1.5%, Dow -0.8%). Reviewed TSMC construction, Moore GPU delivery, Mabwell trials, China engineering, OpenAI math, exchange hours and AI policy. No fresh US cash-equity session had closed.",
+    "access_limitations": "Reuters direct access not used for material figures; company/filing primary sources used. Moore Threads filing read through full-text Sina copy of company announcement. OpenAI math claim reported solely as a published claim; independent expert acceptance not established.",
+    "stress_index": "Dec 4 reading 81.2, prev Dec 3 78.8, change +2.4; same market date as Dec 6 edition; no new market close.",
+    "compute_ledger": "Moore Threads 20k single-project delivery added as a one-off dashboard fact; no regularly published comparable series or new price/utilization datapoint, so tracked indicator ledger not changed.",
+    "call_ledger": "No new sufficiently grounded threshold call; no ledger addition.",
+    "title_story_order": "Moore delivery leads title, summary and Top Headline 1; headline front matter equals title handoff.",
+    "headline_structure": "Six distinct consecutive headings 1-6.",
+    "sensitive_terms": "Written draft and title deterministic checks passed; spoken check pending final path.",
+    "spoken_length": "1385 Han characters, within 1250-1450 target.",
+    "date_naturalness": "Fixed opening on own line, prior Friday market close separated from Monday edition; upcoming US overnight trading starts after cutoff."
+  },
+  "sources": [
+    "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12743878&stockid=688795",
+    "https://mabwell.com/en/news_info/id-250.html",
+    "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710435.PDF",
+    "https://pr.tsmc.com/english/news/3358",
+    "https://github.com/openai/math/blob/main/history.md",
+    "https://www.cnsa.gov.cn/n6758823/n6758839/c10819396/content.html",
+    "https://www.xinhuanet.com/politics/20261205/be4a6acad57a4f879ea7f9f7d31547f7/c.html",
+    "https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs-for-issuers"
+  ]
 }
