@@ -2,14 +2,14 @@
   "date": "2026-12-08",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-08T07:02:00+08:00",
-  "updated_at": "2026-12-08T07:10:00+08:00",
+  "updated_at": "2026-12-08T07:18:00+08:00",
   "research_cutoff": "2026-12-08T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -53,7 +53,14 @@
     "ai_policy_sweep": "Dec 7 TIME interview reports Sen. Slotkin advocating an AI-development/data-center/chip-export pause and safety-agency ideas. At Dec 8 07:00 CST cutoff no new bill introduction, committee action, agency rule or enacted restriction was verified; exclude as individual advocacy without direct legal effect. Earlier EU and US AI/energy rules already covered.",
     "major_news_omission_audit": "Checked Dec 7 US close, Nvidia and Tesla repricing, Lilly Phase III result, China reserve and fund rules, Fed credit/expectations, Eurostat GDP, regional technology reporting and AI policy. China reserves retained in China dashboard; Eurostat unchanged and low-information startup financing not promoted.",
     "access_limitations": "Material facts use readable company, SEC, central-bank, ministry and AP full text; Reuters syndication used only for cross-check of Lilly trial.",
-    "stress_index": "Dec 7 market reading 81.4 versus Dec 4 81.2, change +0.2; top components HYG, dollar, CSI 300; no spoken stress sentence required."
+    "stress_index": "Dec 7 market reading 81.4 versus Dec 4 81.2, change +0.2; top components HYG, dollar, CSI 300; no spoken stress sentence required.",
+    "compute_ledger": "No new comparable tracked indicator; equity prices remain in market dashboard only. Ledger unchanged.",
+    "call_ledger": "No sufficiently grounded new threshold call; ledger unchanged.",
+    "title_story_order": "Lilly direct Phase III comparison leads title, written summary, spoken summary and Top Headline 1; written headline equals title handoff.",
+    "headline_structure": "Six distinct consecutive headings 1-6; deterministic structure validator passed.",
+    "sensitive_terms": "Written draft/title passed Daily Brief checker; spoken/title passed Podcast checker.",
+    "spoken_length": "1406 Han characters, within 1250-1450 editorial target.",
+    "date_naturalness": "Fixed opening only full date in spoken copy; relative references anchored to Dec 8 Shanghai edition and US Dec 7 market session."
   },
   "sources": [
     "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
@@ -63,5 +70,10 @@
     "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
     "https://www.federalreserve.gov/releases/g19/current/",
     "https://www.safe.gov.cn/safe/2026/1207/28214.html"
-  ]
+  ],
+  "written_staged_at": "2026-12-08T07:18:00+08:00",
+  "spoken_committed_at": "2026-12-08T07:18:00+08:00",
+  "spoken_han_count": 1406,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true
 }
