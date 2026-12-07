@@ -2,10 +2,10 @@
   "date": "2026-12-08",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-08T07:02:00+08:00",
-  "updated_at": "2026-12-08T07:02:00+08:00",
+  "updated_at": "2026-12-08T07:10:00+08:00",
   "research_cutoff": "2026-12-08T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,53 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-08T07:10:00+08:00",
+  "history_window_checked": "2026-11-08 through 2026-12-07; strong window 2026-12-01 through 2026-12-07",
+  "prior_edition_checked": "2026-12-07",
+  "stress_market_date": "2026-12-07",
+  "market_stress_index": 81.4,
+  "candidate_pool": [
+    "Lilly TRIUMPH-5 head-to-head Phase III top-line results Dec 7",
+    "US Dec 7 cash session: Nasdaq -1.5%, S&P -1%, Nvidia -5.7%",
+    "SpaceX special committee ended Tesla combination review Dec 7; Tesla -10.4%",
+    "China national social security fund investment rule published Dec 7, effective Jan 1",
+    "New York Fed November household survey released Dec 7, one-year inflation expectation 3.5%",
+    "Federal Reserve October consumer credit released Dec 7, 1.4% annualized growth",
+    "China November FX reserves down $21bn or 0.62%, official Dec 7 release",
+    "Eurostat Q3 GDP/employment regular Dec 7 release without material euro-area revision",
+    "Senator Slotkin AI pause interview Dec 7; no verified bill or binding step"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Nvidia Dec 4 late 10-Q notice was already reflected in Dec 5-6 AI equity coverage; Dec 7 price change enters market-wide cash-session story, not a duplicate filing headline",
+      "TSMC Arizona fifth fab, Moore Threads delivery, Mabwell trials and OpenAI topology manuscripts were covered Dec 7",
+      "Euro-area Q3 GDP remained 0.4%; regular Eurostat release adds little to prior estimate",
+      "Senator AI-pause proposals lack verified committee action, bill text or legal effect"
+    ],
+    "admitted": [
+      "Lilly: new direct Phase III comparison and quantified efficacy/safety result",
+      "US equities: new completed Dec 7 session extends the Dec 4 selloff with independently observed prices",
+      "Tesla-SpaceX: formal termination of previously active merger review and material stock move",
+      "China social fund: published approved rule with effective date and binding allocation bounds",
+      "NY Fed: new survey result and 0.4pp one-year expectation shift",
+      "Fed G.19: new October credit reading showing marked slowdown in revolving borrowing"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery checked AP, Reuters full-text syndication, Axios, company releases, SEC filings, Federal Reserve and New York Fed data, Eurostat, China finance and FX authorities, Chinese financial reporting, TIME, and science/health reporting. No single reporting lineage controlled selection.",
+    "ai_policy_sweep": "Dec 7 TIME interview reports Sen. Slotkin advocating an AI-development/data-center/chip-export pause and safety-agency ideas. At Dec 8 07:00 CST cutoff no new bill introduction, committee action, agency rule or enacted restriction was verified; exclude as individual advocacy without direct legal effect. Earlier EU and US AI/energy rules already covered.",
+    "major_news_omission_audit": "Checked Dec 7 US close, Nvidia and Tesla repricing, Lilly Phase III result, China reserve and fund rules, Fed credit/expectations, Eurostat GDP, regional technology reporting and AI policy. China reserves retained in China dashboard; Eurostat unchanged and low-information startup financing not promoted.",
+    "access_limitations": "Material facts use readable company, SEC, central-bank, ministry and AP full text; Reuters syndication used only for cross-check of Lilly trial.",
+    "stress_index": "Dec 7 market reading 81.4 versus Dec 4 81.2, change +0.2; top components HYG, dollar, CSI 300; no spoken stress sentence required."
+  },
+  "sources": [
+    "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+    "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+    "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+    "https://tfs.mof.gov.cn/caizhengbuling/202612/t20261207_4006050.htm",
+    "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+    "https://www.federalreserve.gov/releases/g19/current/",
+    "https://www.safe.gov.cn/safe/2026/1207/28214.html"
+  ]
 }
