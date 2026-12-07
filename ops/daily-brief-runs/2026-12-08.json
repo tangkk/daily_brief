@@ -2,17 +2,17 @@
   "date": "2026-12-08",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "written_published",
+  "status": "published_verified",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-08T07:02:00+08:00",
-  "updated_at": "2026-12-08T07:13:58+08:00",
+  "updated_at": "2026-12-08T07:14:22+08:00",
   "research_cutoff": "2026-12-08T07:00:00+08:00",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
     "podcast_verified": true,
     "written_published": true,
-    "published_verified": false
+    "published_verified": true
   },
   "failure_stage": null,
   "failure_detail": null,
@@ -77,5 +77,6 @@
   "title_handoff_ready": true,
   "stress_handoff_ready": true,
   "podcast_verified_at": "2026-12-08T07:13:57+08:00",
-  "written_published_at": "2026-12-08T07:13:58+08:00"
+  "written_published_at": "2026-12-08T07:13:58+08:00",
+  "published_verified_at": "2026-12-08T07:14:22+08:00"
 }
