@@ -2,10 +2,10 @@
   "date": "2026-12-09",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-09T07:01:44+08:00",
-  "updated_at": "2026-12-09T07:01:44+08:00",
+  "updated_at": "2026-12-09T07:04:10+08:00",
   "research_cutoff": "2026-12-09T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,55 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-09T07:04:10+08:00",
+  "history_window_checked": "2026-11-09 through 2026-12-08; strong window 2026-12-02 through 2026-12-08",
+  "prior_edition_checked": "2026-12-08",
+  "stress_market_date": "2026-12-08",
+  "market_stress_index": 81.4,
+  "candidate_pool": [
+    "China November customs trade: exports +30.2% USD, imports +41.8%, 11-month surplus $1.16tn",
+    "Synopsys fiscal Q4 revenue $2.612bn, backlog about $14bn",
+    "US Q3 productivity revised to +4.9% annualized from +3.6%, unit labor costs -2.0%",
+    "US October trade deficit $120.3bn, +$15.7bn from revised September",
+    "Japan Q3 real GDP revised to -0.8% annualized from -0.1%",
+    "Anthropic Dec 8 Claude cryptanalysis use-policy restriction and live safeguards",
+    "US Dec 8 cash session: S&P +0.5%, Nasdaq +0.8%, Dow +0.6%",
+    "RBA December hold at 4.85%",
+    "Microsoft president Dec 8 AI-safety legislative proposal, not enacted or introduced law"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "US equity rebound after two-day selloff has limited new thesis information at +0.8% Nasdaq; retain market dashboard",
+      "RBA hold at 4.85% was expected and unchanged; retain market context",
+      "Microsoft advocacy is not a bill or binding legal rule",
+      "Dec 5 Anthropic/OpenAI cryptography joint disclosure and Dec 2 NSA guidance were already covered in Dec 4; only Dec 8 active product policy is newly admissible"
+    ],
+    "admitted": [
+      "China November customs release is a new monthly trade observation",
+      "Synopsys Q4 actual revenue and backlog are new disclosed cash-market data",
+      "BLS productivity revision of +1.3 percentage points changes Q3 labor-cost assessment",
+      "BEA October trade deficit worsened $15.7bn, new monthly release",
+      "Japan Q3 GDP revision from -0.1% to -0.8% annualized materially changes estimate",
+      "Anthropic Dec 8 policy now operationally restricts Claude cryptanalysis requests"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across AP, Xinhua, The Paper, China customs figures, Synopsys release, BLS, BEA, Japan Cabinet Office, RBA, Anthropic, Microsoft, and specialist technology reporting. No single lineage selected the pool.",
+    "ai_policy_sweep": "Dec 8 Microsoft president proposed legal limits on dangerous AI capabilities, but no bill introduction, committee action, agency rule or legal effect verified. Anthropic private Usage Policy changed Dec 8 and is product restriction, not government law. Prior NSA cryptography guidance already covered Dec 4.",
+    "major_news_omission_audit": "Checked Dec 8 US cash close and chip moves, China trade, Synopsys results, US BEA and BLS releases, Japan GDP, Australia policy, AI cryptography and legislative status. Equity rebound and RBA hold remain dashboards due lower incremental significance.",
+    "access_limitations": "Used readable primary company/statistics/policy releases and full-text AP/Xinhua reporting; no material fact relies solely on paywalled snippets.",
+    "stress_index": "Dec 8 observation 81.4 versus latest prior 81.6, change -0.2; top components HYG, dollar, CSI 300; no spoken sentence required."
+  },
+  "sources": [
+    "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html",
+    "https://m.thepaper.cn/newsDetail_forward_34654984",
+    "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+    "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+    "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf",
+    "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/pdf/gaiyou2632_e.pdf",
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+    "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+  ]
 }
