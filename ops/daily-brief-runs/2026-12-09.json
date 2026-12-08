@@ -2,14 +2,14 @@
   "date": "2026-12-09",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-09T07:01:44+08:00",
-  "updated_at": "2026-12-09T07:04:10+08:00",
+  "updated_at": "2026-12-09T07:08:00+08:00",
   "research_cutoff": "2026-12-09T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -53,7 +53,14 @@
     "ai_policy_sweep": "Dec 8 Microsoft president proposed legal limits on dangerous AI capabilities, but no bill introduction, committee action, agency rule or legal effect verified. Anthropic private Usage Policy changed Dec 8 and is product restriction, not government law. Prior NSA cryptography guidance already covered Dec 4.",
     "major_news_omission_audit": "Checked Dec 8 US cash close and chip moves, China trade, Synopsys results, US BEA and BLS releases, Japan GDP, Australia policy, AI cryptography and legislative status. Equity rebound and RBA hold remain dashboards due lower incremental significance.",
     "access_limitations": "Used readable primary company/statistics/policy releases and full-text AP/Xinhua reporting; no material fact relies solely on paywalled snippets.",
-    "stress_index": "Dec 8 observation 81.4 versus latest prior 81.6, change -0.2; top components HYG, dollar, CSI 300; no spoken sentence required."
+    "stress_index": "Dec 8 observation 81.4 versus latest prior 81.6, change -0.2; top components HYG, dollar, CSI 300; no spoken sentence required.",
+    "title_story_order": "China November trade leads handoff title, written summary, spoken summary and Top Headline 1; draft headline exactly matches handoff.",
+    "headline_structure": "Six distinct consecutively numbered Top Headlines; deterministic validator checked.",
+    "sensitive_terms": "Written draft, spoken handoff and title handoff pass maintained checkers.",
+    "spoken_length": "1367 Han characters, within 1250-1450 editorial target.",
+    "date_naturalness": "Fixed opening contains the episode date; yesterday refers to Dec 8 Shanghai date; GDP and reporting periods named precisely.",
+    "compute_ledger": "No new comparable tracked GPU rent, memory contract price, capacity or utilization indicator; ledger unchanged.",
+    "call_ledger": "No sufficiently grounded new threshold call; ledger unchanged."
   },
   "sources": [
     "https://www.xinhuanet.com/20261208/9c10a20045fb4281bae394b733e90068/c.html",
@@ -65,5 +72,10 @@
     "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
     "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
     "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
-  ]
+  ],
+  "written_staged_at": "2026-12-09T07:08:00+08:00",
+  "spoken_committed_at": "2026-12-09T07:08:00+08:00",
+  "spoken_han_count": 1367,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true
 }
