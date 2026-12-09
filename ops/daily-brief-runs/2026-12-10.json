@@ -2,13 +2,13 @@
   "date": "2026-12-10",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "written_staged",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-10T07:01:53+08:00",
-  "updated_at": "2026-12-10T07:04:24+08:00",
+  "updated_at": "2026-12-10T07:08:10+08:00",
   "research_cutoff": "2026-12-10T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
+    "written_draft": true,
     "spoken_canonical": false,
     "podcast_verified": false,
     "written_published": false,
@@ -16,5 +16,65 @@
   },
   "failure_stage": null,
   "failure_detail": null,
-  "research_completed_at": "2026-12-10T07:04:24+08:00"
+  "research_completed_at": "2026-12-10T07:04:24+08:00",
+  "history_window_checked": "2026-11-10 through 2026-12-09; strong window 2026-12-03 through 2026-12-09",
+  "prior_edition_checked": "2026-12-09",
+  "stress_market_date": "2026-12-09",
+  "market_stress_index": 77.8,
+  "candidate_pool": [
+    "Dec 9 FOMC +25bp to 4.00-4.25%, 2027 median 4.6%",
+    "Broadcom FY26 Q4 AI semiconductor revenue about $22.3bn, +245% YoY",
+    "Samsung/Modexus definitive acquisition agreement $14.5bn equity value",
+    "Adobe FY26 AI-first revenue >$450m, Q4 revenue $6.87bn",
+    "China November CPI +0.6% YoY, PPI +5.3% YoY",
+    "European Commission Dec 9 DiversifyEU proposal including chip design software",
+    "Nvidia delayed 10-Q filed Dec 9 with investigation disclosures",
+    "Dec 9 US S&P intraday -1.4%, close nearly flat"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Dec 8 China trade data and Synopsys earnings were covered Dec 9; retained as context only",
+      "Prior Nvidia internal-controls and export-compliance concerns already known; admitted only Dec 9 actual filing and incremental investigation disclosures",
+      "Fed hike is a binding decision and new projections, rather than the earlier expectations/minutes"
+    ],
+    "admitted": [
+      "New FOMC decision and 2027 projection revision",
+      "Broadcom actual Q4 AI semiconductor sales versus Q3 and prior guidance",
+      "New signed Samsung transaction with price and conditions",
+      "Adobe new fiscal-year AI-first revenue observation",
+      "New China November CPI/PPI release",
+      "Commission Dec 9 formal proposal, not enacted law",
+      "Nvidia Dec 9 filed 10-Q and investigation disclosure"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery checked Fed, NBS, European Commission, Samsung, Adobe, Broadcom, SEC-related reporting, AP and Axios; multiple primary and independent lineages.",
+    "ai_policy_sweep": "Dec 9 EU Commission DiversifyEU proposal includes chip design software for further assessment; no enacted restriction or effective penalty. Dec 7 US legislator AI pause advocacy had no verified new procedural action and was excluded. Nvidia filing describes investigations and possible penalties, not adjudication.",
+    "major_news_omission_audit": "Checked latest completed US session S&P/Nasdaq/Dow and chip sector; S&P intraday -1.4% but near-flat close, included with FOMC rather than separate headline. Broadcom and Nvidia included. China inflation and EU supply-chain proposal included.",
+    "access_limitations": "Broadcom investor page for Dec 9 release was inaccessible in research environment; used readable Axios coverage of Q4 and prior company release for comparison. Nvidia SEC site returned 403; used full accessible Axios/AP reporting and preserved uncertainty.",
+    "stress_index": "Dec 9 observation 77.8 versus prior 81.3, change -3.5; top components dollar, HYG, CSI 300; no spoken sentence because no >=10 move or threshold crossing.",
+    "title_story_order": "Fed decision leads title, opening summary, spoken summary and Top Headline 1.",
+    "headline_structure": "Seven distinct consecutively numbered headlines; deterministic structure check.",
+    "sensitive_terms": "Written, spoken and title handoffs passed maintained checker.",
+    "spoken_length": "1490 Han characters; within 1500 soft guide, with greatest depth for Fed and Broadcom.",
+    "date_naturalness": "Fixed spoken date appears once; event and period references kept distinct.",
+    "compute_ledger": "No new comparable tracked GPU rent, memory contract price, capacity or utilization value; unchanged.",
+    "call_ledger": "No new sufficiently grounded threshold call; unchanged."
+  },
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.axios.com/newsletters/axios-closer-d12022aa-50a2-421b-aee4-1c2924fbf943",
+    "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial",
+    "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+    "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+    "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en",
+    "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca"
+  ],
+  "spoken_han_count": 1490,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "written_staged_at": "2026-12-10T07:08:10+08:00"
 }
