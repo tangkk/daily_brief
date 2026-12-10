@@ -1,6 +1,6 @@
 ---
 layout: daily_brief
-title: "2026-12-11"
+title: "12.11｜美国CPI同比3.7%；标普跌2.9%；Nscale暂缓机房施工｜压力指数 81"
 date: 2026-12-11 07:00:00 +0800
 headline: "美国CPI同比3.7%；标普跌2.9%；Nscale暂缓机房施工"
 ---
