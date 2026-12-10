@@ -2,18 +2,81 @@
   "date": "2026-12-11",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "written_staged",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-11T07:01:55+08:00",
-  "updated_at": "2026-12-11T07:01:55+08:00",
+  "updated_at": "2026-12-11T07:07:20+08:00",
   "research_cutoff": "2026-12-11T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
+    "written_draft": true,
     "spoken_canonical": false,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-11T07:07:20+08:00",
+  "written_staged_at": "2026-12-11T07:07:20+08:00",
+  "history_window_checked": "2026-11-11 through 2026-12-10; strong window 2026-12-04 through 2026-12-10",
+  "prior_edition_checked": "2026-12-10",
+  "stress_market_date": "2026-12-10",
+  "market_stress_index": 81.0,
+  "spoken_han_count": 1392,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "candidate_pool": [
+    "US November CPI release December 10: headline +3.7% YoY, core +2.9% YoY",
+    "US December 10 close: S&P -2.9%, Nasdaq -3.0%, 95% of S&P components down",
+    "Nscale December 9 late statement: managed Monarch construction ramp-down due to unclosed financing",
+    "TSMC December 10 November revenue report: NT$561.91bn, +63.5% YoY",
+    "Ciena December 10 fiscal Q4 results: $1.80bn revenue, inventory charge and FY27 outlook",
+    "TRACE Act introduced December 9: proposed registration for certain model-hosting users",
+    "Nvidia December 10 Vera Rubin supply and ownership proposal",
+    "Costco fiscal Q1 report scheduled after US close but no verified full release at cutoff"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "December 9 Fed rate decision, Broadcom and Adobe results already led December 10 edition",
+      "China November CPI/PPI and trade release already covered",
+      "Nvidia delayed 10-Q investigation disclosed in December 10 edition; only new system ownership arrangement admitted",
+      "TSMC Arizona fifth-fab groundbreaking covered December 7; monthly revenue is a separate new actual sales measure",
+      "Nscale prior filing warned of financing need; actual staged construction ramp-down is a material state change"
+    ],
+    "admitted": [
+      "New US November CPI actual data, distinct from prior survey expectations",
+      "New completed broad market repricing after CPI, distinct from prior near-flat close",
+      "Nscale actual construction change versus earlier financing risk",
+      "TSMC November actual revenue versus earlier fab construction and October revenue",
+      "Ciena actual Q4 revenue and inventory cost",
+      "Newly introduced TRACE Act; proposed only",
+      "Nvidia new Vera Rubin system supply/ownership plan"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery used BLS, TSMC SEC exhibit, Ciena results, congressional sponsor release, AP, Reuters full-text syndicated copy, local West Virginia reporting, Chinese-language technology and market sources; no single outlet was candidate gatekeeper.",
+    "ai_policy_sweep": "TRACE Act introduced by two House members Dec 9; proposal only, registration requirements not effective. December 10 Nvidia Vera Rubin plan is a company supply arrangement, not a government ruling. Prior EU DiversifyEU proposal remains proposal with no verified new procedural step.",
+    "major_news_omission_audit": "Checked completed Dec 10 S&P/Nasdaq/Dow close and breadth, AI/semiconductor names, CPI, TSMC and Ciena results, Nscale financing pause, AI policy. Broadcom earnings already covered prior edition; Dec 10 market reaction in market headline. Costco scheduled release not verified as of cutoff; not included.",
+    "access_limitations": "Nscale Reuters full text read via MarketScreener syndication; AP, BLS, TSMC SEC exhibit, Ciena and congressional sponsor material accessible.",
+    "stress_index": "Dec 10 observation 81.0 versus refreshed prior comparable 78.5, change +2.5; crossed 80 so spoken sentence included. Earlier edition displayed 77.8 from prior run; fresh stress source refresh revised comparable data.",
+    "title_story_order": "US CPI leads title, opening summary, spoken summary and Top Headline 1.",
+    "headline_structure": "Seven distinct consecutively numbered substantive headlines; deterministic check passed.",
+    "sensitive_terms": "Written and spoken maintained checkers passed.",
+    "spoken_length": "1392 Han characters, within 1250-1450 target; greatest explanation depth for CPI, market repricing and Nscale.",
+    "date_naturalness": "Fixed spoken date occurs once; US session and data period distinguished.",
+    "spoken_policy": "TRACE legislative proposal and Nvidia compliance investigation omitted from spoken script under political/sensitive-topic rules; economic evidence retained.",
+    "compute_ledger": "TSMC November monthly revenue 561907 NTD million versus October 586890 updated in ledger.",
+    "call_ledger": "No new well-grounded threshold call; ledger unchanged."
+  },
+  "sources": [
+    "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8",
+    "https://uk.marketscreener.com/news/nvidia-backed-nscale-halts-work-on-anthropic-data-center-over-funding-crunch-ce7850dbd08df225",
+    "https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/",
+    "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+    "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/",
+    "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+    "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921"
+  ]
 }
