@@ -2,10 +2,10 @@
   "date": "2026-12-12",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-12T07:02:01+08:00",
-  "updated_at": "2026-12-12T07:02:01+08:00",
+  "updated_at": "2026-12-12T07:03:45+08:00",
   "research_cutoff": "2026-12-12T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,50 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-12T07:03:45+08:00",
+  "history_window_checked": "2026-11-12 through 2026-12-11; strong window 2026-12-05 through 2026-12-11",
+  "prior_edition_checked": "2026-12-11",
+  "stress_market_date": "2026-12-11",
+  "market_stress_index": 77.6,
+  "candidate_pool": [
+    "IEA December oil report: 2026 oil demand forecast -2.7 mb/d; Brent December 11 -6% to $84.77",
+    "Taiwan Taiex -5.3%, South Korea Kospi -5.4% December 11 AI-linked selloff",
+    "China November auto export 1.032m, +41.8%; domestic sales -9.9%",
+    "Anthropic December 10 risk update: Model 7 production-useful autonomous R&D improvements; AI R&D risk uncertain",
+    "Costco fiscal Q1 net sales $74.36bn +12.7%, comparable sales +11.0%",
+    "UK October GDP flat month-on-month, ONS December 11 release",
+    "US December 11 close S&P +0.3%, Nasdaq +1.1%, Dow -0.3% after prior session selloff"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "December 10 US CPI and US 2.9% equity selloff already led December 11 edition",
+      "Nscale construction pause, TSMC monthly revenue, Ciena results and TRACE Act already covered December 11",
+      "Federal Reserve December 9 rate decision already covered December 10",
+      "Broadcom quarterly AI chip revenue already covered December 10"
+    ],
+    "admitted": [
+      "December 11 oil price and newly released IEA demand forecast are new measured changes",
+      "December 11 Taiwan and Korean equity selloff is a new regional market repricing",
+      "November full auto-industry data provides new realized sales/export figures",
+      "Anthropic new internal Model 7 R&D capability and revised risk assessment are new disclosed observations",
+      "Costco actual fiscal Q1 results, UK actual October GDP, and December 11 US close are new data"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery included AP, Al Jazeera, Axios, IEA, MIIT/CAAM, ONS, Costco investor relations, Anthropic primary research, regional Asian financial reporting and AI policy searches. No one publisher controlled the pool.",
+    "ai_policy_sweep": "Checked new US/EU/China AI policy and agency sources and specialist reporting. December 9 TRACE Act remains introduced proposal as covered December 11; no verified new procedural step. December 11 US cybersecurity memorandum addresses general agency and grant security, with no verified direct frontier-model/compute rule; excluded. Anthropic update is company risk assessment, not government regulation. No eligible new formal AI policy event verified at cutoff.",
+    "major_news_omission_audit": "Checked completed December 11 S&P/Nasdaq/Dow close, Asian semiconductor-index losses, oil/IEA report, China auto data, UK GDP, Costco earnings, Anthropic research and AI policy. Prior CPI/Fed/Broadcom/Nscale developments excluded absent a new qualifying phase change.",
+    "access_limitations": "Primary IEA, MIIT, ONS, Costco and Anthropic pages readable in full; AP and Al Jazeera full reports readable."
+  },
+  "sources": [
+    "https://www.iea.org/reports/oil-market-report-december-2026",
+    "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+    "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+    "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_cb0183be256840ac9bcbba97ece8c751.html",
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
+    "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+  ]
 }
