@@ -2,14 +2,14 @@
   "date": "2026-12-12",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-12T07:02:01+08:00",
-  "updated_at": "2026-12-12T07:03:45+08:00",
+  "updated_at": "2026-12-12T07:06:19+08:00",
   "research_cutoff": "2026-12-12T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -49,7 +49,16 @@
     "source_diversity": "Discovery included AP, Al Jazeera, Axios, IEA, MIIT/CAAM, ONS, Costco investor relations, Anthropic primary research, regional Asian financial reporting and AI policy searches. No one publisher controlled the pool.",
     "ai_policy_sweep": "Checked new US/EU/China AI policy and agency sources and specialist reporting. December 9 TRACE Act remains introduced proposal as covered December 11; no verified new procedural step. December 11 US cybersecurity memorandum addresses general agency and grant security, with no verified direct frontier-model/compute rule; excluded. Anthropic update is company risk assessment, not government regulation. No eligible new formal AI policy event verified at cutoff.",
     "major_news_omission_audit": "Checked completed December 11 S&P/Nasdaq/Dow close, Asian semiconductor-index losses, oil/IEA report, China auto data, UK GDP, Costco earnings, Anthropic research and AI policy. Prior CPI/Fed/Broadcom/Nscale developments excluded absent a new qualifying phase change.",
-    "access_limitations": "Primary IEA, MIIT, ONS, Costco and Anthropic pages readable in full; AP and Al Jazeera full reports readable."
+    "access_limitations": "Primary IEA, MIIT, ONS, Costco and Anthropic pages readable in full; AP and Al Jazeera full reports readable.",
+    "stress_index": "December 11 market observation 77.6 versus December 10 81.0, change -3.4, crossing below 80; spoken sentence included.",
+    "title_story_order": "IEA oil-demand forecast leads title, opening summary and Top Headline 1.",
+    "headline_structure": "Six distinct substantive Top Headlines, numbered 1–6 consecutively; deterministic check passed.",
+    "sensitive_terms": "Written, spoken, and title maintained checkers passed.",
+    "spoken_length": "1409 Han characters; Podcast authoritative checker passed 1200 minimum and script is in 1250–1450 editorial target.",
+    "date_naturalness": "Fixed spoken opening has one full date; market sessions, release dates and reporting periods distinguished.",
+    "spoken_policy": "No political or military narrative in the spoken derivative; company risk assessment described as its own claim.",
+    "compute_ledger": "No new regularly tracked compute supply indicator after December 11 TSMC monthly revenue; ledger unchanged.",
+    "call_ledger": "No new sufficiently grounded directional threshold call; ledger unchanged."
   },
   "sources": [
     "https://www.iea.org/reports/oil-market-report-december-2026",
@@ -60,5 +69,10 @@
     "https://www.anthropic.com/news/risk-report-updates",
     "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx",
     "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
-  ]
+  ],
+  "written_staged_at": "2026-12-12T07:06:19+08:00",
+  "spoken_committed_at": "2026-12-12T07:06:19+08:00",
+  "spoken_han_count": 1409,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true
 }
