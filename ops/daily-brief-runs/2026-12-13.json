@@ -5,7 +5,7 @@
   "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-13T07:02:30+08:00",
-  "updated_at": "2026-12-13T07:06:50+08:00",
+  "updated_at": "2026-12-13T07:08:17+08:00",
   "research_cutoff": "2026-12-13T07:00:00+08:00",
   "artifact_state": {
     "written_draft": true,
@@ -14,8 +14,8 @@
     "written_published": false,
     "published_verified": false
   },
-  "failure_stage": null,
-  "failure_detail": null,
+  "failure_stage": "podcast_ingest",
+  "failure_detail": "Ingest Daily Handoff run 49038286359 rejected first line because fixed opening shared a line with Sunday summary; canonical handoff corrected before episode creation. Workflow head e3508de equals Podcast main at failure inspection; fresh handoff push will trigger canonical ingestion.",
   "research_completed_at": "2026-12-13T07:06:50+08:00",
   "written_staged_at": "2026-12-13T07:06:50+08:00",
   "spoken_committed_at": "2026-12-13T07:06:50+08:00",
@@ -62,7 +62,7 @@
     "title_story_order": "Fed rate decision leads title, opening summary and written lead section.",
     "weekly_structure": "Sunday synthesis, dedicated AI credit cycle, weekly number, concept corner and next-week outlook; no Daily headline numbering requirement.",
     "sensitive_terms": "Maintained checker passed for written draft, spoken handoff and title.",
-    "spoken_length": "2373 Han characters; Podcast checker passed Sunday 1800 minimum.",
+    "spoken_length": "2373 Han characters; Podcast checker passed Sunday 1800 minimum. Fixed opening moved to its own line after ingestion rejected combined first line.",
     "date_naturalness": "Fixed opening uses episode date once; event and reporting periods distinguished.",
     "spoken_policy": "No political or military narrative; AI policy proposals remain written only.",
     "compute_ledger": "TSMC and Broadcom weekly revenue added in synthesis; no new comparable GPU rental or utilization reading.",
