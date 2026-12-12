@@ -2,18 +2,86 @@
   "date": "2026-12-13",
   "edition": "weekly_review",
   "run_type": "weekly_review",
-  "status": "started",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-13T07:02:30+08:00",
-  "updated_at": "2026-12-13T07:02:30+08:00",
+  "updated_at": "2026-12-13T07:06:50+08:00",
   "research_cutoff": "2026-12-13T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-13T07:06:50+08:00",
+  "written_staged_at": "2026-12-13T07:06:50+08:00",
+  "spoken_committed_at": "2026-12-13T07:06:50+08:00",
+  "history_window_checked": "2026-11-13 through 2026-12-12; strong window 2026-12-06 through 2026-12-12",
+  "prior_edition_checked": "2026-12-12",
+  "previous_sunday_checked": "2026-12-06",
+  "stress_market_date": "2026-12-11",
+  "market_stress_index": 78.2,
+  "prior_friday_stress_index": 81.2,
+  "spoken_han_count": 2373,
+  "title_handoff_ready": true,
+  "stress_handoff_ready": true,
+  "candidate_pool": [
+    "Fed December 9 rate hike to 4%-4.25% and 2027 median forecast 4.6%",
+    "BLS November CPI 3.7% year over year, core +0.2% month over month",
+    "US weekly S&P -3.16%, Nasdaq -2.56%, Dow -3.27%; Asian chip-linked losses December 11",
+    "Nscale Monarch staged construction slowdown pending full project financing",
+    "Broadcom fiscal Q4 AI semiconductor revenue $22.3bn, TSMC November total revenue NT$561.9bn",
+    "Adobe FY2026 AI-first revenue over $450m; Anthropic Model 7 internal AI R&D update",
+    "IEA December oil demand projection -2.7 mb/d for 2026, Brent December 11 decline",
+    "China November auto exports 1.032m and domestic sales -9.9%; CPI +0.6%, PPI +5.3%",
+    "TRACE Act introduced proposal; EU DiversifyEU proposal"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "December 6 employment report and Snowflake results remain in baseline; no new weekly phase change",
+      "December 7 TSMC Arizona groundbreaking and China Telecom model release did not change the main weekly synthesis",
+      "December 8 Lilly trial result and Tesla/SpaceX merger decision were significant daily events but do not dominate changed world state",
+      "December 9 US trade/productivity data and December 11 open-source AI bill had no additional procedural change by cutoff"
+    ],
+    "admitted": [
+      "Fed completed rate decision and new projections materially change financing baseline from previous Sunday",
+      "Nscale construction adjustment is a realized project state change beyond previous financing-risk warnings",
+      "Broadcom and Adobe actual reported revenue and TSMC November sales are newly measured evidence",
+      "IEA December forecast and completed weekly market repricing provide new quantitative observations"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across Federal Reserve, BLS, IEA, MIIT/NBS, SEC/TSMC, Adobe and Anthropic primary materials; AP, Al Jazeera, LPL and West Virginia regional reporting. No single publisher or lineage controlled selection.",
+    "ai_policy_sweep": "Checked December 9 TRACE Act introduced by two House members; no verified later committee action, passage or effective obligation by cutoff. EU December 9 DiversifyEU is Commission proposal, not implemented restriction. December 7 individual-legislator AI development pause advocacy was not binding or party-wide policy and had no verified new procedural step. No additional eligible formal AI policy event by cutoff.",
+    "major_news_omission_audit": "Reviewed completed December 11 US S&P/Nasdaq/Dow close and weekly moves, Asian semiconductor losses, Fed/CPI, Nscale, Broadcom/TSMC/Adobe, IEA/oil, China autos/prices, AI policy and Anthropic. Costco and UK GDP included briefly as demand context; no significant eligible omission identified.",
+    "access_limitations": "Core Fed, BLS, IEA, SEC, MIIT/NBS, Adobe and Anthropic primary pages readable. Nscale verified via full-text Reuters syndicated copy plus local West Virginia reporting; no reliance on paywalled snippet.",
+    "stress_index": "December 11 refreshed reading 78.2 versus December 4 81.2, change -3.0. Previous December 12 post used preliminary 77.6 for the same market date; Sunday uses refreshed canonical series and does not fabricate a new trading day.",
+    "title_story_order": "Fed rate decision leads title, opening summary and written lead section.",
+    "weekly_structure": "Sunday synthesis, dedicated AI credit cycle, weekly number, concept corner and next-week outlook; no Daily headline numbering requirement.",
+    "sensitive_terms": "Maintained checker passed for written draft, spoken handoff and title.",
+    "spoken_length": "2373 Han characters; Podcast checker passed Sunday 1800 minimum.",
+    "date_naturalness": "Fixed opening uses episode date once; event and reporting periods distinguished.",
+    "spoken_policy": "No political or military narrative; AI policy proposals remain written only.",
+    "compute_ledger": "TSMC and Broadcom weekly revenue added in synthesis; no new comparable GPU rental or utilization reading.",
+    "call_ledger": "No new sufficiently grounded threshold call; ledger unchanged."
+  },
+  "sources": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "https://www.iea.org/reports/oil-market-report-december-2026",
+    "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+    "https://www.nasdaq.com/press-release/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and",
+    "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf",
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_cb0183be256840ac9bcbba97ece8c751.html",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html",
+    "https://www.lpl.com/research/blog/weekly-market-performance-december-11-2026.html",
+    "https://www.fidelity.com/news/article/company-news/202612092023RTRSNEWSCOMBINED_KBN3XF051-OUSBS_1",
+    "https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/"
+  ]
 }
