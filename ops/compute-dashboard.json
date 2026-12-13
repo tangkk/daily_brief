@@ -538,6 +538,27 @@
         "as_of": "2025-Q3, implied by +225% year-over-year company growth"
       },
       "source_url": "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf"
+    },
+    {
+      "indicator": "IDC worldwide server vendor revenue (quarterly)",
+      "value": 227.6,
+      "unit": "USD billion",
+      "as_of": "2026-Q3 (published 2026-12-10)",
+      "kind": "IDC market tracker, total server vendor revenue; not AI-only",
+      "previous": {
+        "value": 166.3,
+        "as_of": "2026-Q2"
+      },
+      "source_url": "https://www.idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/"
+    },
+    {
+      "indicator": "Huawei Ascend AI computing product shipments (annual company claim)",
+      "value": 1,
+      "unit": "more than 1 million units",
+      "as_of": "2026 year-to-date (speech public 2026-12-12)",
+      "kind": "company-reported shipment lower bound; product mix unspecified",
+      "previous": null,
+      "source_url": "https://weibo.com/2/detail/5375267495218562"
     }
   ]
 }

@@ -2,16 +2,79 @@
   "date": "2026-12-14",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-14T07:01:44+08:00",
-  "updated_at": "2026-12-14T07:01:44+08:00",
+  "updated_at": "2026-12-14T07:07:06+08:00",
   "research_cutoff": "2026-12-14T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_completed_at": "2026-12-14T07:07:06+08:00",
+  "written_staged_at": "2026-12-14T07:07:06+08:00",
+  "spoken_committed_at": "2026-12-14T07:07:06+08:00",
+  "history_window_checked": "2026-11-14 through 2026-12-13; strong window 2026-12-07 through 2026-12-13",
+  "prior_edition_checked": "2026-12-13",
+  "stress_market_date": "2026-12-11",
+  "market_stress_index": 78.0,
+  "spoken_han_count": 1614,
+  "candidate_pool": [
+    "IDC Q3 2026 global server revenue $227.6bn (+97.3% YoY), 5.52m units (+30.7%)",
+    "WSJ-reported OpenAI enterprise-product November sales 42% below internal target, enterprise +1% MoM",
+    "Huawei Ascend product shipments over 1m in 2026, supply constraint",
+    "OpenAI GPT-6.3 Astra release December 11 with native audio/video and persistent mode",
+    "US NSPM-19 December 11 federal cyber inventory and risk assessment deadlines",
+    "Two JAMA stroke intra-arterial cooling randomized trials published December 11",
+    "NAR November existing-home sales 3.49m SAAR (-6.2% MoM)",
+    "US December 11 stock close and weekly market moves",
+    "G20 scheduled summit and unimplemented AI policy advocacy"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Fed December 9 decision, CPI, Broadcom, TSMC November sales, Nscale construction pause, IEA oil projection, December 11 chip market selloff already covered in prior seven days",
+      "OpenAI generic 2027 IPO discussion was previously known and has no binding new transaction",
+      "G20 summit agenda is a forward schedule, not a completed new agreement",
+      "SAFE AI Act outside-group endorsements are advocacy, not a new procedural action"
+    ],
+    "admitted": [
+      "IDC December 10 quarterly market data adds shipment and price/mix scale not present in prior editions",
+      "New WSJ December 11 reporting supplies segment target gap and November sequential sales, beyond earlier generic revenue-slowdown thesis",
+      "Huawei December 12 disclosed an annual Ascend shipment count and supply constraint",
+      "GPT-6.3 December 11 is a new deployed model and feature release",
+      "NSPM-19 December 11 is a new issued federal directive with specific deadlines",
+      "JAMA December 11 randomized clinical outcomes are newly published",
+      "NAR November sales update changes the October housing baseline from November 14 edition"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across IDC market research, Huawei Chinese company text and local-language reporting, OpenAI primary release, WSJ reporting via readable TechCrunch full text, White House memorandum and AP, JAMA randomized trials, NAR housing statistics. No single publisher/lineage controlled candidate selection.",
+    "ai_policy_sweep": "Checked White House December 11 NSPM-19: issued memorandum, 30-day internet-facing system inventory and 90-day risk assessment, with 60-day review of grant conditions; grant terms not yet set. Checked SAFE AI Act December 11 outside-group endorsement and prior TRACE Act proposal: no verified later enactment or binding development by cutoff. Checked EU AI framework; no new eligible December 13 formal action found.",
+    "major_news_omission_audit": "Reviewed December 11 completed S&P/Nasdaq/Dow close, technology/semiconductor changes, IDC server shipments, Huawei Ascend, OpenAI sales and model, NAR housing, clinical research, cybersecurity directive, energy/oil and G20 preview. Market close and IEA oil were in preceding editions; no new trading session over weekend. China November activity data and Japan Tankan had not released by 07:00 Shanghai cutoff.",
+    "access_limitations": "WSJ primary report is paywalled; used readable TechCrunch full-text summary explicitly attributing WSJ figures. JAMA primary search-indexed abstracts available; direct article open failed. Huawei speech available as full text on Huawei community repost and Chinese reporting. No material fact added from a search snippet alone.",
+    "stress_index": "December 11 market close 78.0 versus December 10 81.0; weekend edition maps to last completed session, no synthetic Monday market date.",
+    "title_story_order": "IDC server revenue leads title, opening summary, and written Top Headline 1; OpenAI enterprise sales is second.",
+    "headline_structure": "Seven distinct Top Headlines numbered 1 through 7 consecutively.",
+    "sensitive_terms": "Maintained checker passed written draft, spoken handoff and title.",
+    "spoken_length": "1614 Han characters, above 1200 hard floor; above 1500 soft guide reviewed and retained for seven independently sourced developments and explanatory depth.",
+    "date_naturalness": "Fixed episode date stated once in spoken opening; latest US session identified as Friday, no fabricated weekend market close.",
+    "spoken_policy": "Federal cybersecurity directive covered only for operational security and economic implications, without party narrative or named leaders.",
+    "compute_ledger": "Added IDC quarterly global server revenue and Huawei annual Ascend shipments as new reported indicators; unit and price effects distinguished.",
+    "call_ledger": "No new sufficiently grounded threshold call; ledger unchanged."
+  },
+  "sources": [
+    "https://www.idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/",
+    "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "https://weibo.com/2/detail/5375267495218562",
+    "https://m.thepaper.cn/expressNews?contId=34440331",
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858158",
+    "https://jamanetwork.com/journals/jama/fullarticle/2858159",
+    "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+    "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+  ]
 }
