@@ -2,18 +2,77 @@
   "date": "2026-12-15",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-15T07:01:34+08:00",
-  "updated_at": "2026-12-15T07:01:34+08:00",
+  "updated_at": "2026-12-15T07:06:30+08:00",
   "research_cutoff": "2026-12-15T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-15T07:05:20+08:00",
+  "written_staged_at": "2026-12-15T07:06:30+08:00",
+  "spoken_committed_at": "2026-12-15T07:06:30+08:00",
+  "history_window_checked": "2026-11-15 through 2026-12-14; strong window 2026-12-08 through 2026-12-14",
+  "prior_edition_checked": "2026-12-14",
+  "stress_market_date": "2026-12-14",
+  "market_stress_index": 79.2,
+  "spoken_han_count": 1681,
+  "candidate_pool": [
+    "Oracle fiscal Q2 2027 cloud infrastructure revenue $10.0bn +146% and free cash flow -$24.4bn",
+    "Japan parliament enacted two-year food consumption-tax cut, 8% to 1% from April 2027",
+    "December 14 US equity close: S&P -1.2%, Nasdaq -1.2%, Dow -1.0%",
+    "Japan December Tankan large manufacturing sentiment 27 from 24",
+    "OpenAI December 14 Skydive macOS computer-use rollout",
+    "Lento 1.0 open weights and robot inference release by Chinese research team",
+    "Cryptographers' open letter on AI model research restrictions",
+    "Pending US AI chip control legislation and prior TRACE Act proposal"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "December 11 GPT-6.3 model release and December 8 Anthropic cryptanalysis restriction were covered within the strong window; later commentary alone has insufficient Information Gain",
+      "Earlier Fed rate decision, IDC server market, Huawei Ascend shipments, OpenAI enterprise sales, Nscale construction pause and prior US market sessions remain in the previous week",
+      "Cryptographers' letter is a response to earlier restrictions, with no verified product-rule or technical-risk change"
+    ],
+    "admitted": [
+      "Oracle actual quarter establishes new cloud revenue, cash-flow and financing scale beyond prior infrastructure thesis",
+      "Japan food-tax proposal became enacted law on December 14",
+      "US December 14 close is a new completed market session",
+      "Japan December Tankan is a new quarterly survey with changed sentiment and outlook",
+      "Skydive is a new deployed computer-use product beyond the December 11 model announcement",
+      "Lento open release supplies research weights, physical-robot tests and latency measures rather than repeating prior Ascend shipment story"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery included SEC/company financial filing, AP and Reuters market/regional reporting, Japanese BOJ primary survey, Japanese local wire reporting, OpenAI product release, Axios direct observation, Chinese robotics reporting and research preprint. No single outlet determined the pool.",
+    "ai_policy_sweep": "Checked US federal legislative records and House schedule, EU Commission sources, Chinese government sources and specialist reporting. H.R.11244 AI chip-control provisions remained within a pending defense bill; December 10 House procedural rule failed 197-224, December 14 rules markup was scheduled but no verified enacted new restriction at cutoff. TRACE Act remained proposed; no eligible new formal frontier-model or compute rule verified. Japan food-tax law is economic legislation, not AI regulation.",
+    "major_news_omission_audit": "Reviewed latest completed S&P/Nasdaq/Dow close, Oracle after-hours earnings, AI chip and credit conditions, Japanese Tankan and food-tax enactment, OpenAI product deployment, China AI robotics and statistical release calendar, and global policy developments. China November industrial/retail data was scheduled after 07:00 Shanghai cutoff. No other verified qualifying same-cutoff development displaced six selected headlines.",
+    "access_limitations": "Oracle investor page blocked in web reader; used full-text same press release submitted to SEC. Japan law corroborated with readable Jiji and Reuters syndicated reports; no material claim taken solely from a paywalled snippet. Congress.gov blocked automated read; cross-checked House Clerk and Rules pages plus accessible Congressional Record for procedural status.",
+    "stress_index": "Ran canonical stress script: December 14 market close 79.2 versus recomputed December 11 78.2, change +1.0. Prior edition committed 78.0 using prior retrieval, so prose states recomputed prior value explicitly.",
+    "title_story_order": "Oracle financial results lead title, opening summary, Number of the Day and Top Headline 1.",
+    "headline_structure": "Six distinct substantive Top Headlines numbered 1 through 6 consecutively.",
+    "sensitive_terms": "Maintained checker passed written draft, spoken handoff and title.",
+    "spoken_length": "1681 Han characters, above 1200 hard floor; reviewed above 1500 soft guide and retained source-based detail across six distinct developments, especially Oracle cash-flow mechanics and Japan enacted tax status.",
+    "date_naturalness": "Fixed opening carries full episode date; market session and future tax effective date distinguished.",
+    "spoken_policy": "Economic impact of Japanese enacted tax stated without party narration; pending AI chip provisions omitted from spoken script.",
+    "compute_ledger": "Added Oracle actual quarterly capital expenditures $30.825bn versus $28.499bn in prior fiscal quarter.",
+    "call_ledger": "No new sufficiently supported threshold call; ledger unchanged."
+  },
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "https://www.nippon.com/en/articles/-/58900",
+    "https://in.marketscreener.com/news/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi-ce7850d9df80f327",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e",
+    "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+    "https://openai.com/index/meet-skydive/",
+    "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+    "https://arxiv.org/abs/2612.18627",
+    "https://zhidx.com/p/619920.html"
+  ]
 }
