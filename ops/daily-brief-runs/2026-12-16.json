@@ -2,10 +2,10 @@
   "date": "2026-12-16",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-16T07:02:12+08:00",
-  "updated_at": "2026-12-16T07:02:12+08:00",
+  "updated_at": "2026-12-16T07:04:51+08:00",
   "research_cutoff": "2026-12-16T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,57 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-16T07:04:51+08:00",
+  "history_window_checked": "2026-11-16 through 2026-12-15; strong window 2026-12-09 through 2026-12-15",
+  "prior_edition_checked": "2026-12-15",
+  "stress_market_date": "2026-12-15",
+  "market_stress_index": 78.9,
+  "candidate_pool": [
+    "China November industrial output +4.6%, retail +0.5%, January-November fixed investment -8.9%",
+    "Cloudflare $8.6bn seven-year AI company contract, $2.3bn planned incremental capital expenditure",
+    "US November final-demand PPI -0.1% month on month, +5.7% year on year",
+    "December 15 US equity close: S&P -1.3%, Dow -1.6%, Nasdaq -0.9%; Nasdaq negative year to date",
+    "DeepSeek V4.1 Flash 1214 open model release trained on Nvidia and Ascend 950DT",
+    "UK August-October unemployment 4.7%, regular pay +3.4%, September-November vacancies 704,000",
+    "US Tax AI Data Centers Act introduced December 15, proposed 10/20 cents per kWh thresholds",
+    "Prior Oracle earnings and December 14 market close",
+    "Pending US chip controls and prior EU AI rules"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "Oracle December 14 results and Skydive deployment already covered December 15; no new financial or deployment disclosure by cutoff",
+      "December 14 US equity close already covered; December 15 is a new completed session with further broad losses",
+      "China November CPI/PPI and prior DeepSeek API features already covered within the strong or recurrence window; November activity data and V4.1 Flash 1214 model release are separate new events",
+      "Old US AI chip-control proposal and existing EU AI rules have no verified new formal decision at cutoff"
+    ],
+    "admitted": [
+      "China November activity data supplies new reporting-period figures relative to October",
+      "Cloudflare filed a new definitive multiyear CPU contract, not another generic AI capital expenditure plan",
+      "US November PPI and UK labor releases provide new period observations",
+      "December 15 US stock close adds a newly completed session and Nasdaq year-to-date reversal",
+      "DeepSeek new model weights and deployment across app/API add a new technical release",
+      "December 15 data-center tax bill is a new introduced proposal with concrete rates, not law"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery across Chinese NBS releases, SEC filing and company release, US BLS, AP and market data, DeepSeek model/API materials, UK ONS and US Senate primary bill announcement. No single publisher or lineage determined selection.",
+    "ai_policy_sweep": "Checked US Senate December 15 Tax AI Data Centers Act introduction: proposal only, 10 cents/kWh for at least 20 MW and 20 cents/kWh above 500 MW; no enacted tax or known bill number verified. Prior AI chip-control proposals and EU AI Act timeline showed no verified new binding change at cutoff. China policy sweep found no qualifying new formal AI measure.",
+    "major_news_omission_audit": "Checked latest completed S&P/Nasdaq/Dow close and semiconductor moves, US November PPI, China November activity, UK labor, Cloudflare financing/compute contract, DeepSeek release and AI policy. Oracle quarterly results and Japan Tankan/food-tax law were already covered December 15. No independent omission found that displaces selected stories.",
+    "access_limitations": "Used full-text primary NBS/BLS/ONS/SEC/DeepSeek/Senate materials and readable AP reporting; no material paywalled snippet relied upon.",
+    "stress_index": "Canonical script returned December 15 market reading 78.9 versus recomputed December 14 79.3, change -0.4; top components dollar, HYG and CSI 300.",
+    "headline_structure": "Seven distinct substantive candidates selected for numbered Top Headlines."
+  },
+  "sources": [
+    "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html",
+    "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html",
+    "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966082.html",
+    "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+    "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+    "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+    "https://api-docs.deepseek.com/updates/",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+    "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/"
+  ]
 }
