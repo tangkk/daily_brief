@@ -1,6 +1,6 @@
 ---
 layout: daily_brief
-title: "2026-12-16"
+title: "12.16｜中国前11月投资降8.9%；Cloudflare签逾86亿美元算力合同｜压力指数 79"
 date: 2026-12-16 07:00:00 +0800
 headline: "中国前11月投资降8.9%；Cloudflare签逾86亿美元算力合同"
 ---
