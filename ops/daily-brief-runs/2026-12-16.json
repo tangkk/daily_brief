@@ -2,14 +2,14 @@
   "date": "2026-12-16",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-16T07:02:12+08:00",
-  "updated_at": "2026-12-16T07:04:51+08:00",
+  "updated_at": "2026-12-16T07:08:24+08:00",
   "research_cutoff": "2026-12-16T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -54,7 +54,14 @@
     "major_news_omission_audit": "Checked latest completed S&P/Nasdaq/Dow close and semiconductor moves, US November PPI, China November activity, UK labor, Cloudflare financing/compute contract, DeepSeek release and AI policy. Oracle quarterly results and Japan Tankan/food-tax law were already covered December 15. No independent omission found that displaces selected stories.",
     "access_limitations": "Used full-text primary NBS/BLS/ONS/SEC/DeepSeek/Senate materials and readable AP reporting; no material paywalled snippet relied upon.",
     "stress_index": "Canonical script returned December 15 market reading 78.9 versus recomputed December 14 79.3, change -0.4; top components dollar, HYG and CSI 300.",
-    "headline_structure": "Seven distinct substantive candidates selected for numbered Top Headlines."
+    "headline_structure": "Seven distinct substantive Top Headlines numbered 1 through 7 consecutively.",
+    "title_story_order": "China November activity data leads title, opening summary, Number of the Day and Top Headline 1; Cloudflare contract second.",
+    "sensitive_terms": "Maintained checker passed written draft, spoken handoff and title.",
+    "spoken_length": "1479 Han characters; above 1200 hard floor, close to 1250-1450 editorial target, below 1500 soft guide. China macro and Cloudflare finance receive greater explanatory depth.",
+    "date_naturalness": "Fixed spoken opening states episode date; Chinese November data, US December 15 market session, UK rolling periods and Cloudflare 2027 delivery differentiated.",
+    "spoken_policy": "Proposed data-center tax law covered in written edition with procedural status; excluded from spoken script under political-topic restraint.",
+    "compute_ledger": "Added Cloudflare planned incremental capital expenditure of $2.3bn, labeled guidance rather than actual.",
+    "call_ledger": "No sufficiently supported threshold call added; ledger unchanged."
   },
   "sources": [
     "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html",
@@ -67,5 +74,8 @@
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
     "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/"
-  ]
+  ],
+  "written_staged_at": "2026-12-16T07:08:24+08:00",
+  "spoken_committed_at": "2026-12-16T07:08:24+08:00",
+  "spoken_han_count": 1479
 }
