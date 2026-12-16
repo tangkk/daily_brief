@@ -2,10 +2,10 @@
   "date": "2026-12-17",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-17T07:01:44+08:00",
-  "updated_at": "2026-12-17T07:01:44+08:00",
+  "updated_at": "2026-12-17T07:03:55+08:00",
   "research_cutoff": "2026-12-17T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,39 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-17T07:03:55+08:00",
+  "history_window_checked": "2026-11-17 through 2026-12-16; strong window 2026-12-10 through 2026-12-16",
+  "candidate_pool": [
+    "Jabil preliminary fiscal Q1 results and FY2027 AI-related revenue guidance $27.6 billion",
+    "Apple-Micron $8.5 billion memory purchase commitments and new LPDDR5X production plan",
+    "US November retail sales $748.7 billion, flat month on month",
+    "UK November CPI 3.6 percent year on year and food inflation rebound",
+    "US December 16 equity rebound led by semiconductors",
+    "Four US states file AI model safety suit and preliminary injunction request",
+    "Google $1 billion FTC settlement and school AI search opt-out",
+    "ByteDance Seedance 2.6 launch, commercial availability not confirmed"
+  ],
+  "deduplication_audit": {
+    "rejected": ["Cloudflare contract, China November activity, US November PPI and DeepSeek V4.1 release already covered December 16", "Prior US data-center tax proposal has no verified new procedural action"],
+    "admitted": ["Jabil new reported quarter and quantitative FY2027 AI revenue guidance", "Apple-Micron new contract with committed purchases and production timetable", "US retail and UK CPI new monthly releases", "December 16 US equity close is a new completed session with a Nasdaq year-to-date reversal", "Newly filed federal lawsuit, separate from old proposals", "New FTC settlement and product opt-out commitment"]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery covered US Census, UK ONS, Jabil and Apple primary releases, Rhode Island AG complaint, FTC court order, AP market and technology reporting, and Chinese regional/specialist technology reporting. No single publisher determined the candidate pool.",
+    "ai_policy_sweep": "Four states filed federal AI model-safety complaint 2026-12-16 and requested preliminary injunction; no court order yet. FTC-Google settlement and stipulated order filed 2026-12-16, with school AI search opt-out. December 15 data-center tax proposal remains unenacted, no new formal action verified. China and EU sweeps found no additional qualifying new formal measure by cutoff.",
+    "major_news_omission_audit": "Checked completed S&P/Nasdaq/Dow session, Micron and Jabil semiconductor moves, AI financing and demand, US Census retail, UK ONS inflation, new AI lawsuit and FTC settlement. ByteDance Seedance announcement considered but commercial access and quantitative performance lack primary confirmation; retained outside Top Headlines.",
+    "access_limitations": "Used full-text primary releases and readable AP reporting; did not rely on paywalled snippets.",
+    "stress_index": "Canonical script computed December 16 reading 77.9 versus recomputed December 15 reading 79.1, change -1.2; top components dollar, HYG and CSI 300."
+  },
+  "sources": [
+    "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
+    "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "https://www.census.gov/retail/sales.html",
+    "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+    "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+    "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+    "https://riag.ri.gov/media/9586/download",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2423011-Alphabet-StipulatedOrder.pdf",
+    "https://apnews.com/article/google-artificial-intelligence-education-students-39f1e77e7fe235b8b00e10af06ef8b27"
+  ]
 }
