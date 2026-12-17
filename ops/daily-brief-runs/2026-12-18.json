@@ -2,10 +2,10 @@
   "date": "2026-12-18",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-18T07:01:54+08:00",
-  "updated_at": "2026-12-18T07:01:54+08:00",
+  "updated_at": "2026-12-18T07:06:00+08:00",
   "research_cutoff": "2026-12-18T07:00:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -15,5 +15,54 @@
     "published_verified": false
   },
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-18T07:06:00+08:00",
+  "history_window_checked": "2026-11-18 through 2026-12-17; strong window 2026-12-11 through 2026-12-17",
+  "candidate_pool": [
+    "Micron fiscal 2027 Q1 results and Q2 guidance released December 17",
+    "ByteDance model business ARR and usage disclosed at December 16 FORCE conference",
+    "December 17 US equity session broad rally and Nvidia move",
+    "ECB December 17 rate increase and new inflation projections",
+    "Bank of England December 17 hold with 5-4 vote",
+    "US November housing construction and permits released December 17",
+    "Accenture fiscal 2027 Q1 bookings, revenue and cash flow",
+    "Anthropic Claude Conjectures unvalidated biological research candidates",
+    "US initial jobless claims for week ended December 12",
+    "China Mobile December 15 shortlist for 52,160 AI accelerators",
+    "AI chip export-control Senate testimony and pending injunction requests"
+  ],
+  "deduplication_audit": {
+    "rejected": [
+      "China Mobile shortlist was public December 15 and lacks a new December 17 procedural phase; prior missing coverage alone does not make it new",
+      "US weekly jobless claims repeated the 181,000 reading covered December 4; November housing construction is the stronger new labor-sensitive macro candidate",
+      "December 16 AI lawsuit and Google school-search settlement already covered December 17; no new binding court action found",
+      "Anthropic scientific conjectures lack lab validation; retain in Science Watch with explicit uncertainty"
+    ],
+    "admitted": [
+      "Micron new reported quarter, realized cash flow and quantitative next-quarter guidance",
+      "ByteDance new company-reported ARR and token usage with scope and accounting caveats",
+      "December 17 completed US session gained 3.2 percent in S&P and 4.1 percent in Nasdaq, materially stronger than prior session",
+      "ECB rate increase is a new binding decision and 2027 projection changed",
+      "Bank of England 5-4 hold is a new policy decision distinct from prior CPI release",
+      "November US housing starts and permits are new monthly observations",
+      "Accenture new reported quarterly bookings and free cash flow"
+    ]
+  },
+  "quality_gates": {
+    "source_diversity": "Discovery covered company primary releases, ECB and Bank of England decisions, US Census and Labor releases, AP market reporting, Chinese financial and technology reporting, Chinese procurement reporting, and Anthropic primary research. No single publisher determined selection.",
+    "ai_policy_sweep": "Checked new US chip-control hearing and pending AI injunction requests against prior December 17 coverage. Testimony yielded no verified new binding restriction by cutoff; advocacy motion is not a court order. EU and China sweeps found no additional qualifying new formal measure by cutoff.",
+    "major_news_omission_audit": "Checked completed S&P/Nasdaq/Dow session and Nvidia, Micron earnings, ByteDance AI commercialization, ECB and UK rates, US housing and labor, AI financing and chip-policy status. Anthropic biology claims lack experimental validation; included only as a caveated science observation.",
+    "access_limitations": "Used readable company and institutional primary releases, AP full-text market reporting, and Chinese full-text coverage of company statements. Did not rely on paywalled snippets.",
+    "stress_index": "December 17 market reading 76.2 versus December 16 reading 77.9, change -1.7; components dollar, HYG and CSI 300."
+  },
+  "sources": [
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+    "https://m.21jingji.com/article/20261217/herald/5f0f3e0bc107182be395d009b9f63324.html",
+    "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
+    "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
+    "https://www.anthropic.com/conjectures"
+  ]
 }
