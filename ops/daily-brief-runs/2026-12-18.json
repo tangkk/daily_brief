@@ -2,14 +2,14 @@
   "date": "2026-12-18",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-18T07:01:54+08:00",
-  "updated_at": "2026-12-18T07:06:00+08:00",
+  "updated_at": "2026-12-18T07:10:00+08:00",
   "research_cutoff": "2026-12-18T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -53,7 +53,15 @@
     "ai_policy_sweep": "Checked new US chip-control hearing and pending AI injunction requests against prior December 17 coverage. Testimony yielded no verified new binding restriction by cutoff; advocacy motion is not a court order. EU and China sweeps found no additional qualifying new formal measure by cutoff.",
     "major_news_omission_audit": "Checked completed S&P/Nasdaq/Dow session and Nvidia, Micron earnings, ByteDance AI commercialization, ECB and UK rates, US housing and labor, AI financing and chip-policy status. Anthropic biology claims lack experimental validation; included only as a caveated science observation.",
     "access_limitations": "Used readable company and institutional primary releases, AP full-text market reporting, and Chinese full-text coverage of company statements. Did not rely on paywalled snippets.",
-    "stress_index": "December 17 market reading 76.2 versus December 16 reading 77.9, change -1.7; components dollar, HYG and CSI 300."
+    "stress_index": "December 17 market reading 76.2 versus December 16 reading 77.9, change -1.7; components dollar, HYG and CSI 300.",
+    "headline_structure": "Seven distinct substantive Top Headlines consecutively numbered 1 through 7.",
+    "title_story_order": "Micron reported revenue and cash flow lead title, opening summary, Number of the Day and Top Headline 1; ByteDance ARR is second.",
+    "sensitive_terms": "Maintained checker passed written draft, spoken handoff and title before commit.",
+    "spoken_length": "1338 Han characters; above 1200 hard floor and within 1250-1450 editorial target.",
+    "date_naturalness": "Fixed spoken opening states episode date; corporate reporting periods, market session and December 23 ECB effective date distinguished.",
+    "spoken_policy": "Chip-control hearing and AI injunction requests omitted from spoken derivative because no new binding action was verified.",
+    "compute_ledger": "No new comparable tracked price or capacity measure; ledger unchanged. Micron net capital expenditure stated in written dashboard as a fresh company figure.",
+    "call_ledger": "No sufficiently supported threshold call added; ledger unchanged."
   },
   "sources": [
     "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
@@ -64,5 +72,10 @@
     "https://www.census.gov/construction/nrc/pdf/newresconst_202611.pdf",
     "https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf",
     "https://www.anthropic.com/conjectures"
-  ]
+  ],
+  "written_staged_at": "2026-12-18T07:10:00+08:00",
+  "spoken_committed_at": "2026-12-18T07:10:00+08:00",
+  "spoken_han_count": 1338,
+  "stress_market_date": "2026-12-17",
+  "market_stress_index": 76.2
 }
