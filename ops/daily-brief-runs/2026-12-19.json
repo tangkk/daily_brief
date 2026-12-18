@@ -2,14 +2,14 @@
   "date": "2026-12-19",
   "edition": "daily_brief",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "timezone": "Asia/Shanghai",
   "started_at": "2026-12-19T07:02:25+08:00",
-  "updated_at": "2026-12-19T07:05:11+08:00",
+  "updated_at": "2026-12-19T07:07:49+08:00",
   "research_cutoff": "2026-12-19T07:00:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -53,7 +53,15 @@
     "ai_policy_sweep": "BIS final Entity List rule public inspection document says effective December 18, adds 47 entities with license requirements, including advanced compute and cloud firms. Prior pending AI lawsuits and data-center tax proposal have no new binding court or legislative phase by cutoff. EU and China sweeps found no other qualifying new formal action.",
     "major_news_omission_audit": "Checked December 18 completed S&P, Nasdaq, Dow session, Micron and Nvidia reaction, central-bank action, US and Japanese macro releases, UK retail, Inkling release, China AI and compute developments, and active AI policy status.",
     "access_limitations": "China memory contract report could not be verified beyond secondary summary of paywalled exclusive and was excluded. Selected facts use full-text primary sources or AP.",
-    "stress_index": "December 18 market reading 73.2 versus recalculated December 17 reading 77.0, change -3.8; top components dollar, HYG and CSI 300. Historical backfill changed prior reading versus previous edition; no market date fabricated."
+    "stress_index": "December 18 market reading 73.2 versus recalculated December 17 reading 77.0, change -3.8; top components dollar, HYG and CSI 300. Historical backfill changed prior reading versus previous edition; no market date fabricated.",
+    "headline_structure": "Seven substantive Top Headlines consecutively numbered 1 through 7.",
+    "title_story_order": "Bank of Japan 1.5 percent decision leads title, opening summary, Number of the Day and Top Headline 1.",
+    "sensitive_terms": "Maintained checker passed written draft, spoken handoff and title before commit.",
+    "spoken_length": "1426 Han characters; above 1200 hard floor and within 1250-1450 editorial target.",
+    "date_naturalness": "Fixed spoken opening states episode date; December 21 Japanese effective date retained once for chronology.",
+    "spoken_policy": "BIS rule omitted from spoken derivative under China-related trade-policy restriction; direct compute impact remains in written edition.",
+    "compute_ledger": "No new comparable tracked compute price or delivered capacity; ledger unchanged.",
+    "call_ledger": "No sufficiently supported directional threshold call added; ledger unchanged."
   },
   "sources": [
     "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
@@ -64,5 +72,10 @@
     "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040541436",
     "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
     "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/"
-  ]
+  ],
+  "written_staged_at": "2026-12-19T07:07:49+08:00",
+  "spoken_committed_at": "2026-12-19T07:07:49+08:00",
+  "spoken_han_count": 1426,
+  "stress_market_date": "2026-12-18",
+  "market_stress_index": 73.2
 }
