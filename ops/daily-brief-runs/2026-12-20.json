@@ -3,16 +3,16 @@
   "edition": "weekly_review",
   "timezone": "Asia/Shanghai",
   "run_type": "weekly_review",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-20T07:01:59+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-20T07:04:37+08:00",
+  "updated_at": "2026-12-20T07:07:47+08:00",
   "research_cutoff": "2026-12-20T07:00:00+08:00",
   "history_window_checked": "2026-11-20 to 12-19, strong 12-13 to 12-19 including previous review",
   "deduplication_audit": "Exclude repeated Nscale pause, Fed decision and product demos as new events. Shift from project plans to measured supplier and cloud cash flows, financing structure and timing of acceptance. Weekly US reversal after prior decline, divergent policy decisions and China sector versus aggregate investment add information.",
@@ -37,5 +37,14 @@
     "68": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
   },
   "chronology": "Oracle Nov 30 quarter released Dec 14 US, Cloudflare Dec 10 contract filed Dec 14, NBS Nov released Dec 15, ByteDance Nov ARR disclosed Dec 16, Micron Dec 3 quarter released Dec 17 US. ECB Dec 17 effective Dec 23, BOJ Dec 18 effective Dec 21. Friday closes Dec 11/18 US.",
-  "research_completed_at": "2026-12-20T07:04:37+08:00"
+  "research_completed_at": "2026-12-20T07:04:37+08:00",
+  "quality_gates": {
+    "spoken_han": 2507,
+    "sunday_minimum": 1800,
+    "structure": "Sunday structure and title validator passed. Oracle FCF matches lead, weekly number, spoken summary and title. Micron and weekly Nasdaq follow. Stress 73.8 rounds to 74.",
+    "editorial": "Reviewed dated opening, feedback, concept, cash cycle depth, natural dates, country names, pronunciation, sources and eligibility. Written, spoken and headline sensitive checks passed."
+  },
+  "handoff": "Daily Brief canonical handoff; podcast episode to be verified independently after ingestion.",
+  "written_staged_at": "2026-12-20T07:07:47+08:00",
+  "spoken_committed_at": "2026-12-20T07:07:47+08:00"
 }

@@ -104,9 +104,10 @@
       "indicator": "US PPI final demand, October 2026, year-over-year (BLS)",
       "threshold_direction": ">= 6.0%",
       "window_end": "2026-11-30",
-      "status": "open",
-      "resolved_on": null,
-      "evidence_source": null
+      "status": "成立",
+      "resolved_on": "2026-12-20",
+      "evidence_source": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "resolution_note": "October final demand +6.5% YoY"
     },
     {
       "id": "2026-10-17-01",
@@ -152,9 +153,10 @@
       "indicator": "Anthropic IPO pricing implied valuation (if priced by 2026-11-30)",
       "threshold_direction": "< USD 2 trillion; if no pricing by window end, grade 仍待验证",
       "window_end": "2026-11-30",
-      "status": "open",
-      "resolved_on": null,
-      "evidence_source": null
+      "status": "成立",
+      "resolved_on": "2026-12-20",
+      "evidence_source": "https://www.investing.com/news/stock-market-news/anthropic-prices-blockuster-ipo-at-83-a-share-source-says-5037110",
+      "resolution_note": "IPO valuation $1.5T"
     },
     {
       "id": "2026-10-23-01",
@@ -200,9 +202,10 @@
       "indicator": "FOMC decision 2026-12-09",
       "threshold_direction": "+25bp to 4.00%-4.25%",
       "window_end": "2026-12-09",
-      "status": "open",
-      "resolved_on": null,
-      "evidence_source": null
+      "status": "成立",
+      "resolved_on": "2026-12-20",
+      "evidence_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "resolution_note": "Dec 9 +25 bp to 4-4.25%"
     },
     {
       "id": "2026-10-30-01",
