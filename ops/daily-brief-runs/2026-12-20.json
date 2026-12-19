@@ -1,7 +1,9 @@
 {
   "date": "2026-12-20",
-  "edition": "weekly_review", "timezone": "Asia/Shanghai", "run_type": "weekly_review",
-  "status": "started",
+  "edition": "weekly_review",
+  "timezone": "Asia/Shanghai",
+  "run_type": "weekly_review",
+  "status": "research_complete",
   "started_at": "2026-12-20T07:01:59+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +12,30 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-20T07:01:59+08:00"
+  "updated_at": "2026-12-20T07:04:37+08:00",
+  "research_cutoff": "2026-12-20T07:00:00+08:00",
+  "history_window_checked": "2026-11-20 to 12-19, strong 12-13 to 12-19 including previous review",
+  "deduplication_audit": "Exclude repeated Nscale pause, Fed decision and product demos as new events. Shift from project plans to measured supplier and cloud cash flows, financing structure and timing of acceptance. Weekly US reversal after prior decline, divergent policy decisions and China sector versus aggregate investment add information.",
+  "source_audit": "SEC filings, company results, AP weekly totals, Japanese and European central banks, NBS, Chinese business press, DeepSeek, US official rule and legislative sources checked alongside global and specialist reporting. Direct AP daily and RI page opens failed. Used AP weekly report and official records. WSJ internal figures via TechCrunch only, attributed. No independent confirmation of model company margins.",
+  "omission_audit": "US Dec 18 S&P +1.5%, Nasdaq +1.9%, Dow +1.2%, weekly +3.3/+5.5/+1.2. Checked Nvidia rally and Micron reversal against Dec 18 session in Dec 19 edition. No causal inference. Reviewed global energy, travel weather forecast, AI jobs coverage, China AI, chips, financing, model previews. No measured industry job displacement, weather impact or comparable GPU price change established. No additional weekend event verified that overrides weekly lead.",
+  "ai_policy_sweep": "Dec 18 US BIS 47 additions effective, included. Dec 15 US data center tax bill introduced only, Dec 16 four-state AI suit seeks injunction, no grant verified. No further binding change verified in FTC school search settlement or China CAC / EU AI updates. Exclude unconfirmed cost and training effects.",
+  "stress_market_date": "2026-12-18",
+  "sources": {
+    "13": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "25": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+    "46": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+    "47": "https://m.21jingji.com/article/20261217/herald/5f0f3e0bc107182be395d009b9f63324.html",
+    "24": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+    "33": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "1": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "50": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "51": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "58": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "62": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+    "36": "https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/",
+    "43": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+    "68": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"
+  },
+  "chronology": "Oracle Nov 30 quarter released Dec 14 US, Cloudflare Dec 10 contract filed Dec 14, NBS Nov released Dec 15, ByteDance Nov ARR disclosed Dec 16, Micron Dec 3 quarter released Dec 17 US. ECB Dec 17 effective Dec 23, BOJ Dec 18 effective Dec 21. Friday closes Dec 11/18 US.",
+  "research_completed_at": "2026-12-20T07:04:37+08:00"
 }
