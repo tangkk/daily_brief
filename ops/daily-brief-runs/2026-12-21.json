@@ -3,16 +3,16 @@
   "edition": "daily_brief",
   "timezone": "Asia/Shanghai",
   "run_type": "daily_brief",
-  "status": "spoken_committed",
+  "status": "podcast_verified",
   "started_at": "2026-12-21T07:02:02+08:00",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
-    "podcast_verified": false,
+    "podcast_verified": true,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-21T07:08:12+08:00",
+  "updated_at": "2026-12-21T07:13:59+08:00",
   "research_cutoff": "2026-12-21T07:00:00+08:00",
   "sources": {
     "A0": "https://www.texasindustryjournal.com/article/963619391-governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
@@ -45,5 +45,6 @@
   "spoken_han_characters": 1385,
   "quality_checks": "Seven consecutive numbered stories, lead/summary/number/title aligned. Written structure and both term validators passed. Spoken length in target, reviewed timing, country names, pronunciation and depth (fab, crude, Claude). No political narration. Stress and edition mapping checked.",
   "written_staged_at": "2026-12-21T07:08:12+08:00",
-  "spoken_committed_at": "2026-12-21T07:08:12+08:00"
+  "spoken_committed_at": "2026-12-21T07:08:12+08:00",
+  "podcast_verified_at": "2026-12-21T07:13:59+08:00"
 }
