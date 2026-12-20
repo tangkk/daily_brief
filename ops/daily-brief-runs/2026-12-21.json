@@ -3,7 +3,7 @@
   "edition": "daily_brief",
   "timezone": "Asia/Shanghai",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-21T07:02:02+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -12,5 +12,33 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-21T07:02:02+08:00"
+  "updated_at": "2026-12-21T07:06:09+08:00",
+  "research_cutoff": "2026-12-21T07:00:00+08:00",
+  "sources": {
+    "A0": "https://www.texasindustryjournal.com/article/963619391-governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+    "y0": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+    "f4": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "a0": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+    "e0": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html",
+    "s0": "https://www.nea.gov.cn/20261123/c7b24ed8e9f84139bfdb5dc4a37325e2/c.html",
+    "g0": "https://www.shanghai.gov.cn/nw4411/20261219/4fbb67bded0e482bbe29095030a2e855.html",
+    "h1": "https://uk.marketscreener.com/news/uk-dealmaking-at-highest-since-2021-on-multibillion-dollar-foreign-takeovers-ce7850ddde89f12d",
+    "q1": "https://uanalyze.com.tw/articles/8235664368",
+    "u0": "https://thedailyguardian.com/world/chinas-oil-imports-from-saudi-arabia-jump-60-y-y-in-november-785229/",
+    "z0": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966079.html",
+    "l0": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+    "l2": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7",
+    "m0": "https://www2.xinhuanet.com/20261218/d90c5ba6892e45cb9159669351d8f767/c.html",
+    "n3": "https://digital-strategy.ec.europa.eu/hu/node/17900",
+    "r0": "https://www.senate.gov/legislative/schedule/floor_schedule.htm"
+  },
+  "history_window_checked": "Nov 21-Dec 20, strong Dec 14-20, latest weekly review weighted first",
+  "deduplication_audit": "Friday rally, Micron, Oracle financing, DeepSeek and Huawei shipments already covered. Tesla Austin research facility investment and grant change scale vs April, unrelated to merger review. Claude external research access newly restricted vs Dec 1 internal training delay. Senate passage distinct from Dec 18 BIS list. Saudi monthly supplier reversal, power breakdown, games full-year and UK deal totals new.",
+  "source_audit": "Texas release via Texas Industry Journal and Tom’s Hardware, Anthropic, NEA, NBS, Shanghai city press, AP, Reuters via MarketScreener. Customs country table not located directly, use UAnalyze customs breakdown and Reuters syndicated lead via Daily Guardian, Arabic report corroborates. Syndications counted once. Congress.gov blocked, Senate schedule and Banking Committee material lag Sunday, AP attributed for vote.",
+  "omission_audit": "Dec 18 US S&P +1.5%, Nasdaq +1.9%, Dow +1.2%, Nvidia +2.5%, Micron -6.2% already covered. No later verified session or new material cloud cash repricing. Screened China AI, enterprise adoption, hiring, science, energy, storms and global business. No measured new AI substitution. Unconfirmed memory spot reports lack comparable terms. Weather forecasts lack verified large-scale disruption. Tesla estimates not realized capacity.",
+  "ai_policy_sweep": "US Dec 20 early ET Senate passed three export bills per AP, no enactment confirmed, written only. Dec 18 BIS effective already covered. No verified injunction in Dec 16 suit. Dec 17 EU panel opinion advisory, Dec 2 ban already applied, China CAC and Dec 19 AI cooperation proposals no new binding constraint verified. Dec 18 Anthropic safeguards voluntary. No other eligible material change verified.",
+  "stress_market_date": "2026-12-18",
+  "stress_refresh": "Brent percentile 40 to 33, same close refreshed to 73.0 vs 77.0 on Dec 17. No new trading session.",
+  "calls_audit": "No expired open calls. Next expiry Dec 31.",
+  "research_completed_at": "2026-12-21T07:06:09+08:00"
 }
