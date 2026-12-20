@@ -218,6 +218,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": null
+    },
+    {
+      "id": "2026-12-21-01",
+      "made_on": "2026-12-21",
+      "edition": "_drafts/2026-12-21-daily-brief.md",
+      "wording": "预计国家能源局在 2027 年 1 月底前公布的十二月互联网数据服务用电量同比增幅仍高于 25%。",
+      "indicator": "China NEA Dec 2026 internet data services electricity consumption YoY",
+      "threshold_direction": ">25%",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
     }
   ],
   "reviews": [

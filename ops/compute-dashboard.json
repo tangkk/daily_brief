@@ -589,6 +589,19 @@
       "kind": "company reported net capex",
       "previous": null,
       "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    {
+      "indicator": "China internet data services monthly electricity consumption",
+      "value": 97,
+      "unit": "100 million kWh",
+      "as_of": "2026-11",
+      "kind": "NEA sector total, includes non-AI loads",
+      "previous": {
+        "value": 99,
+        "as_of": "2026-10",
+        "source_url": "https://www.nea.gov.cn/20261123/c7b24ed8e9f84139bfdb5dc4a37325e2/c.html"
+      },
+      "source_url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
     }
   ]
 }
