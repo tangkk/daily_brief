@@ -3,14 +3,62 @@
   "edition": "daily_brief",
   "timezone": "Asia/Shanghai",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-22T07:01:54+08:00",
-  "updated_at": "2026-12-22T07:01:54+08:00",
+  "updated_at": "2026-12-22T07:06:00+08:00",
   "artifact_state": {
     "written_draft": false,
     "spoken_canonical": false,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_cutoff": "2026-12-22T07:00:00+08:00",
+  "sources": {
+    "g1": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm",
+    "g3": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+    "l1": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
+    "w1": "https://thedocs.worldbank.org/en/doc/6e7eeab953424bb554f67350d048e50f-0070012026/original/CEU-December-2026-EN.pdf#page=8",
+    "w3": "https://english.news.cn/20261221/e48e4bb5476d48ee85c9935b6a9c268d/c.html",
+    "n1": "https://english.news.cn/20261221/d7d5667b7366409ca9de13f066a82cf4/c.html",
+    "a1": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+    "p0": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
+    "j0": "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/",
+    "B0": "https://clerk.house.gov/static/",
+    "p7": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+    "u1": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18",
+    "b0": "https://apnews.com/article/1356d6a6bd8be5f0aa8f5f86f906f919",
+    "k2": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/d193636dex991.htm",
+    "y0": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+    "r0": "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8",
+    "q0": "https://www.ithome.com/1/044/423.htm",
+    "q5": "https://stcn.com/article/detail/4386199.html",
+    "inc": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+  },
+  "discovery": "US filings and issuer announcements, OpenAI incident report, World Bank report, Xinhua, Chinese tech and securities press, AP, Axios, legislative sources and Yahoo daily prices. Primary sources anchor five of six stories. AP direct opens and SEC Cars exhibit inaccessible via web open; used readable AP text for purchase value, lending and closes, Axios for House action, Novartis newsroom for trial.",
+  "deduplication": "Read Dec 15–21, checked Nov 22–Dec 21 event/thesis history. House Dec 21 passage after Senate Dec 20 advances to signature stage. World Bank new Dec 21 forecast trajectory distinct from Nov activity. Amazon signed existing plant offtake and separate development funding, EIM1 incident, Cars agreement and VAYHIT1 failure new. Exclude unchanged LPR, continuation of equity rally, Dec 19 WorkBuddy integration without new usage, prior DeepSeek launch, incomparable video discounts. Dec 16 Raylan terms background only.",
+  "ai_policy": "US Senate Dec 20, House Dec 21 Export Controls Modernization Act passed per sponsor, AP and Axios. Clerk snapshot incomplete. Signature and implementation unconfirmed. Written only, no verified immediate delivery effect. Dec 14 Hawley proposal separate, no verified new stage. No additional eligible US, China or EU measure identified in agency, legislative and reporting sweep.",
+  "omission_audit": "Final world, China AI, science, employment, infrastructure, credit and policy sweep. Dec 21 US close AP +0.7/+0.5/+0.5 SP/Dow/Nasdaq. Yahoo Dec 18 to 21 SOX -0.67%, NVDA +0.16, AVGO +2.24, MU -0.79, AMD -1.54, ORCL +0.43, AMZN +1.98, GOOGL +2.72, META +1.41, MSFT +1.46. Mixed chips, no broad capex shock found. VST +6.46 covered in lead. No additional verified hiring, cash ROI or application volume change. No expired open calls or supported new forecast.",
+  "stress": {
+    "market_date": "2026-12-21",
+    "index": 72.7,
+    "prev_date": "2026-12-18",
+    "prev_index": 73.8,
+    "change": -1.1,
+    "top_components": [
+      {
+        "label": "美元指数",
+        "percentile": 99
+      },
+      {
+        "label": "高收益债（HYG）",
+        "percentile": 97
+      },
+      {
+        "label": "沪深 300",
+        "percentile": 93
+      }
+    ]
+  },
+  "research_completed_at": "2026-12-22T07:06:00+08:00"
 }
