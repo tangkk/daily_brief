@@ -602,6 +602,14 @@
         "source_url": "https://www.nea.gov.cn/20261123/c7b24ed8e9f84139bfdb5dc4a37325e2/c.html"
       },
       "source_url": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
+    },
+    {
+      "indicator": "Beaver Valley proposed Xe-100 project capacity",
+      "value": 960,
+      "unit": "MW",
+      "as_of": "2026-12-22",
+      "kind": "Feasibility only. Separate January uprate plan of 140 MW for existing units, no previous same-project value.",
+      "source_url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
     }
   ]
 }

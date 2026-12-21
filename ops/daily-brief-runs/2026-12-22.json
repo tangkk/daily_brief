@@ -3,12 +3,12 @@
   "edition": "daily_brief",
   "timezone": "Asia/Shanghai",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-22T07:01:54+08:00",
-  "updated_at": "2026-12-22T07:06:00+08:00",
+  "updated_at": "2026-12-22T07:08:24+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -60,5 +60,12 @@
       }
     ]
   },
-  "research_completed_at": "2026-12-22T07:06:00+08:00"
+  "research_completed_at": "2026-12-22T07:06:00+08:00",
+  "quality_checks": {
+    "spoken_han": 1419,
+    "headlines": 6,
+    "checks": "Written, title and spoken terms passed. Structure, numbering, lead, summary, title, 1872 MW and pressure aligned. Dates, pronunciation, country names and spoken depth reviewed. Policy omitted from audio. Dec 18 baseline refreshed from 73.0 to 73.8."
+  },
+  "written_staged_at": "2026-12-22T07:08:24+08:00",
+  "spoken_committed_at": "2026-12-22T07:08:24+08:00"
 }
