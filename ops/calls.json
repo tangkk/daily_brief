@@ -230,6 +230,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html"
+    },
+    {
+      "id": "2026-12-23-01",
+      "made_on": "2026-12-23",
+      "edition": "_drafts/2026-12-23-daily-brief.md",
+      "wording": "预计世界大型企业研究会在 2027 年 1 月底前首次公布的一月美国消费者信心指数仍低于 100。",
+      "indicator": "Conference Board January 2027 US Consumer Confidence first release",
+      "threshold_direction": "<100",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.conference-board.org/topics/consumer-confidence/?nl=paul-krugman&te=1"
     }
   ],
   "reviews": [

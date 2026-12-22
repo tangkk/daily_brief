@@ -1,16 +1,16 @@
 {
   "date": "2026-12-23",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-23T07:02:00+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-23T07:06:06+08:00",
+  "updated_at": "2026-12-23T07:08:25+08:00",
   "timezone": "Asia/Shanghai",
   "edition": "daily_brief",
   "research_cutoff": "2026-12-23T07:00:00+08:00",
@@ -45,5 +45,11 @@
     "policy": "US House passed Dec 21 ET after Senate, no verified signature. Dec 22 MOFCOM response no implemented retaliation. Commerce remote cloud rule reportedly being finalized Dec 22 UTC per Bloomberg Law excerpt, no verified effective text. EU and China sweep no further eligible action found.",
     "omission": "Final US market, technology, financing, policy, China AI and world sweep. No separate verified CapEx reset. MiniMax EDA partnership no adoption data. ADP through Dec 5 preliminary, no AI attribution. SurfOS options separate. UK Q3 revised Dec 22 07 GMT. FDA approval Dec 21 disclosed Dec 22. No expired open calls."
   },
-  "research_completed_at": "2026-12-23T07:06:06+08:00"
+  "research_completed_at": "2026-12-23T07:06:06+08:00",
+  "written_staged_at": "2026-12-23T07:07:10+08:00",
+  "quality": {
+    "spoken_han": 1435,
+    "checks": "7 consecutive, title/lead/number align, spoken date, countries, pronunciation, selective depth, both term checks passed. Stress 74.8 vs 73.6 +1.2, omit from spoken."
+  },
+  "spoken_committed_at": "2026-12-23T07:08:25+08:00"
 }
