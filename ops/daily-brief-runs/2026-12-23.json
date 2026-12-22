@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-23T07:02:00+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,40 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-23T07:02:00+08:00"
+  "updated_at": "2026-12-23T07:06:06+08:00",
+  "timezone": "Asia/Shanghai",
+  "edition": "daily_brief",
+  "research_cutoff": "2026-12-23T07:00:00+08:00",
+  "sources": {
+    "A1": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b",
+    "e0": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+    "M2": "https://mobile.aa.com.tr/en/economy/sp-cuts-nvidia-s-credit-rating-over-governance-concerns-potential-export-control-violations/4167717",
+    "M3": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-sp-credit-rating-report-aa-/",
+    "H3": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+    "N1": "https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7",
+    "E0": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+    "K2": "https://live.house.gov/?date=2026-12-21",
+    "P0": "https://news.bloomberglaw.com/privacy-and-data-security/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
+    "g0": "https://www.conference-board.org/topics/consumer-confidence/?nl=paul-krugman&te=1",
+    "C0": "https://mediacenter.adp.com/2026-12-22-ADP-National-Employment-Report-Preliminary-Estimate-for-December-5%2C-2026?asPDF=#page=1",
+    "l3": "https://www.engine.online/news/brent-gains-as-attacks-on-tankers-and-saudi-ports-persist-85e5",
+    "m0": "https://www.irishnews.com/news/uk/economic-growth-not-as-strong-as-first-thought-in-third-quarter-ons-7VZVUSHCPRPKLJ3EWYT7CSY5IU/",
+    "o1": "https://www.cnfin.com/gs-lb/detail/20261222/4512325_1.html",
+    "o2": "https://www.cnfin.com/gs-lb/detail/20261222/4512358_1.html",
+    "J0": "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
+    "I0": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+    "y0": "https://www.globenewswire.com/news-release/2026/12/22/3425940/0/en/fda-accepts-clene-s-new-drug-application-for-cnm-au8-in-als-and-grants-priority-review.html",
+    "L0": "https://www.sec.gov/Archives/edgar/data/1936224/000119312526506108/srfm-ex99_1.htm",
+    "F0": "https://www.trendforce.com/research/download/RP261218KL",
+    "c8": "https://www.mrjjxw.com/articles/2026-12-22/4684814.html",
+    "q2": "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/timeline-artificial-intelligence/",
+    "x3": "https://www.cac.gov.cn/wxzw/A0937index_1.htm"
+  },
+  "audit": {
+    "history": "Dec 16–22 strong, Nov 23–Dec 22 recurrence. Nov 25 watch (Nov 27 issue) now actual AA- cut. Dec 21 vote already covered, new Dec 22 US close NVDA -4.6%, Nasdaq -1.1%, S&P -0.4%, Dow loss under 0.1%, AMD -5.8%, AVGO -2.7%. China STAR breadth distinct. Oil transit risk distinct from Dec 11 demand. Conference Board December reversal distinct from Michigan. Dec 21 memory forecast revision distinct from Micron results. Excluded repeat Vistra, Nscale talks, Oracle FCF and TeraWulf.",
+    "discovery": "AP, Anadolu, The National, PA, Xinhua Finance, NBD, ENGINE/Windward, TrendForce public summary, Conference Board, ADP, FDA, SEC. AP copies one lineage. Direct opens failed for AP, CNFIN, PA; read article bodies in search. Reuters excerpts cross-checked against independent reports. Congress.gov blocked, House floor and MOFCOM available.",
+    "policy": "US House passed Dec 21 ET after Senate, no verified signature. Dec 22 MOFCOM response no implemented retaliation. Commerce remote cloud rule reportedly being finalized Dec 22 UTC per Bloomberg Law excerpt, no verified effective text. EU and China sweep no further eligible action found.",
+    "omission": "Final US market, technology, financing, policy, China AI and world sweep. No separate verified CapEx reset. MiniMax EDA partnership no adoption data. ADP through Dec 5 preliminary, no AI attribution. SurfOS options separate. UK Q3 revised Dec 22 07 GMT. FDA approval Dec 21 disclosed Dec 22. No expired open calls."
+  },
+  "research_completed_at": "2026-12-23T07:06:06+08:00"
 }
