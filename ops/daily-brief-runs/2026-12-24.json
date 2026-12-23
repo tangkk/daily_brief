@@ -1,16 +1,16 @@
 {
   "date": "2026-12-24",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-24T07:02:05+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-24T07:06:00+08:00",
+  "updated_at": "2026-12-24T07:08:23+08:00",
   "research_completed_at": "2026-12-24T07:06:00+08:00",
   "timezone": "Asia/Shanghai",
   "research_cutoff": "2026-12-24T07:00:00+08:00",
@@ -36,5 +36,15 @@
   "diversity": "BEA, Senate, SEC company filing, Chinese finance/local tech, AP, Axios, RTT, Realtor, specialist tech, energy and science. AP syndications one lineage. Yahoo unavailable, use AP and timestamped Stock Analysis. Census original not located, RTT via Nasdaq and Realtor cross-check. Congress.gov blocked, Senate and Axios used. CNStock direct open failed, Xinhua Dec 17 dispatch available in full via search.",
   "ai_policy": "US S.6088 Senate Dec 20 House Dec 21, Dec 23 warnings do not establish veto or signature. No new formal restriction verified in Senate/BIS/White House, EU or CAC checks. No standalone policy headline. Chinese model hardware adaptation recap lacks new deployment measure.",
   "omission_audit": "Dec 23 US close S&P +0.8 Nasdaq +1.1 Dow +0.7, NVDA +4.4 AVGO +2.8 AMD +2.5 admitted, ANT intraday only. No separate verified cloud capex reset. Conflicting Brent price bases, use EIA physical stocks. Dec 23 US data Nov reference, trade news 21:23 UTC before cutoff, Abivax 22:05 CET. All open calls unexpired.",
-  "stress": "Dec 23 70.2 vs recalculated Dec 22 75.4, -5.2. No spoken trigger."
+  "stress": "Dec 23 70.2 vs recalculated Dec 22 75.4, -5.2. No spoken trigger.",
+  "preflight": {
+    "headlines": 7,
+    "numbering": "1..7 validated",
+    "title": "美国实际消费回升0.3%；得州AI园区签下52亿美元租约；英伟达涨4.4%",
+    "lead": "Nov real PCE +0.3%, summary, number, written and spoken agree",
+    "spoken_han": 1401,
+    "review": "Depth on spending, lease and housing. Dates, countries, pronunciation, sensitive terms, opening, stress and ledger checked. Trade and chip policy written only."
+  },
+  "written_staged_at": "2026-12-24T07:08:23+08:00",
+  "spoken_committed_at": "2026-12-24T07:08:23+08:00"
 }

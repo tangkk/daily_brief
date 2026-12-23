@@ -618,6 +618,14 @@
       "as_of": "2026-12-21",
       "kind": "TrendForce forecast only, no realized comparable price",
       "source_url": "https://www.trendforce.com/research/download/RP261218KL"
+    },
+    {
+      "indicator": "TCDC Phase 1 signed critical IT capacity",
+      "value": 180,
+      "unit": "MW",
+      "as_of": "2026-12-23",
+      "kind": "First signed lease observation. Expected Sep 2027 delivery, not energized capacity.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm"
     }
   ]
 }

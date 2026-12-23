@@ -242,6 +242,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.conference-board.org/topics/consumer-confidence/?nl=paul-krugman&te=1"
+    },
+    {
+      "id": "2026-12-24-01",
+      "made_on": "2026-12-24",
+      "edition": "_drafts/2026-12-24-daily-brief.md",
+      "wording": "预计美国下一次公布的十二月新房库存消化期仍高于九个月。",
+      "indicator": "US Census Dec 2026 new homes months of supply first release",
+      "threshold_direction": ">9 months",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.census.gov/construction/nrs/"
     }
   ],
   "reviews": [
