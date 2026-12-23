@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-24T07:02:05+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,31 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-24T07:02:05+08:00"
+  "updated_at": "2026-12-24T07:06:00+08:00",
+  "research_completed_at": "2026-12-24T07:06:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "research_cutoff": "2026-12-24T07:00:00+08:00",
+  "sources": {
+    "b1": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "a0": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+    "c0": "https://www.cnfin.com/gs-lb/detail/20261223/4512879_1.html",
+    "c1": "https://www.cnfin.com/gs-lb/detail/20261223/4512868_1.html",
+    "p0": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
+    "d1": "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+    "e0": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+    "A0": "https://www.axios.com/2026/12/23/china-trade-truce-chips",
+    "w4": "https://www.nasdaq.com/articles/us-new-home-sales-plummet-four-year-low-november",
+    "w2": "https://www.realtor.com/news/trends/new-residential-home-sales-census-november-2026/",
+    "D0": "https://www.nasdaq.com/articles/us-durable-goods-orders-slump-much-more-expected-november",
+    "G4": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/",
+    "G3": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+    "y4": "https://boereport.com/2026/12/23/eia-says-us-crude-stocks-gasoline-and-distillate-inventories-rise/amp/",
+    "x0": "https://rss.globenewswire.com/news-release/2026/12/23/3427124/0/en/abivax-submits-new-drug-application-to-u-s-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis.html",
+    "u3": "https://www.cnstock.com/commonDetail/844014"
+  },
+  "history": "Nov 24–Dec 23 canonical history, Dec 17–23 strong window. Dec 23 Nvidia downgrade, confidence and NAND forecast excluded. New US chip reversal and Dow >50k, China ETF turnover record and breadth halving. Nov real spending reversed revised Oct contraction. Q3 GDP unchanged 4.3 excluded. New home sales four-year low distinct from starts. TCDC binding utilization risk transfer distinct from Amazon power purchase. Trade extension new US date.",
+  "diversity": "BEA, Senate, SEC company filing, Chinese finance/local tech, AP, Axios, RTT, Realtor, specialist tech, energy and science. AP syndications one lineage. Yahoo unavailable, use AP and timestamped Stock Analysis. Census original not located, RTT via Nasdaq and Realtor cross-check. Congress.gov blocked, Senate and Axios used. CNStock direct open failed, Xinhua Dec 17 dispatch available in full via search.",
+  "ai_policy": "US S.6088 Senate Dec 20 House Dec 21, Dec 23 warnings do not establish veto or signature. No new formal restriction verified in Senate/BIS/White House, EU or CAC checks. No standalone policy headline. Chinese model hardware adaptation recap lacks new deployment measure.",
+  "omission_audit": "Dec 23 US close S&P +0.8 Nasdaq +1.1 Dow +0.7, NVDA +4.4 AVGO +2.8 AMD +2.5 admitted, ANT intraday only. No separate verified cloud capex reset. Conflicting Brent price bases, use EIA physical stocks. Dec 23 US data Nov reference, trade news 21:23 UTC before cutoff, Abivax 22:05 CET. All open calls unexpired.",
+  "stress": "Dec 23 70.2 vs recalculated Dec 22 75.4, -5.2. No spoken trigger."
 }
