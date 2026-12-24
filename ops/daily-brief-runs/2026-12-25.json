@@ -1,9 +1,9 @@
 {
   "date": "2026-12-25",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-25T07:02:14+08:00",
-  "updated_at": "2026-12-25T07:02:14+08:00",
+  "updated_at": "2026-12-25T07:06:16+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -12,7 +12,39 @@
     "written_published": false,
     "published_verified": false
   },
-  "research_complete": false,
+  "research_complete": true,
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-25T07:06:16+08:00",
+  "research_cutoff": "2026-12-25T07:00:00+08:00",
+  "sources": {
+    "d30": "https://www.kantei.go.jp/jp/105/actions/202612/24kaigi.html",
+    "d10": "https://finance.yahoo.com/markets/stocks/articles/spacex-could-spend-250-billion-164230610.html",
+    "d20": "https://autos.yahoo.com/ev-and-future-tech/articles/tesla-makes-first-cybercab-delivery-092946391.html",
+    "d50": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+    "d51": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+    "d53": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+    "c70": "https://rss.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+    "c60": "https://www.freddiemac.com/pmms",
+    "c00": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+    "c90": "https://www.chinanews.com/cj/2026/12-24/10754279.shtml",
+    "c10": "https://finance.eastmoney.com/a/202612243962945956.html",
+    "b00": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf#page=1",
+    "a20": "https://www.cnfin.com/gs-lb/detail/20261224/4513380_1.html",
+    "a44": "https://new.streetinsider.com/Reuters/Japan%2Bplans%2B%24235%2Bbillion%2Bfive-year%2Bspending%2Bblitz%2Bto%2Bpower%2Bgrowth/27514210.html",
+    "d43": "https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/",
+    "a01": "https://www.local10.com/business/2026/12/24/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/",
+    "e00": "https://www.newsweekjapan.jp/articles/-/344425",
+    "e02": "https://news.livedoor.com/article/detail/33146536/",
+    "e21": "https://www.newsweekjapan.jp/articles/-/344346?display=b",
+    "e30": "https://www.cnfin.com/gs-lb/detail/20261224/4513393_1.html",
+    "f40": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+    "f01": "https://www.nasdaq.com/articles/stocks-settle-higher-holiday-shortened-session",
+    "a40": "https://www.aol.com/articles/japans-key-services-inflation-stays-002356000.html"
+  },
+  "history": "Nov 25–Dec 24 canonical archive, strong Dec 18–24. Excluded Dec 23 truce extension, Nvidia rebound and rating, Texas lease, new home sales and unchanged memory forecasts. Dec 24 mainland turnover new annual low plus STAR reversal after two declines. Cybercab first customer distinct from Tesla fab. BOJ Nov service costs diverge by labor intensity, distinct from rate decision. No prior matching Japan funding split, PA trial, central enterprise investment series.",
+  "discovery": "AP, Reuters syndications counted once each, Kyodo, Xinhua Finance, CNS, Chinese model and robotics press, SEC, BOJ, ministries, company releases, labor and science. Full text Reuters via Newsweek Japan and AOL, Kyodo via Livedoor, Yahoo Autos, Eastmoney, CNS, Xinhua Finance, Freddie Mac, GlobeNewswire. AP direct HTTP blocked, attributed indexed AP coverage cross-checked with syndications and Nasdaq. NYT inaccessible, anonymous SpaceX 2027 estimate via Yahoo only, excluded from headlines and spending ledger. SEC Dec 1 lease for baseline only.",
+  "omission_audit": "Dec 24 US shortened close S&P +0.7%, Nasdaq Composite +0.6%, Dow +0.9%, NVDA +0.7%, AMD -1.3%. No comparable sector shock or verified new capex/FCF revision. Dashboard. Mortgage +6bp only, dashboard. No new confirmed AI workforce effect. Jobless claims preview excluded. China AI deployment G1-D separate from order volumes.",
+  "ai_policy": "US Senate Dec 20, House Dec 21 passed export package. Dec 24 AP 21:12 UTC reports intent to sign, reversal from veto risk, no signature verified at cutoff. Senate sponsor, BIS, White House reviewed, Congress.gov blocked. No new rule inferred. EU Council/Commission and China CAC sweep no other eligible new action. Japan special account proposed, bill preparation only.",
+  "stress": "Dec 24 close 67.5 vs refreshed 71.3, -3.8. No spoken trigger."
 }
