@@ -1,13 +1,13 @@
 {
   "date": "2026-12-25",
   "run_type": "daily_brief",
-  "status": "written_staged",
+  "status": "spoken_committed",
   "started_at": "2026-12-25T07:02:14+08:00",
-  "updated_at": "2026-12-25T07:08:41+08:00",
+  "updated_at": "2026-12-25T07:10:14+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": true,
-    "spoken_canonical": false,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -54,5 +54,19 @@
     "review": "Japan, vehicle and trial depth; dates, country names, pronunciation, length, editorial and sensitivity passed. No expired calls. Compute ledger reviewed, no comparable new readings.",
     "market_sources": "Reuters JP Newsweek and Kyodo full reports confirm investment split. Japan official meeting text indexed; AP indexed closing figures; Nasdaq confirms abbreviated rally. Trial issuer full text 11:12 ET Dec 24, BOJ preliminary Nov report Dec 24, Freddie Mac week Dec 24."
   },
-  "written_staged_at": "2026-12-25T07:08:41+08:00"
+  "written_staged_at": "2026-12-25T07:08:41+08:00",
+  "spoken_committed_at": "2026-12-25T07:10:14+08:00",
+  "written": {
+    "repo": "tangkk/daily_brief",
+    "path": "_drafts/2026-12-25-daily-brief.md",
+    "commit_sha": "04a113271103f647ca0804139db6a6ff00e7caa3",
+    "readback_verified": true
+  },
+  "spoken": {
+    "repo": "tangkk/lobster-daily-podcast",
+    "path": "episodes/ep127-daily-2026-12-25.txt",
+    "commit_sha": "c0e376251941eac5fce769f0e45a0855df177d32",
+    "readback_verified": true
+  },
+  "handoff_readback": "Spoken, title and stress byte identical on both main branches"
 }
