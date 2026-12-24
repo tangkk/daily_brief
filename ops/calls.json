@@ -254,6 +254,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.census.gov/construction/nrs/"
+    },
+    {
+      "id": "2026-12-25-01",
+      "made_on": "2026-12-25",
+      "edition": "_drafts/2026-12-25-daily-brief.md",
+      "wording": "预计房地美下一次公布的美国三十年固定房贷周均利率仍高于 7%。",
+      "indicator": "Freddie Mac PMMS next weekly US 30-year FRM after Dec 24",
+      "threshold_direction": ">7%",
+      "window_end": "2027-01-07",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.freddiemac.com/pmms"
     }
   ],
   "reviews": [

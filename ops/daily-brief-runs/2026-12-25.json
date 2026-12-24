@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "written_staged",
   "started_at": "2026-12-25T07:02:14+08:00",
-  "updated_at": "2026-12-25T07:06:16+08:00",
+  "updated_at": "2026-12-25T07:08:41+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
-    "written_draft": false,
+    "written_draft": true,
     "spoken_canonical": false,
     "podcast_verified": false,
     "written_published": false,
@@ -46,5 +46,13 @@
   "discovery": "AP, Reuters syndications counted once each, Kyodo, Xinhua Finance, CNS, Chinese model and robotics press, SEC, BOJ, ministries, company releases, labor and science. Full text Reuters via Newsweek Japan and AOL, Kyodo via Livedoor, Yahoo Autos, Eastmoney, CNS, Xinhua Finance, Freddie Mac, GlobeNewswire. AP direct HTTP blocked, attributed indexed AP coverage cross-checked with syndications and Nasdaq. NYT inaccessible, anonymous SpaceX 2027 estimate via Yahoo only, excluded from headlines and spending ledger. SEC Dec 1 lease for baseline only.",
   "omission_audit": "Dec 24 US shortened close S&P +0.7%, Nasdaq Composite +0.6%, Dow +0.9%, NVDA +0.7%, AMD -1.3%. No comparable sector shock or verified new capex/FCF revision. Dashboard. Mortgage +6bp only, dashboard. No new confirmed AI workforce effect. Jobless claims preview excluded. China AI deployment G1-D separate from order volumes.",
   "ai_policy": "US Senate Dec 20, House Dec 21 passed export package. Dec 24 AP 21:12 UTC reports intent to sign, reversal from veto risk, no signature verified at cutoff. Senate sponsor, BIS, White House reviewed, Congress.gov blocked. No new rule inferred. EU Council/Commission and China CAC sweep no other eligible new action. Japan special account proposed, bill preparation only.",
-  "stress": "Dec 24 close 67.5 vs refreshed 71.3, -3.8. No spoken trigger."
+  "stress": "Dec 24 close 67.5 vs refreshed 71.3, -3.8. No spoken trigger.",
+  "quality_checks": {
+    "headlines": 6,
+    "structure": "pass, 1–6, lead Japan 160T JPY, 38T public portion, summaries, title and stress consistent",
+    "spoken_han": 1441,
+    "review": "Japan, vehicle and trial depth; dates, country names, pronunciation, length, editorial and sensitivity passed. No expired calls. Compute ledger reviewed, no comparable new readings.",
+    "market_sources": "Reuters JP Newsweek and Kyodo full reports confirm investment split. Japan official meeting text indexed; AP indexed closing figures; Nasdaq confirms abbreviated rally. Trial issuer full text 11:12 ET Dec 24, BOJ preliminary Nov report Dec 24, Freddie Mac week Dec 24."
+  },
+  "written_staged_at": "2026-12-25T07:08:41+08:00"
 }
