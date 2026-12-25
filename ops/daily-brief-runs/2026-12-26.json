@@ -1,9 +1,9 @@
 {
   "date": "2026-12-26",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-26T07:02:02+08:00",
-  "updated_at": "2026-12-26T07:02:02+08:00",
+  "updated_at": "2026-12-26T07:05:23+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -14,5 +14,33 @@
   },
   "research_complete": false,
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-26T07:05:23+08:00",
+  "research_cutoff": "2026-12-26T07:00:00+08:00",
+  "sources": {
+    "S0": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf",
+    "S1": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf",
+    "S2": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+    "S3": "https://www.newsweekjapan.jp/articles/-/344463",
+    "S4": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm",
+    "S5": "https://www.ithome.com/1/046/592.htm",
+    "S6": "https://www.ithome.com/1/047/736.htm",
+    "S7": "https://www.mhlw.go.jp/stf/newpage_78177.html",
+    "S8": "https://www.cnfin.com/gs-lb/detail/20261225/4513939_1.html",
+    "S9": "https://www.cnfin.com/yw-lb/detail/20261225/4513902_1.html",
+    "S10": "https://www.cas.cn/sygz/202612/t20261223_5127057.shtml",
+    "S11": "https://www.news.cn/liangzi/20261225/1c368631f0ed421ea1ba0b6e43d152e0/c.html",
+    "S12": "https://www.stats.gov.cn/sj/sjjd/202612/t20261225_1966156.html",
+    "S13": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1",
+    "S14": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths",
+    "S15": "https://digital-strategy.ec.europa.eu/en/factpages/ai-act",
+    "S16": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+  },
+  "audit": {
+    "discovery": "Japan MOF, Statistics Bureau, MHLW, Reuters via Newsweek Japan, TBS, AP, Axios, China NBS, Xinhua Finance, CAS, Science Daily (科技日报), IT Home, model card https://huggingface.co/zai-org/GLM-5.4, OpenAI and Anthropic. Independent primary evidence across beats. AP Altman page unavailable, no reliance on snippets.",
+    "history": "Nov 26–Dec 25, strong window Dec 19–25. Dec 25 JST cabinet FY27 proposal adds actual financing gap and interest vs Dec 24 multi-year plan. Tokyo Dec preliminary crosses 3% on revised Nov baseline. Dec 23 GLM weights enable self-hosting vs Dec 2 API. HEPS Dec 23 acceptance and Dec 25 technical report document deployment. Dec 25 China robotics reversal after limit-ups, broader tech losses vs Dec 24. Nov job openings published Dec 25 show sector divergence.",
+    "omissions": "US Dec 25 Christmas closure. Dec 24 ET SPX +0.7%, Nasdaq +0.6%, Dow +0.9%, NVDA +0.7%, AMD -1.3%, AVGO -0.3% already reported session. No fresh verified AI capex/FCF repricing. Promotional credits not paid usage. Saudi refinery claims lack verified outage. Cotton -0.9% dashboard.",
+    "AI_policy": "US Overwatch passed both chambers Dec 21 per https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/ ; Dec 24 intent, Dec 25 response, no verified signature by cutoff. No new eligible restriction found in White House, BIS, CAC or EU AI Act sweep. Japan AI budget proposed Dec 25, parliamentary approval pending.",
+    "stress": "Dec 25 68.6 vs revised Dec 24 68.7. No spoken threshold. No expired open calls."
+  }
 }
