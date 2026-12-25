@@ -1,13 +1,13 @@
 {
   "date": "2026-12-26",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-26T07:02:02+08:00",
-  "updated_at": "2026-12-26T07:05:23+08:00",
+  "updated_at": "2026-12-26T07:07:44+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -42,5 +42,19 @@
     "omissions": "US Dec 25 Christmas closure. Dec 24 ET SPX +0.7%, Nasdaq +0.6%, Dow +0.9%, NVDA +0.7%, AMD -1.3%, AVGO -0.3% already reported session. No fresh verified AI capex/FCF repricing. Promotional credits not paid usage. Saudi refinery claims lack verified outage. Cotton -0.9% dashboard.",
     "AI_policy": "US Overwatch passed both chambers Dec 21 per https://www.banks.senate.gov/news/press-releases/sen-banks-overwatch-act-heads-to-president-trumps-desk/ ; Dec 24 intent, Dec 25 response, no verified signature by cutoff. No new eligible restriction found in White House, BIS, CAC or EU AI Act sweep. Japan AI budget proposed Dec 25, parliamentary approval pending.",
     "stress": "Dec 25 68.6 vs revised Dec 24 68.7. No spoken threshold. No expired open calls."
+  },
+  "written_staged_at": "2026-12-26T07:07:44+08:00",
+  "spoken_committed_at": "2026-12-26T07:07:44+08:00",
+  "quality_gates": {
+    "headlines": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "spoken_han": 1439,
+    "review": "Passed structure, written/spoken/title sensitive checks, ordering, lead/number/summary/title alignment, stress, chronology, spoken country names and pronunciation. Depth on borrowing and deployment economics. Major omissions and policy audit above."
   }
 }

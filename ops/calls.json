@@ -266,6 +266,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.freddiemac.com/pmms"
+    },
+    {
+      "id": "2026-12-26-01",
+      "made_on": "2026-12-26",
+      "edition": "_drafts/2026-12-26-daily-brief.md",
+      "wording": "预计日本统计局在明年一月底前公布的东京 23 区一月初值中，剔除生鲜食品和能源的消费价格同比涨幅仍高于 2%。",
+      "indicator": "Tokyo wards Jan 2027 CPI excluding fresh food and energy preliminary YoY",
+      "threshold_direction": ">2%",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm"
     }
   ],
   "reviews": [
