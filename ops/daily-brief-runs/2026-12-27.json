@@ -1,9 +1,9 @@
 {
   "date": "2026-12-27",
   "run_type": "weekly_review",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-27T07:02:09+08:00",
-  "updated_at": "2026-12-27T07:02:09+08:00",
+  "updated_at": "2026-12-27T07:04:49+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -12,7 +12,17 @@
     "written_published": false,
     "published_verified": false
   },
-  "research_complete": false,
+  "research_complete": true,
   "failure_stage": null,
-  "failure_detail": null
+  "failure_detail": null,
+  "research_completed_at": "2026-12-27T07:04:49+08:00",
+  "research_cutoff": "2026-12-27T07:00:00+08:00",
+  "history": "2026-11-27 through 12-26, strong 12-20 through 26. Prior Oracle capex, Micron cash, Nscale delays and ByteDance ARR excluded as unchanged. New comparison: full-capacity rent vs tenant coupon subsidy and discounted bond proceeds. Nov 25 Nvidia watch became Dec 22 downgrade. Dec 23 OpenAI update changes attribution. Japan budget adds interest sensitivity.",
+  "discovery": "AP US and global, Axios, Anadolu, TrendForce, Xinhua Finance, MIIT, NEA, Japanese MOF, BEA, SEC, OpenAI, Chinese technology and industry reporting. Independent filings anchor lead. IT之家 verified GLM release instead of relying on model card extraction. No paywalled snippet used. SpaceX $250bn sourcing unconfirmed, Cerebras lawsuit allegations not observed useful life. US weather disruption lacks comparable weekly economic measure.",
+  "policy": [
+    "US S.6088 Senate Dec 20 House Dec 21, Dec 24 intent per Axios, no signature verified in White House sweep. https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+    "EU AI app ban applied Dec 2, outside week https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "China CAC and MIIT checked. Dec 26 MIIT 2027 plan, no new enforceable deployment restriction identified. No additional qualifying change found."
+  ],
+  "markets": "Dec 24 US close SPX +0.7 Dow +0.9 Nasdaq +0.6, NVDA +0.7 AMD -1.3 AVGO -0.3. Dec 25 US holiday. Dec 18-25 stress 73.8 to 68.7. No verified fresh sector capex shock beyond covered financing. No expired open calls."
 }
