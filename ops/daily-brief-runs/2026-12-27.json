@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "run_type": "weekly_review",
+  "status": "started",
+  "started_at": "2026-12-27T07:02:09+08:00",
+  "updated_at": "2026-12-27T07:02:09+08:00",
+  "timezone": "Asia/Shanghai",
+  "artifact_state": {
+    "written_draft": false,
+    "spoken_canonical": false,
+    "podcast_verified": false,
+    "written_published": false,
+    "published_verified": false
+  },
+  "research_complete": false,
+  "failure_stage": null,
+  "failure_detail": null
+}
