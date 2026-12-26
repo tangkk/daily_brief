@@ -1,13 +1,13 @@
 {
   "date": "2026-12-27",
   "run_type": "weekly_review",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-27T07:02:09+08:00",
-  "updated_at": "2026-12-27T07:04:49+08:00",
+  "updated_at": "2026-12-27T07:08:17+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
@@ -24,5 +24,42 @@
     "EU AI app ban applied Dec 2, outside week https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
     "China CAC and MIIT checked. Dec 26 MIIT 2027 plan, no new enforceable deployment restriction identified. No additional qualifying change found."
   ],
-  "markets": "Dec 24 US close SPX +0.7 Dow +0.9 Nasdaq +0.6, NVDA +0.7 AMD -1.3 AVGO -0.3. Dec 25 US holiday. Dec 18-25 stress 73.8 to 68.7. No verified fresh sector capex shock beyond covered financing. No expired open calls."
+  "markets": "Dec 24 US close SPX +0.7 Dow +0.9 Nasdaq +0.6, NVDA +0.7 AMD -1.3 AVGO -0.3. Dec 25 US holiday. Dec 18-25 stress 73.8 to 68.7. No verified fresh sector capex shock beyond covered financing. No expired open calls.",
+  "written_staged_at": "2026-12-27T07:08:17+08:00",
+  "sources": {
+    "miit": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+    "bot": "https://finance.sina.com.cn/roll/2026-12-23/doc-inkfcpny7693396.shtml",
+    "ap": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+    "bill": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html",
+    "axios": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+    "lease": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm",
+    "bond": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-079803/wulf-20261216.htm",
+    "vistra": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm",
+    "power": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+    "oct": "https://www.nea.gov.cn/20261123/c7b24ed8e9f84139bfdb5dc4a37325e2/c.html",
+    "nov": "https://www.nea.gov.cn/20261219/e8a65c880f0d4788b346a5f23eb93fe9/c.html",
+    "trend": "https://www.trendforce.com/research/download/RP261218KL",
+    "glm": "https://www.ithome.com/1/046/592.htm",
+    "free": "https://www.ithome.com/1/047/736.htm",
+    "open": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "stress": "https://github.com/tangkk/daily_brief/blob/main/_data/stress_index.json",
+    "rating": "https://mobile.aa.com.tr/en/economy/sp-cuts-nvidia-s-credit-rating-over-governance-concerns-potential-export-control-violations/4167717",
+    "tue": "https://apnews.com/article/c6868dc9f41bfd4c81ebe09fdf5faa8b",
+    "wed": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+    "thu": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+    "house": "https://live.house.gov/?date=2026-12-21",
+    "bea": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "star": "https://www.cnfin.com/gs-lb/detail/20261225/4513939_1.html",
+    "japan": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf"
+  },
+  "quality_checks": {
+    "sunday_structure": "pass",
+    "headline": "得州AI园区签下52亿美元租约；英伟达评级下调；标普周涨1.8%",
+    "lead": "Texas 15-year rent in both summaries and weekly number",
+    "spoken_han": 2334,
+    "sensitive": "both pass",
+    "spoken_review": "Date, country, pronunciation, depth, fixed opening, feedback, summary and number checked. No spoken stress trigger.",
+    "chronology": "Dec 16 bond pricing, Dec 28 conditional close, Dec 21 power agreement disclosure, Dec 23 lease disclosure, Dec 23 incident report update, Dec 25 Japan proposal, Dec 26 MIIT plans. US Nov consumption released Dec 23."
+  },
+  "spoken_committed_at": "2026-12-27T07:08:17+08:00"
 }
