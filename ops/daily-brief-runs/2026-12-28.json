@@ -1,16 +1,16 @@
 {
   "date": "2026-12-28",
   "run_type": "daily_brief",
-  "status": "spoken_committed",
+  "status": "podcast_verified",
   "started_at": "2026-12-28T07:02:17+08:00",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
-    "podcast_verified": false,
+    "podcast_verified": true,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-28T07:08:34+08:00",
+  "updated_at": "2026-12-28T07:14:00+08:00",
   "research_completed_at": "2026-12-28T07:05:58+08:00",
   "timezone": "Asia/Shanghai",
   "research_cutoff": "2026-12-28T07:00:00+08:00",
@@ -32,5 +32,6 @@
     "spoken_review": "Lead industrial profits and BYD expanded, short other items. Fixed opening/summary/number, pronunciation, dates, countries, no sensitive policy narration, no stress threshold crossing. Written, title, spoken sensitive checks passed.",
     "structure": "validate_editorial_structure passed 1–6, lead matches title/summary/number; 67.4 rounds to 67.",
     "ledgers": "No comparable compute change; no expired open call, one new."
-  }
+  },
+  "podcast_verified_at": "2026-12-28T07:14:00+08:00"
 }
