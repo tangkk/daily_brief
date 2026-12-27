@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-28T07:02:17+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,19 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-28T07:02:17+08:00"
+  "updated_at": "2026-12-28T07:05:58+08:00",
+  "research_completed_at": "2026-12-28T07:05:58+08:00",
+  "timezone": "Asia/Shanghai",
+  "research_cutoff": "2026-12-28T07:00:00+08:00",
+  "research_complete": true,
+  "failure_stage": null,
+  "failure_detail": null,
+  "history": "Read prior seven editions Dec 21–27 and checked Nov 28–Dec 27 event/thesis history. Nov 28 electronics leadership now 10/14.8 vs 9.7/16 points, monthly profit sharply slows from 20.1 to 4.9. Dec 21 Saudi crude volumes into China distinct from Oct global re-export contraction. BYD rollout differs from Cybercab delivery. New Korean export breadth, Geely constellation completion, methanol shipment. Excluded repeated Texas rent, Nvidia rating, GLM release, Japan budget. Mastercard Dec 22 stale.",
+  "discovery": "NBS Dec 27 09:30 and Nov 27, Yonhap Dec 27 KITA survey Dec 1–10 for 2027Q1, IT Home Dec 27 19:52, CCTV Dec 27, China Tianying via Sina Dec 26, Enterprise Saudi Dec 27 with GASTAT Oct PDF. Diverse primary, financial, regional, specialist, English Chinese Korean. AP direct inaccessible, used full Axios and Reuters via Kitco, not snippets.",
+  "policy": [
+    "US S6088 passed Senate Dec 20 House Dec 21. Dec 27 US reversal of Dec 24 intent, no signature or veto verified. Axios plus GovInfo enrolled text. No enacted change, monitor only, omit spoken.",
+    "White House, GovInfo, EU Commission AI Act, CAC and local government sweep. Guangzhou ordinance reported Dec 25 effective Jan 1 local scope. No further qualifying global deployment change."
+  ],
+  "omission_audit": "Final world, AI policy, financing and chip sweep. Dec 24 US close SPX +0.71%, Dow +0.86%, Nasdaq +0.63%, Nvidia +0.7 Marvell -2.4 SOX weekly -4.4, no new session since Sunday. No verified new material AI capex/FCF repricing. Saudi security reports lack verified supply change. Local rail opening limited impact.",
+  "stress": "Dec 25 67.4 vs Dec 24 67.4. Brent percentile revision 42 to 32 vs Sunday snapshot. Edition label Dec 28."
 }
