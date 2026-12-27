@@ -278,6 +278,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.htm"
+    },
+    {
+      "id": "2026-12-28-01",
+      "made_on": "2026-12-28",
+      "edition": "_drafts/2026-12-28-daily-brief.md",
+      "wording": "预计国家统计局在 2027 年一月底前首次公布的 2026 年全年规上工业企业利润数据中，电子行业对利润同比增速的贡献仍超过 8 个百分点。",
+      "indicator": "NBS 2026 electronics contribution to annual industrial profit growth",
+      "threshold_direction": ">8 percentage points",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
     }
   ],
   "reviews": [

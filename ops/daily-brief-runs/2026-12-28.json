@@ -1,16 +1,16 @@
 {
   "date": "2026-12-28",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-28T07:02:17+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-28T07:05:58+08:00",
+  "updated_at": "2026-12-28T07:08:34+08:00",
   "research_completed_at": "2026-12-28T07:05:58+08:00",
   "timezone": "Asia/Shanghai",
   "research_cutoff": "2026-12-28T07:00:00+08:00",
@@ -24,5 +24,13 @@
     "White House, GovInfo, EU Commission AI Act, CAC and local government sweep. Guangzhou ordinance reported Dec 25 effective Jan 1 local scope. No further qualifying global deployment change."
   ],
   "omission_audit": "Final world, AI policy, financing and chip sweep. Dec 24 US close SPX +0.71%, Dow +0.86%, Nasdaq +0.63%, Nvidia +0.7 Marvell -2.4 SOX weekly -4.4, no new session since Sunday. No verified new material AI capex/FCF repricing. Saudi security reports lack verified supply change. Local rail opening limited impact.",
-  "stress": "Dec 25 67.4 vs Dec 24 67.4. Brent percentile revision 42 to 32 vs Sunday snapshot. Edition label Dec 28."
+  "stress": "Dec 25 67.4 vs Dec 24 67.4. Brent percentile revision 42 to 32 vs Sunday snapshot. Edition label Dec 28.",
+  "written_staged_at": "2026-12-28T07:08:34+08:00",
+  "spoken_committed_at": "2026-12-28T07:08:34+08:00",
+  "quality_checks": {
+    "spoken_han": 1408,
+    "spoken_review": "Lead industrial profits and BYD expanded, short other items. Fixed opening/summary/number, pronunciation, dates, countries, no sensitive policy narration, no stress threshold crossing. Written, title, spoken sensitive checks passed.",
+    "structure": "validate_editorial_structure passed 1–6, lead matches title/summary/number; 67.4 rounds to 67.",
+    "ledgers": "No comparable compute change; no expired open call, one new."
+  }
 }
