@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-29T07:02:04+08:00",
   "artifact_state": {
     "written_draft": false,
@@ -10,5 +10,16 @@
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-29T07:02:04+08:00"
+  "updated_at": "2026-12-29T07:05:50+08:00",
+  "research_completed_at": "2026-12-29T07:05:50+08:00",
+  "timezone": "Asia/Shanghai",
+  "research_cutoff": "2026-12-29T07:00:00+08:00",
+  "research_complete": true,
+  "failure_stage": null,
+  "failure_detail": null,
+  "history": "Dec 22–28 canonical editions and Nov 29–Dec 28 headline/thesis history. Japan Nov physical inventory ratio high since June 2020 differs from budget and hiring. Singapore Dec 28 new defendant and 576 servers vs Nov delivery suspension and Dec rating. Excluded repeated STAR decline, Japan budget, US chip intent, TeraWulf expected Dec 28 closing without confirmation. New aviation disruption, 2027 tariffs, Texas production breadth and CATL 2027–29 demand.",
+  "discovery": "Dec 28 local releases. Reuters Japan via Newsweek Japan, DIR, Investing.com (Japan Times and direct METI release unavailable), Singapore SPF and CNA, Reuters via Investing and EASA, MOF, Dallas Fed Dec 14–22 survey, issuer via CFi and NBD, Sina disclosures, Xinhua, AP close (Yahoo blocked). Independent English, Japanese and Chinese sources. Screened AI demand, employment, credit, SEC, science, energy.",
+  "policy": "Singapore two charges Dec 28 over Jan–May 2024 transfers, no verdict. US S6088 Senate Dec 20 House Dec 21, GovInfo enrolled text, Dec 27 no signature intent, Reuters Dec 28 no confirmed enactment or veto. Congress site blocked. White House, EU and CAC sweep no further eligible change. EU cloud decision Dec 8 stale. China tariffs written only.",
+  "omission_audit": "US Dec 28 AP SPX -0.2%, Dow -0.1%, Nasdaq -0.4%, Nvidia flat AMD +0.6 Micron -1.8 Oracle -1.9. No broad dislocation or verified material capex/FCF revision. Moore Threads planned products without revenue. Cuba flight diversions written, omit military narrative in audio.",
+  "stress": "Dec 28 69.9 vs refreshed Dec 25 68.7 (+1.2), prior snapshot 67.4. No spoken trigger."
 }
