@@ -290,6 +290,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html"
+    },
+    {
+      "id": "2026-12-29-01",
+      "made_on": "2026-12-29",
+      "edition": "_drafts/2026-12-29-daily-brief.md",
+      "wording": "预计日本经济产业省在 2027 年一月底前首次公布的十二月工矿业库存率指数仍高于 100。",
+      "indicator": "METI Dec 2026 preliminary inventory ratio index",
+      "threshold_direction": ">100",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.meti.go.jp/statistics/tyo/iip/"
     }
   ],
   "reviews": [

@@ -1,16 +1,16 @@
 {
   "date": "2026-12-29",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-29T07:02:04+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-29T07:05:50+08:00",
+  "updated_at": "2026-12-29T07:08:16+08:00",
   "research_completed_at": "2026-12-29T07:05:50+08:00",
   "timezone": "Asia/Shanghai",
   "research_cutoff": "2026-12-29T07:00:00+08:00",
@@ -21,5 +21,16 @@
   "discovery": "Dec 28 local releases. Reuters Japan via Newsweek Japan, DIR, Investing.com (Japan Times and direct METI release unavailable), Singapore SPF and CNA, Reuters via Investing and EASA, MOF, Dallas Fed Dec 14–22 survey, issuer via CFi and NBD, Sina disclosures, Xinhua, AP close (Yahoo blocked). Independent English, Japanese and Chinese sources. Screened AI demand, employment, credit, SEC, science, energy.",
   "policy": "Singapore two charges Dec 28 over Jan–May 2024 transfers, no verdict. US S6088 Senate Dec 20 House Dec 21, GovInfo enrolled text, Dec 27 no signature intent, Reuters Dec 28 no confirmed enactment or veto. Congress site blocked. White House, EU and CAC sweep no further eligible change. EU cloud decision Dec 8 stale. China tariffs written only.",
   "omission_audit": "US Dec 28 AP SPX -0.2%, Dow -0.1%, Nasdaq -0.4%, Nvidia flat AMD +0.6 Micron -1.8 Oracle -1.9. No broad dislocation or verified material capex/FCF revision. Moore Threads planned products without revenue. Cuba flight diversions written, omit military narrative in audio.",
-  "stress": "Dec 28 69.9 vs refreshed Dec 25 68.7 (+1.2), prior snapshot 67.4. No spoken trigger."
+  "stress": "Dec 28 69.9 vs refreshed Dec 25 68.7 (+1.2), prior snapshot 67.4. No spoken trigger.",
+  "written_staged_at": "2026-12-29T07:08:15+08:00",
+  "spoken_committed_at": "2026-12-29T07:08:16+08:00",
+  "quality_checks": {
+    "headlines": 6,
+    "numbering": "1–6 deterministic pass",
+    "lead": "Japan inventory 110.8, title, summary, number and order consistent",
+    "sensitive": "written, spoken and title passed",
+    "spoken_han": 1327,
+    "spoken": "Japan and CATL focus. Opening, date, names, pronunciation, shownotes and editorial review passed. No political narration.",
+    "calls": "No expired open calls"
+  }
 }
