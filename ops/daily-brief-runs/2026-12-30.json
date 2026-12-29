@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2026-12-30T07:01:57+08:00",
-  "updated_at": "2026-12-30T07:01:57+08:00",
+  "updated_at": "2026-12-30T07:05:09+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -11,5 +11,15 @@
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_completed_at": "2026-12-30T07:05:09+08:00",
+  "research_complete": true,
+  "research_cutoff": "2026-12-30T07:00:00+08:00",
+  "failure_stage": null,
+  "failure_detail": null,
+  "history": "Dec 23–29 canonical texts and Nov 30–Dec 29 headline/thesis review. Oct repeat home prices vs Dec 24 November new sales. Dec 28 WULF closing and funded equity (8-K accepted 16:49 ET) replace Dec 22/27 conditional pricing. Texas services hiring distinct from manufacturing. Exclude repeat chip declines, export intent and Dec 27 HBM4E production despite Dec 29 coverage.",
+  "discovery": "Dec 29 releases S&P DJI/FHFA October, Dallas Fed Dec 14–22, NDRC Dec 28 notice posted Dec 29 with annex for 2027, CLS on NHSA preliminary awards (agency page inaccessible), Shengyi board Dec 28 reported Dec 29 Yicai and Dec 30 notice via Sina. SEC 8-K, CNFIN, AP close, SK hynix, Tom’s Hardware, Reuters, Chinese AI/model and science sweep. Independent primary, regional and specialist reporting.",
+  "policy": "GovInfo S.6088 enrolled after Dec 20 Senate/21 House passage, Reuters via Dawn Dec 27 intent to allow without signature, no confirmed enactment/veto. Congress.gov blocked. Four-state Dec 16 AI complaint no verified new order. White House/BIS, EU Digital Strategy and CAC search no eligible procedural change. Vehicle support and medical procurement written only.",
+  "omission_audit": "Dec 29 US close AP SPX -0.3%, Dow -0.1%, Nasdaq -0.6%, MU -4.5%, NVDA -1.2%, AMD -1.5%, INTC -1.6%. No new systemic repricing or confirmed cash flow/capex reset. Prefer AP final to intraday Reuters. No new verifiable AI usage or hard cash ROI.",
+  "stress": "Dec 29 70.4 vs recalculated Dec 28 70.9 (-0.5), archived prior handoff 69.9. No spoken trigger."
 }
