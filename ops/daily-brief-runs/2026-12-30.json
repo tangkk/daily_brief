@@ -3,7 +3,7 @@
   "run_type": "daily_brief",
   "status": "published_verified",
   "started_at": "2026-12-30T07:01:57+08:00",
-  "updated_at": "2026-12-30T07:14:36+08:00",
+  "updated_at": "2026-12-30T07:15:29+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": true,
@@ -35,5 +35,22 @@
   },
   "podcast_verified_at": "2026-12-30T07:14:09+08:00",
   "written_published_at": "2026-12-30T07:14:10+08:00",
-  "published_verified_at": "2026-12-30T07:14:36+08:00"
+  "published_verified_at": "2026-12-30T07:14:36+08:00",
+  "recovery": {
+    "failure_stage": "Auto Publish Daily 52633789372 public RSS check",
+    "failure_detail": "expected exactly one live RSS item for ep132-daily-2026-12-30, got 0",
+    "resolution": "Verification only. Failed head 980c509, feed main advanced to 9d325c6. Repository verify_public_release.py passed on published bytes and raw feed. No republish."
+  },
+  "verification": {
+    "handoff": "f75264522d18c8c502a670a9ac834e42ddf68bfc",
+    "episode": "980c509b055514664bb84a45fdebbe3c99a0ec64",
+    "feed": "9d325c694a677385adc8524cb02b93d822d534af",
+    "promotion": "83bfdc2",
+    "published_checkpoint": "20947995c644d5fa9a29cf4f172ce887ca22d04d",
+    "url": "https://pub-e2d65fa7f70240878f2e556592826485.r2.dev/daily/ep132-daily-2026-12-30.mp3",
+    "bytes": 1294220,
+    "duration": "00:05:23",
+    "checks": "One ep132 GUID in committed and public RSS. Script, title, stress, shownotes, R2 GET/ffprobe, audio mapping, article title and six ordered headlines, written RSS and stress chart verified.",
+    "notifications": "Ingest notification 52633802647 and written release notification 52634822889 succeeded. No separate Auto Publish notify run visible."
+  }
 }
