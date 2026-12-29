@@ -302,6 +302,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.meti.go.jp/statistics/tyo/iip/"
+    },
+    {
+      "id": "2026-12-30-01",
+      "made_on": "2026-12-30",
+      "edition": "_drafts/2026-12-30-daily-brief.md",
+      "wording": "预计标普在 2027 年一月底前首次公布的美国十一月凯斯席勒全国房价指数同比涨幅低于 2.5%。",
+      "indicator": "S&P Cotality Case-Shiller US National NSA November 2026 YoY",
+      "threshold_direction": "<2.5%",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.spglobal.com/spdji/en/indices/indicators/sp-corelogic-case-shiller-us-national-home-price-nsa-index/"
     }
   ],
   "reviews": [
