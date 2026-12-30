@@ -1,16 +1,16 @@
 {
   "date": "2026-12-31",
   "run_type": "daily_brief",
-  "status": "written_published",
+  "status": "published_verified",
   "started_at": "2026-12-31T07:02:05+08:00",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
     "podcast_verified": true,
     "written_published": true,
-    "published_verified": false
+    "published_verified": true
   },
-  "updated_at": "2026-12-31T07:13:59+08:00",
+  "updated_at": "2026-12-31T07:14:23+08:00",
   "research_completed_at": "2026-12-31T07:05:25+08:00",
   "research_complete": true,
   "timezone": "Asia/Shanghai",
@@ -32,5 +32,6 @@
     "calls": "No expired open calls. Korea December chip inventories added."
   },
   "podcast_verified_at": "2026-12-31T07:13:57+08:00",
-  "written_published_at": "2026-12-31T07:13:59+08:00"
+  "written_published_at": "2026-12-31T07:13:59+08:00",
+  "published_verified_at": "2026-12-31T07:14:23+08:00"
 }
