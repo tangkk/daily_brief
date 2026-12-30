@@ -314,6 +314,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.spglobal.com/spdji/en/indices/indicators/sp-corelogic-case-shiller-us-national-home-price-nsa-index/"
+    },
+    {
+      "id": "2026-12-31-01",
+      "made_on": "2026-12-31",
+      "edition": "_drafts/2026-12-31-daily-brief.md",
+      "wording": "预计韩国在 2027 年一月底前首次公布的十二月半导体库存同比增幅仍超过 20%。",
+      "indicator": "Korea December 2026 semiconductor inventories YoY first release",
+      "threshold_direction": ">20%",
+      "window_end": "2027-01-31",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://kosis.kr/eng/"
     }
   ],
   "reviews": [

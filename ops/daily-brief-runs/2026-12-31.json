@@ -1,16 +1,16 @@
 {
   "date": "2026-12-31",
   "run_type": "daily_brief",
-  "status": "research_complete",
+  "status": "spoken_committed",
   "started_at": "2026-12-31T07:02:05+08:00",
   "artifact_state": {
-    "written_draft": false,
-    "spoken_canonical": false,
+    "written_draft": true,
+    "spoken_canonical": true,
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
   },
-  "updated_at": "2026-12-31T07:05:25+08:00",
+  "updated_at": "2026-12-31T07:07:49+08:00",
   "research_completed_at": "2026-12-31T07:05:25+08:00",
   "research_complete": true,
   "timezone": "Asia/Shanghai",
@@ -19,5 +19,16 @@
   "discovery": "Fed Dec 8–9 minutes, Google Dec 29 disclosure of Dec 24–25 incident with Dec 30 security-stock moves, Snap Dec 29 agreement announced Dec 30 (8-K vs CA AG), EIA Dec 25 week and Reuters via Euronext, Spain INE Dec flash, Korea November via Seoul Economic Daily and SMM, CNFIN, The Paper, AP. Multiple independent official, regional and specialist sources. China models, applications, memory, employment, science and power reviewed.",
   "policy": "GovInfo S.6088 enrolled after Dec 20/21 passage. Congress.gov blocked. Dec 30 Bloomberg via Edge expects Jan 2 vs AP Friday, no primary proof of enactment or implementation by cutoff. No new order verified on Dec 16 four-state case. BIS, White House, EU Digital Strategy and CAC sweep no eligible new AI action. Snap youth settlement requires judicial approvals.",
   "omission_audit": "Dec 30 US close AP SPX -0.8%, Nasdaq -0.8%, Dow -1%, NVDA -2.5%, MU -2%, AVGO -1.1%. Include breadth and security divergence. No separate verified AI cash flow/capex reset or comparable rental update. Shanghai wind connection regional signal.",
-  "stress": "Dec 30 73.5 vs recalculated Dec 29 71.2 (+2.3), Dec 30 edition archived 70.4. No spoken trigger."
+  "stress": "Dec 30 73.5 vs recalculated Dec 29 71.2 (+2.3), Dec 30 edition archived 70.4. No spoken trigger.",
+  "written_staged_at": "2026-12-31T07:07:49+08:00",
+  "spoken_committed_at": "2026-12-31T07:07:49+08:00",
+  "quality_checks": {
+    "headlines": 7,
+    "numbering": "1–7, highlighted number, title and 73.5/74 passed deterministic checks",
+    "lead": "Fed 50bp discussion matched opening, number and title",
+    "sensitive": "written, spoken and title passed",
+    "spoken_han": 1312,
+    "spoken": "Fed and Korea depth, opening, dates, names, pronunciation, shownotes and naturalness reviewed",
+    "calls": "No expired open calls. Korea December chip inventories added."
+  }
 }
