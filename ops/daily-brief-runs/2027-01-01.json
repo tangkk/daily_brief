@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2027-01-01T07:02:01+08:00",
-  "updated_at": "2027-01-01T07:02:01+08:00",
+  "updated_at": "2027-01-01T07:06:09+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -11,5 +11,14 @@
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_completed_at": "2027-01-01T07:06:09+08:00",
+  "research_complete": true,
+  "research_cutoff": "2027-01-01T07:00:00+08:00",
+  "history": "Dec 25–31 canonical events and theses, Dec 2–31 recurrence window. Dec 31 US breadth 86% to 88% insufficient alone, but Dec 31 ET 10Y +15bp, 2Y +16bp and first four-month SPX decline since 2011 change funding and trend. Brent reversal vs Dec 30 inventory story: use March same-contract settlement. Dec 28 satellite constellation excluded. PMI large firms now above 50 vs Dec 1 report. Sharon Dec 30 customer replacement and prepayment vs Dec 24 and 30 property finance.",
+  "discovery": "AP and Reuters syndicated markets, NBS Dec 31 09:30 CST, US DOL Dec 26 claims released Dec 31, Yonhap Dec 31 Korean CPI, India CGA via PTI, Xinhua launches and CNFIN shares, SEC Sharon AI Dec 30 exhibit, White House copper Dec 30 and GovInfo. Additional Chinese models, chip adaptation plans, funding, employment, science, enterprise deployment and specialist searches. No reliance on one wire. No fresh verified model rollout or separate material hyperscaler guidance found.",
+  "access": "AP direct blocked. Full AP via Philadelphia Inquirer. NBS, White House, GovInfo, PTI and CNFIN read directly over HTTPS. Reuters via Caiwen for vehicle signature, checked HR8730. March series identified by Xinhua via NAMPA. Congress.gov robots unavailable, used GovInfo enrolled bills.",
+  "ai_policy": "US S6088 passed Dec 20/21, enrolled text checked. CBS expects Jan 1 US date without signature, still Dec 31 ET at cutoff. No confirmed implementation yet, 60-day access rule distinct. China Dec 28 first reading of 81-article AI draft, Dec 31 CCTV recap no new vote. EU Commission AI Act framework no new action found. HR8730 signature reported Dec 31, Jan 1 vehicle vs Jan 2030 hardware. Sharon disclosed actual contract terminations under separate BIS rule. Keep political and trade narrative out of audio.",
+  "omission_audit": "Final AP close Dec 31 ET SPX -0.9%, Nasdaq -1%, Dow -0.9%, Micron -2.6%, Broadcom -1.7%, AMD -1.4%, Nvidia -1.3%. Include yields, energy, copper, chip declines. Prior Nvidia finance commentary stale, no separately verified AI capex reset. US claims modest dashboard only. China AI chip adaptation intent lacks delivery. India deficit and Korean food/oil divergence new. No eligible overlooked signal.",
+  "stress": "Dec 31 close 79.6, refreshed Dec 30 baseline 73.3 vs archived 73.5. Use script change +6.3 and unrounded threshold for narration."
 }
