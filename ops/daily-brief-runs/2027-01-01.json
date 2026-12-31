@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
   "run_type": "daily_brief",
-  "status": "spoken_committed",
+  "status": "podcast_verified",
   "started_at": "2027-01-01T07:02:01+08:00",
-  "updated_at": "2027-01-01T07:08:52+08:00",
+  "updated_at": "2027-01-01T07:14:32+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": true,
     "spoken_canonical": true,
-    "podcast_verified": false,
+    "podcast_verified": true,
     "written_published": false,
     "published_verified": false
   },
@@ -30,5 +30,6 @@
     "compute": "Only first observation per MW, no prior comparable rate."
   },
   "written_staged_at": "2027-01-01T07:08:52+08:00",
-  "spoken_committed_at": "2027-01-01T07:08:52+08:00"
+  "spoken_committed_at": "2027-01-01T07:08:52+08:00",
+  "podcast_verified_at": "2027-01-01T07:14:32+08:00"
 }
