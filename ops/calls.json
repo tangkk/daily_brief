@@ -68,9 +68,10 @@
       "indicator": "CXMT official launch/announcement of 4F2-based server memory (RDIMM) product",
       "threshold_direction": "launched on or before window end",
       "window_end": "2026-12-31",
-      "status": "open",
-      "resolved_on": null,
-      "evidence_source": null
+      "status": "仍待验证",
+      "resolved_on": "2027-01-01",
+      "evidence_source": "https://www.ithome.com/1/020/599.htm",
+      "resolution_note": "Engineering samples verified. Could not verify formal server RDIMM launch by Dec 31 from CXMT or trade coverage."
     },
     {
       "id": "2026-10-14-01",
@@ -326,6 +327,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://kosis.kr/eng/"
+    },
+    {
+      "id": "2027-01-01-01",
+      "made_on": "2027-01-01",
+      "edition": "_drafts/2027-01-01-daily-brief.md",
+      "wording": "预计国家统计局在二月底前首次公布的 2027 年一月制造业 PMI 中，中型和小型企业至少有一类仍低于 50%。",
+      "indicator": "NBS January 2027 medium and small manufacturing PMI first release",
+      "threshold_direction": "min(medium,small)<50%",
+      "window_end": "2027-02-28",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.stats.gov.cn/sj/zxfb/"
     }
   ],
   "reviews": [
