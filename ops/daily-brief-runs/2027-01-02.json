@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
   "run_type": "daily_brief",
-  "status": "started",
+  "status": "research_complete",
   "started_at": "2027-01-02T07:02:01+08:00",
-  "updated_at": "2027-01-02T07:02:01+08:00",
+  "updated_at": "2027-01-02T07:05:17+08:00",
   "timezone": "Asia/Shanghai",
   "artifact_state": {
     "written_draft": false,
@@ -11,5 +11,12 @@
     "podcast_verified": false,
     "written_published": false,
     "published_verified": false
-  }
+  },
+  "research_completed_at": "2027-01-02T07:05:17+08:00",
+  "research_complete": true,
+  "research_cutoff": "2027-01-02T07:00:00+08:00",
+  "history": "Dec 26-Jan 1 strong, Dec 3-Jan 1 recurrence. Dec 28 Korean outlook and Dec 31 Nov production/inventory now tested against December record shipments despite contract price falls. Dec 23 NAND forecast now observed prices. EV volumes distinct from subsidy and BYD feature. No repeat of copper tariff, year-end selloff or Sharon contract.",
+  "sources": "Jan 1 MOTIR December trade and prices, Yonhap, CLS and CnEVPost deliveries, CREIS housing via Sina, India coal ministry and Financial Express, GST office and Business Standard (PDF unavailable), Axios and Claude support, Xinhua. AP Iran open blocked, use Axios officials for overnight strikes only. Multiple independent lineages.",
+  "omission_audit": "NYSE holiday Jan 1, Dec 31 SPX -0.9 Nasdaq -1 Dow -0.9 and NVDA -1.3 MU -2.6 already covered. No verified new capex/FCF shock. China models and robotics no verified material launch found. US S.6088 GovInfo enrolled Dec 22, no verified promulgation at cutoff, do not infer from expected Jan 1. S.5889 introduced Dec 9 only. BIS, EU and CAC searches no eligible fresh AI policy action. Claude privacy disclosure separate from enforcement.",
+  "stress": "Script weekday carry-forward Jan 1 79.0 vs refreshed Dec 31 79.1. No fresh US equity session."
 }
