@@ -650,7 +650,31 @@
       "as_of": "2026-12-30",
       "kind": "Company estimate, prior contract rate undisclosed. Not a per-GPU rental price.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm"
+    },
+    {
+      "indicator": "DDR5 16Gb contract price (Korea MOTIR)",
+      "value": 46,
+      "unit": "USD",
+      "as_of": "2026-12",
+      "previous": {
+        "value": 51,
+        "as_of": "2026-11"
+      },
+      "kind": "monthly contract price",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1"
+    },
+    {
+      "indicator": "NAND 128Gb contract price (Korea MOTIR)",
+      "value": 24.3,
+      "unit": "USD",
+      "as_of": "2026-12",
+      "previous": {
+        "value": 28.2,
+        "as_of": "2026-11"
+      },
+      "kind": "monthly contract price",
+      "source_url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1"
     }
   ],
-  "last_reviewed": "2027-01-01"
+  "last_reviewed": "2027-01-02"
 }

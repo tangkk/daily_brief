@@ -339,6 +339,18 @@
       "status": "open",
       "resolved_on": null,
       "evidence_source": "https://www.stats.gov.cn/sj/zxfb/"
+    },
+    {
+      "id": "2027-01-02-01",
+      "made_on": "2027-01-02",
+      "edition": "_drafts/2027-01-02-daily-brief.md",
+      "wording": "预计韩国产业通商部在二月底前首次公布的 2027 年一月半导体出口额低于 744.5 亿美元。",
+      "indicator": "Korea Jan 2027 semiconductor exports, first release",
+      "threshold_direction": "< USD 74.45 billion",
+      "window_end": "2027-02-28",
+      "status": "open",
+      "resolved_on": null,
+      "evidence_source": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1"
     }
   ],
   "reviews": [
